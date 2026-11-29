@@ -126,11 +126,6 @@
   ],
   "notification_receipts": [
     {
-      "id": "monitor:2026-11-24T16:40:01.750728+01:00:failed",
-      "subject": "Competitor Watch: monitoring problem",
-      "delivered_at": "2026-11-24T16:40:58.835341+01:00"
-    },
-    {
       "id": "2026-11-24T16:42:01.821110+01:00:closed",
       "subject": "Hungry Monkey: 16:42 check unconfirmed - last confirmed not taking orders at 16:38",
       "delivered_at": "2026-11-24T16:42:52.853204+01:00"
@@ -624,14 +619,38 @@
       "id": "2026-11-29T13:22:54.560792+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (13:22)",
       "delivered_at": "2026-11-29T13:23:30.187385+01:00"
+    },
+    {
+      "id": "monitor:2026-11-29T13:24:54.504058+01:00:failed",
+      "subject": "Competitor Watch: monitoring problem",
+      "delivered_at": "2026-11-29T13:25:54.841803+01:00"
     }
   ],
   "recovery_streak": 0,
   "last_result": "closed",
   "last_confirmed_at": "2026-11-29T13:22:54.560792+01:00",
   "last_sample_check": {
-    "at": "2026-11-29T13:22:54.560792+01:00",
-    "eligible": true
+    "at": "2026-11-29T13:24:54.560262+01:00",
+    "eligible": false,
+    "exclusions_confirmed": false,
+    "venues": [
+      {
+        "name": "Essaouira",
+        "status": "closed"
+      },
+      {
+        "name": "Sanu Brunch & Co",
+        "status": "unknown"
+      },
+      {
+        "name": "Birdie Cafe",
+        "status": "open"
+      },
+      {
+        "name": "3Bros Takeout",
+        "status": "open"
+      }
+    ]
   },
   "pending_ops_notifications": [],
   "ops_notification_receipts": [
