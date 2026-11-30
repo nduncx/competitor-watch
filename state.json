@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-11-30T14:57:26.262938+01:00",
+  "last_observed_at": "2026-11-30T14:59:26.261513+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -157,7 +157,7 @@
     },
     {
       "name": "Little Bay",
-      "status": "open",
+      "status": "unknown",
       "notice": "",
       "notice_transcript": [
         {
@@ -182,7 +182,18 @@
         },
         {
           "step": 0,
-          "notices": [],
+          "notices": [
+            {
+              "text": "SAMOSA - VEG Starter\n\nA blend of spiced potatoes and green peas wrapped in our homemade pastry cone and fried until golden brown.\n\nVegetarian\n1\nAdd to order\n\u00a38.50",
+              "buttons": [
+                "",
+                "",
+                "",
+                "Add to order\n\u00a38.50"
+              ],
+              "has_inputs": false
+            }
+          ],
           "phase": "after_add"
         }
       ],
@@ -191,7 +202,7 @@
       "closure_notice_only": false,
       "stale_closure_notice": false,
       "basket_probe": {
-        "passed": true,
+        "passed": false,
         "steps": [
           {
             "phase": "before_item",
@@ -343,21 +354,16 @@
                 "has_inputs": false
               }
             ]
-          },
-          {
-            "phase": "basket_added",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nSAMOSA - VEG Starter\n\u00a38.50\n1\nSubtotal\n\u00a38.50\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a311.79\nAdd special instructions\nCheckout\nTop Selling Items\nStarters / Tapas\nNaans, Rotis & Paranthas\nStarter Sharing Platters\nMains - Served from 12:00 - 3:00 / 6:30pm-10:30pm\nSalads-Vegetarian\nRice Dishes\nSide Dishes\nBay Kids\nDesserts\nWhite Wines\nRose Wines\nRed Wines\nBeers & Ciders\nTop Selling Items\nA quick look at our top sellers chosen by you!\nCHICKEN MURGH MAKHANI\nLittle Bay recommends. Traditional North Indian style butter chicken simmered in a rich gravy of tomatoes, cream, butter and spices.\n\u00a318.75\nMURGH KORMA ~ Chicken\nTender pieces of chicken tempered by a cool coconut milk & fresh cream curry.\n\u00a317.95\nDHABA LAMB CURRY\nSlow braised lamb chunks marinated in whole spices and slow cooked to perfection in our homemade tomato and onion curry.\n\u00a319.95\nTANDOORI ACHARI CHICKEN TIKKA\nBoneless chicken pieces marinated in a zesty, tangy pickle and chargrilled to perfection.\n\u00a315.95\nPUNJABI MURGH CURRY\nOld Delhi chicken curry simmered in a sauce of browned garlic, tomato, onions & spices.\n\u00a317.55\nStarters / Tapas\nMurgh Kalimiri Shorba\n1\nSAMOSA - VEG Starter\nA blend of spiced potatoes and green peas wrapped in our homemade pastry cone and fried until golden brown.\n\u00a38.50\nVegetarian\nLAMB MEAT SAMOSA - Starter\nA deliciously fragrant dish of ground lamb and spiced peas wrapped in our homemade pastry cone, fried until crisp & golden brown.\n\u00a38.95\nPUDINA MURGH TIKKA ~ Chicken - Starter\nPieces of boneless chicken marinated in a yoghurt, mint & coriander dressing then chargrilled to perfection in the tandoor and served sizzling\n\u00a314.65\nGluten Free\nMURGH 65 ~ Chicken - Starter\nCoated tender pieces of chicken marin",
-            "notices": []
           }
         ],
         "item": "SAMOSA - VEG Starter",
-        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
+        "reason": "notices or ordering unavailable after adding"
       }
     },
     {
       "name": "Pollo Hermano's & Pollo Loco",
-      "status": "open",
-      "notice": "",
+      "status": "venue_closed",
+      "notice": "We are currently closed but you can still pre-order.",
       "notice_transcript": [
         {
           "step": 0,
@@ -378,50 +384,111 @@
         {
           "step": 1,
           "notices": []
-        },
-        {
-          "step": 0,
-          "notices": [],
-          "phase": "after_add"
         }
       ],
       "unresolved_notice": false,
       "order_button_after_notices": true,
       "closure_notice_only": false,
       "stale_closure_notice": false,
-      "basket_probe": {
-        "passed": true,
-        "steps": [
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nFeast on a Whole Chicken, Large Chips, Alioli & 2L Pepsi - all for just \u00a319.50!\nKickstart your day with our Special: Egg, Cheese & Bacon Roll from just \u00a35.70!\nTop Selling Items\nWeekly Offers\nRolls, Wraps and Combos\nChicken\nChips\nSauces\nSides and Salads\nDesserts\nDrinks\nTop Selling Items\nA quick look at our top sellers chosen by you!\nWhole Chicken Men\u00fa\nIncludes: Whole Chicken + Large Chips + Fried Peppers + Alioli Sauce.\n\u00a319.50\nSmall Menu - Half Chicken, Small Chips and Ali Oli\n\u00a310.50\nAfricano\nRoll \u00a34.80, wrap \u00a35.50 or combo \u00a36.80\n\u00a34.80\nSpecial: Egg, Cheese & Bacon Roll\nRoll \u00a35.70, wrap \u00a36.20 or combo \u00a37.00\n\u00a35.70\nTikka\nRoll \u00a34.80, wrap \u00a35.50 or combo \u00a36.80\n\u00a34.80\nWeekly Offers\nWeekly Offers available from 11am\nWhole Chicken, Large Chips, Mini Cordon and Ali Oli\n\u00a319.50\nWhole Chicken, Large Chips, 2 Rolls and Ali Oli\n\u00a319.00\nSmall Menu - Half Chicken, Small Chips and Ali Oli\n\u00a310.50\nMen\u00fa Croquetas de Pollo\nIncludes: Whole Chicken + Large Chips + Alioli + 4 croquetas de pollo.\n\u00a319.50\nMen\u00fa Croquetas De Rabo de Toro\nIncludes: Whole Chicken + Large Chips + 1 Alioli + 4 croquetas de Rabo de Toro.\n\u00a319.50\nMini Cordon Bleu\nper unit\n\u00a31.00\nKids Meal - Nuggets and Chips\n\u00a35.00\nMen\u00fa Russian Salad\nIncludes: Whole Chicken + Large Chips + Alioli + Russian Salad.\n\u00a319.50\nWhole Chicken Men\u00fa\nIncludes: Whole Chicken + Large Chips + Fried Peppers + Alioli Sauce.\n\u00a319.50\nMenu Offer Pepsi\nIncludes: Whole Chicken + Large Chips + Alioli + 2L Pepsi.\n\u00a319.50\nRolls, Wraps and Combos\nAvailable from 11:00am\nSpecial: Egg, Cheese & Bacon Roll\nRoll \u00a35.70, wrap \u00a36.20 or combo \u00a37.00\n\u00a35.70\nPlain\nRoll \u00a34.80, wrap \u00a35.50 or combo \u00a36.80\n\u00a34.80\nGarlic\nRoll \u00a34.80, wrap \u00a35.50 or combo \u00a36.80\n\u00a34.80\nAfricano\nRoll \u00a34.80, w",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nFeast on a Whole Chicken, Large Chips, Alioli & 2L Pepsi - all for just \u00a319.50!\nKickstart your day with our Special: Egg, Cheese & Bacon Roll from just \u00a35.70!\nTop Selling Items\nWeekly Offers\nRolls, Wraps and Combos\nChicken\nChips\nSauces\nSides and Salads\nDesserts\nDrinks\nTop Selling Items\nA quick look at our top sellers chosen by you!\nWhole Chicken Men\u00fa\nIncludes: Whole Chicken + Large Chips + Fried Peppers + Alioli Sauce.\n\u00a319.50\nSmall Menu - Half Chicken, Small Chips and Ali Oli\n\u00a310.50\nAfricano\nRoll \u00a34.80, wrap \u00a35.50 or combo \u00a36.80\n\u00a34.80\nSpecial: Egg, Cheese & Bacon Roll\nRoll \u00a35.70, wrap \u00a36.20 or combo \u00a37.00\n\u00a35.70\nTikka\nRoll \u00a34.80, wrap \u00a35.50 or combo \u00a36.80\n\u00a34.80\nWeekly Offers\nWeekly Offers available from 11am\nWhole Chicken, Large Chips, Mini Cordon and Ali Oli\n\u00a319.50\nWhole Chicken, Large Chips, 2 Rolls and Ali Oli\n\u00a319.00\nSmall Menu - Half Chicken, Small Chips and Ali Oli\n\u00a310.50\nMen\u00fa Croquetas de Pollo\nIncludes: Whole Chicken + Large Chips + Alioli + 4 croquetas de pollo.\n\u00a319.50\nMen\u00fa Croquetas De Rabo de Toro\nIncludes: Whole Chicken + Large Chips + 1 Alioli + 4 croquetas de Rabo de Toro.\n\u00a319.50\nMini Cordon Bleu\nper unit\n\u00a31.00\nKids Meal - Nuggets and Chips\n\u00a35.00\nMen\u00fa Russian Salad\nIncludes: Whole Chicken + Large Chips + Alioli + Russian Salad.\n\u00a319.50\nWhole Chicken Men\u00fa\nIncludes: Whole Chicken + Large Chips + Fried Peppers + Alioli Sauce.\n\u00a319.50\nMenu Offer Pepsi\nIncludes: Whole Chicken + Large Chips + Alioli + 2L Pepsi.\n\u00a319.50\nRolls, Wraps and Combos\nAvailable from 11:00am\nSpecial: Egg, Cheese & Bacon Roll\nRoll \u00a35.70, wrap \u00a36.20 or combo \u00a37.00\n\u00a35.70\nPlain\nRoll \u00a34.80, wrap \u00a35.50 or combo \u00a36.80\n\u00a34.80\nGarlic\nRoll \u00a34.80, wrap \u00a35.50 or combo \u00a36.80\n\u00a34.80\nAfricano\nRoll \u00a34.80, w",
-            "notices": [
-              {
-                "text": "Small Menu - Half Chicken, Small Chips and Ali Oli\n1\nAdd to order\n\u00a310.50",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a310.50"
-                ],
-                "has_inputs": false
-              }
-            ]
-          },
-          {
-            "phase": "basket_added",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nSmall Menu - Half Chicken, Small Chips and Ali Oli\n\u00a310.50\n1\nSubtotal\n\u00a310.50\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a313.79\nAdd special instructions\nCheckout\nFeast on a Whole Chicken, Large Chips, Alioli & 2L Pepsi - all for just \u00a319.50!\nKickstart your day with our Special: Egg, Cheese & Bacon Roll from just \u00a35.70!\nTop Selling Items\nWeekly Offers\nRolls, Wraps and Combos\nChicken\nChips\nSauces\nSides and Salads\nDesserts\nDrinks\nTop Selling Items\nA quick look at our top sellers chosen by you!\nWhole Chicken Men\u00fa\nIncludes: Whole Chicken + Large Chips + Fried Peppers + Alioli Sauce.\n\u00a319.50\n1\nSmall Menu - Half Chicken, Small Chips and Ali Oli\n\u00a310.50\nAfricano\nRoll \u00a34.80, wrap \u00a35.50 or combo \u00a36.80\n\u00a34.80\nSpecial: Egg, Cheese & Bacon Roll\nRoll \u00a35.70, wrap \u00a36.20 or combo \u00a37.00\n\u00a35.70\nTikka\nRoll \u00a34.80, wrap \u00a35.50 or combo \u00a36.80\n\u00a34.80\nWeekly Offers\nWeekly Offers available from 11am\nWhole Chicken, Large Chips, Mini Cordon and Ali Oli\n\u00a319.50\nWhole Chicken, Large Chips, 2 Rolls and Ali Oli\n\u00a319.00\n1\nSmall Menu - Half Chicken, Small Chips and Ali Oli\n\u00a310.50\nMen\u00fa Croquetas de Pollo\nIncludes: Whole Chicken + Large Chips + Alioli + 4 croquetas de pollo.\n\u00a319.50\nMen\u00fa Croquetas De Rabo de Toro\nIncludes: Whole Chicken + Large Chips + 1 Alioli + 4 croquetas de Rabo de Toro.\n\u00a319.50\nMini Cordon Bleu\nper unit\n\u00a31.00\nKids Meal - Nuggets and Chips\n\u00a35.00\nMen\u00fa Russian Salad\nIncludes: Whole Chicken + Large Chips + Alioli + Russian Salad.\n\u00a319.50\nWhole Chicken Men\u00fa\nIncludes: Whole Chicken + Large Chips + Fried Peppers + Alioli Sauce.\n\u00a319.50\nMenu Offer Pepsi\nIncludes: Whole Chicken + Large Chips + Alioli + 2L Pepsi.\n\u00a319.50\nRolls, Wraps and Combos\nAvailable from 11:00am\nSpecial: Egg, Cheese & Bacon Roll\nRoll \u00a35.70, wrap \u00a3",
-            "notices": []
-          }
-        ],
-        "item": "Small Menu - Half Chicken, Small Chips and Ali Oli",
-        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
-      }
+      "basket_probe": {}
+    },
+    {
+      "name": "Solo Express",
+      "status": "venue_closed",
+      "notice": "We are currently closed but you can still pre-order.",
+      "notice_transcript": [
+        {
+          "step": 0,
+          "notices": [
+            {
+              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
+              "buttons": [
+                "Accept all",
+                "Reject non-essential",
+                "Manage cookies",
+                ""
+              ],
+              "has_inputs": false
+            }
+          ],
+          "action": "Reject non-essential"
+        },
+        {
+          "step": 1,
+          "notices": []
+        }
+      ],
+      "unresolved_notice": false,
+      "order_button_after_notices": true,
+      "closure_notice_only": false,
+      "stale_closure_notice": false,
+      "basket_probe": {}
+    },
+    {
+      "name": "Southside Rotisserie",
+      "status": "venue_closed",
+      "notice": "We are currently closed but you can still pre-order.",
+      "notice_transcript": [
+        {
+          "step": 0,
+          "notices": [
+            {
+              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
+              "buttons": [
+                "Accept all",
+                "Reject non-essential",
+                "Manage cookies",
+                ""
+              ],
+              "has_inputs": false
+            }
+          ],
+          "action": "Reject non-essential"
+        },
+        {
+          "step": 1,
+          "notices": []
+        }
+      ],
+      "unresolved_notice": false,
+      "order_button_after_notices": true,
+      "closure_notice_only": false,
+      "stale_closure_notice": false,
+      "basket_probe": {}
+    },
+    {
+      "name": "Trafalgar",
+      "status": "venue_closed",
+      "notice": "We are currently closed but you can still pre-order.",
+      "notice_transcript": [
+        {
+          "step": 0,
+          "notices": [
+            {
+              "text": "Order to your home and get 10% Off and FREE Delivery! Discount automatically deducted at checkout\nOK",
+              "buttons": [
+                "OK"
+              ],
+              "has_inputs": false
+            },
+            {
+              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
+              "buttons": [
+                "Accept all",
+                "Reject non-essential",
+                "Manage cookies",
+                ""
+              ],
+              "has_inputs": false
+            }
+          ]
+        }
+      ],
+      "unresolved_notice": true,
+      "order_button_after_notices": false,
+      "closure_notice_only": false,
+      "stale_closure_notice": false,
+      "basket_probe": {}
     }
   ],
   "notification_receipts": [
@@ -928,9 +995,9 @@
   ],
   "recovery_streak": 0,
   "last_result": "open",
-  "last_confirmed_at": "2026-11-30T14:57:26.262938+01:00",
+  "last_confirmed_at": "2026-11-30T14:59:26.261513+01:00",
   "last_sample_check": {
-    "at": "2026-11-30T14:57:26.262938+01:00",
+    "at": "2026-11-30T14:59:26.261513+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
