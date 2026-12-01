@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-01T19:57:51.800757+01:00",
+  "last_observed_at": "2026-12-01T19:59:51.800714+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -50,7 +50,7 @@
       "basket_probe": {}
     },
     {
-      "name": "Royal Calpe",
+      "name": "OAKBERRY",
       "status": "closed",
       "notice": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.",
       "notice_transcript": [
@@ -87,7 +87,7 @@
       "basket_probe": {}
     },
     {
-      "name": "Starbucks",
+      "name": "The Star Bar",
       "status": "closed",
       "notice": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.",
       "notice_transcript": [
@@ -125,11 +125,6 @@
     }
   ],
   "notification_receipts": [
-    {
-      "id": "2026-11-25T20:17:32.896745+01:00:closed",
-      "subject": "Hungry Monkey is STILL not taking orders (20:17)",
-      "delivered_at": "2026-11-25T20:18:07.305462+01:00"
-    },
     {
       "id": "2026-11-25T20:19:32.897310+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (20:19)",
@@ -624,13 +619,18 @@
       "id": "2026-12-01T19:57:51.800757+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (19:57)",
       "delivered_at": "2026-12-01T19:58:28.487768+01:00"
+    },
+    {
+      "id": "2026-12-01T19:59:51.800714+01:00:closed",
+      "subject": "Hungry Monkey is STILL not taking orders (19:59)",
+      "delivered_at": "2026-12-01T20:00:38.011995+01:00"
     }
   ],
   "recovery_streak": 0,
   "last_result": "closed",
-  "last_confirmed_at": "2026-12-01T19:57:51.800757+01:00",
+  "last_confirmed_at": "2026-12-01T19:59:51.800714+01:00",
   "last_sample_check": {
-    "at": "2026-12-01T19:57:51.800757+01:00",
+    "at": "2026-12-01T19:59:51.800714+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
