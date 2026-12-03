@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-03T16:23:53.235357+01:00",
+  "last_observed_at": "2026-12-03T16:25:53.235273+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -156,75 +156,6 @@
       }
     },
     {
-      "name": "Caffe Bottega",
-      "status": "open",
-      "notice": "",
-      "notice_transcript": [
-        {
-          "step": 0,
-          "notices": [
-            {
-              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
-              "buttons": [
-                "Accept all",
-                "Reject non-essential",
-                "Manage cookies",
-                ""
-              ],
-              "has_inputs": false
-            }
-          ],
-          "action": "Reject non-essential"
-        },
-        {
-          "step": 1,
-          "notices": []
-        },
-        {
-          "step": 0,
-          "notices": [],
-          "phase": "after_add"
-        }
-      ],
-      "unresolved_notice": false,
-      "order_button_after_notices": true,
-      "closure_notice_only": false,
-      "stale_closure_notice": false,
-      "basket_probe": {
-        "passed": true,
-        "steps": [
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nExperience our selected Fish dishes! Rosada al Limone only for \u00a312.50!\nEnjoy our Special Scampi Sambuca for just \u00a314 - a must-try Italian delicacy!\nTop Selling Items\nBreakfast Menu\nAntipasti\nPesce e Carni\nPasta\nDalla Griglia\nSpecials\nSides\nDolce e Gelato\nSoft Drinks\nItalian White Wines\nItalian Red Wines\nSpanish Red Wines\nHouse Wine (Red or White)\nSpanish White Wines\nRose Wines\nBeers\nSparkling\nTop Selling Items\nA quick look at our top sellers chosen by you!\nFettuccine Alfredo\nHam and mushrooms in a creamy parmesan sauce\n\u00a39.50\nGrilled Pork Fillets\nserved with chips\n\u00a312.00\nScaloppine alla Milanese\nBreaded beef. Served with chips.\n\u00a314.50\nPollo all' aglio\nChicken breast in a creamy white wine and garlic sauce. Served with chips.\n\u00a313.00\nCallos\n\u00a311.00\nBreakfast Menu\nServered till 12pm\nOmelette & topping of choice\n\u00a34.50\nScrambled egg with salmon\n\u00a35.95\nSausage Baguette\n\u00a34.50\nBacon Baguette\n\u00a34.50\nJamon Iberico Baguette\n\u00a35.00\nJamon Iberico with cheese Baguette\n\u00a36.00\nAntipasti\nZuppa del Giorno\nSoup of the day\n\u00a34.50\nInsalata Caprese\nTomato slices, mozzarella, basil, dressed\n\u00a37.50\nInsalata Greca\nTomato, onions, cucumber, feta, black olives, oregano, dressing\n\u00a37.50\nInsalata con Salmone Affumicato\nSmoked salmon, capers, onions, cream cheese, on a bed of lettuce\n\u00a38.00\nGamberetti alla Diavola\nLangostino Pil Pil or Al Ajillo\n\u00a38.50\nFunghi alla Diavola\nMushrooms Pil Pil or Al Ajillo\n\u00a37.50\nPane all' Aglio\nGarlic bread\n\u00a33.50\nPane all' Aglio con Mozzarella\nGarlic bread with mozzarella\n\u00a34.00\nBruschetta\nGarlic bread topped with chopped tomatoes, marinated in olive oil and garlic\n\u00a34.50\nPesce e Carni\nAll served with vegetables and potatoes\nRosada con Salsa Gambero\nMedallions of white fish, coo",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nExperience our selected Fish dishes! Rosada al Limone only for \u00a312.50!\nEnjoy our Special Scampi Sambuca for just \u00a314 - a must-try Italian delicacy!\nTop Selling Items\nBreakfast Menu\nAntipasti\nPesce e Carni\nPasta\nDalla Griglia\nSpecials\nSides\nDolce e Gelato\nSoft Drinks\nItalian White Wines\nItalian Red Wines\nSpanish Red Wines\nHouse Wine (Red or White)\nSpanish White Wines\nRose Wines\nBeers\nSparkling\nTop Selling Items\nA quick look at our top sellers chosen by you!\nFettuccine Alfredo\nHam and mushrooms in a creamy parmesan sauce\n\u00a39.50\nGrilled Pork Fillets\nserved with chips\n\u00a312.00\nScaloppine alla Milanese\nBreaded beef. Served with chips.\n\u00a314.50\nPollo all' aglio\nChicken breast in a creamy white wine and garlic sauce. Served with chips.\n\u00a313.00\nCallos\n\u00a311.00\nBreakfast Menu\nServered till 12pm\nOmelette & topping of choice\n\u00a34.50\nScrambled egg with salmon\n\u00a35.95\nSausage Baguette\n\u00a34.50\nBacon Baguette\n\u00a34.50\nJamon Iberico Baguette\n\u00a35.00\nJamon Iberico with cheese Baguette\n\u00a36.00\nAntipasti\nZuppa del Giorno\nSoup of the day\n\u00a34.50\nInsalata Caprese\nTomato slices, mozzarella, basil, dressed\n\u00a37.50\nInsalata Greca\nTomato, onions, cucumber, feta, black olives, oregano, dressing\n\u00a37.50\nInsalata con Salmone Affumicato\nSmoked salmon, capers, onions, cream cheese, on a bed of lettuce\n\u00a38.00\nGamberetti alla Diavola\nLangostino Pil Pil or Al Ajillo\n\u00a38.50\nFunghi alla Diavola\nMushrooms Pil Pil or Al Ajillo\n\u00a37.50\nPane all' Aglio\nGarlic bread\n\u00a33.50\nPane all' Aglio con Mozzarella\nGarlic bread with mozzarella\n\u00a34.00\nBruschetta\nGarlic bread topped with chopped tomatoes, marinated in olive oil and garlic\n\u00a34.50\nPesce e Carni\nAll served with vegetables and potatoes\nRosada con Salsa Gambero\nMedallions of white fish, coo",
-            "notices": [
-              {
-                "text": "Pepsi\n1\nAdd to order\n\u00a31.50",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a31.50"
-                ],
-                "has_inputs": false
-              }
-            ]
-          },
-          {
-            "phase": "basket_added",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nPepsi\n\u00a31.50\n1\nSubtotal\n\u00a31.50\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a34.79\nAdd special instructions\nCheckout\nExperience our selected Fish dishes! Rosada al Limone only for \u00a312.50!\nEnjoy our Special Scampi Sambuca for just \u00a314 - a must-try Italian delicacy!\nTop Selling Items\nBreakfast Menu\nAntipasti\nPesce e Carni\nPasta\nDalla Griglia\nSpecials\nSides\nDolce e Gelato\nSoft Drinks\nItalian White Wines\nItalian Red Wines\nSpanish Red Wines\nHouse Wine (Red or White)\nSpanish White Wines\nRose Wines\nBeers\nSparkling\nTop Selling Items\nA quick look at our top sellers chosen by you!\nFettuccine Alfredo\nHam and mushrooms in a creamy parmesan sauce\n\u00a39.50\nGrilled Pork Fillets\nserved with chips\n\u00a312.00\nScaloppine alla Milanese\nBreaded beef. Served with chips.\n\u00a314.50\nPollo all' aglio\nChicken breast in a creamy white wine and garlic sauce. Served with chips.\n\u00a313.00\nCallos\n\u00a311.00\nBreakfast Menu\nServered till 12pm\nOmelette & topping of choice\n\u00a34.50\nScrambled egg with salmon\n\u00a35.95\nSausage Baguette\n\u00a34.50\nBacon Baguette\n\u00a34.50\nJamon Iberico Baguette\n\u00a35.00\nJamon Iberico with cheese Baguette\n\u00a36.00\nAntipasti\nZuppa del Giorno\nSoup of the day\n\u00a34.50\nInsalata Caprese\nTomato slices, mozzarella, basil, dressed\n\u00a37.50\nInsalata Greca\nTomato, onions, cucumber, feta, black olives, oregano, dressing\n\u00a37.50\nInsalata con Salmone Affumicato\nSmoked salmon, capers, onions, cream cheese, on a bed of lettuce\n\u00a38.00\nGamberetti alla Diavola\nLangostino Pil Pil or Al Ajillo\n\u00a38.50\nFunghi alla Diavola\nMushrooms Pil Pil or Al Ajillo\n\u00a37.50\nPane all' Aglio\nGarlic bread\n\u00a33.50\nPane all' Aglio con Mozzarella\nGarlic bread with mozzarella\n\u00a34.00\nBruschetta\nGarlic bread topped with chopped tomatoes, marinated in olive oil and garlic\n\u00a34.50\nPesce e Car",
-            "notices": []
-          }
-        ],
-        "item": "Pepsi",
-        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
-      }
-    },
-    {
       "name": "Bivoo",
       "status": "open",
       "notice": "",
@@ -290,6 +221,75 @@
           }
         ],
         "item": "Coke Classic Large 2L",
+        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
+      }
+    },
+    {
+      "name": "Cafe Louis",
+      "status": "open",
+      "notice": "",
+      "notice_transcript": [
+        {
+          "step": 0,
+          "notices": [
+            {
+              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
+              "buttons": [
+                "Accept all",
+                "Reject non-essential",
+                "Manage cookies",
+                ""
+              ],
+              "has_inputs": false
+            }
+          ],
+          "action": "Reject non-essential"
+        },
+        {
+          "step": 1,
+          "notices": []
+        },
+        {
+          "step": 0,
+          "notices": [],
+          "phase": "after_add"
+        }
+      ],
+      "unresolved_notice": false,
+      "order_button_after_notices": true,
+      "closure_notice_only": false,
+      "stale_closure_notice": false,
+      "basket_probe": {
+        "passed": true,
+        "steps": [
+          {
+            "phase": "before_item",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nDon't miss out our End of the Day Mystery Boxes from just \u00a35 - surprise yourself with a great deal!\nCraving something sweet? Treat yourself to our Waffles, doughnuts & more only from \u00a32.50!\nTop Selling Items\nSalads\nEnd of the Day Mystery Boxes\nCoffee & Tea\nCakes & Desserts\nBreakfast Menu\nLunch Sandwiches\nBreads\nTea\nWater\nWaffles & Other Sweets\nViennoiserie & Danish Pastry\nJuices\nSoft Drinks\nCoffee & Tea (Delta Go-Chill)\nWines\nBeers & Ciders\nSparkling Wine\nTop Selling Items\nA quick look at our top sellers chosen by you!\nPlain Croissant\n\u00a32.95\nCiabatta\nOut of stock\nClub Sandwich\nChicken breast, bacon, lettuce, tomato slice, mayonnaise\n\u00a36.30\nPlain Sourdough 1kg\n\u00a36.75\nCinnamon Rolls\n\u00a33.95\nSalads\nCaesar salad\nlettuce, chicken, bacon, parmesan cheese, crutons & caesar dressing\n\u00a37.65\nGreek Yogurt & Granola\n\u00a34.35\nChia Pudding\n\u00a34.35\nTuna salad\nlettuce, tuna, boiled egg, cucumber, onion, cherry tomatoes & olive oil dressing\n\u00a37.10\nEnd of the Day Mystery Boxes\nAvailable from 5PM till 6PM\nMystery Box - Guaranteed 1 x bread and 1 x sandwich\n\u00a315.00\nMystery Box - Guaranteed One Bread\n\u00a310.00\nPackages End of day mystery box\nA mystery box in every sense of the word. Complete pot luck with the potential to be massively suprised!\n\u00a35.00\nCoffee & Tea\nEspresso\nSmall Size\n\u00a32.40\nDouble Espresso\nMedium Size\n\u00a32.85\nCortado\n\u00a33.10\nAmericano\n\u00a32.60\nFlat White\n\u00a33.40\nCappuccino\n\u00a32.90\nHot Chocolate\n\u00a33.90\nWhite Coffee\n\u00a32.90\nLatte\n\u00a32.90\nCaf\u00e9 Mocha\n\u00a33.40\nCoffee syrup\nAdd your fav syrup in your coffee!\n\u00a30.90\nCakes & Desserts\nMacarons (Assorted Flavours & Colours)\n\u00a32.40\nBox of Macarons (Assorted Flavours & Colours)\n\u00a322.00\nPistachio & White chocolate pie\n\u00a34.25\nCheesecake\nOut of stock\nLemon & Meringue Tart\n\u00a34",
+            "notices": []
+          },
+          {
+            "phase": "item_dialog",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nDon't miss out our End of the Day Mystery Boxes from just \u00a35 - surprise yourself with a great deal!\nCraving something sweet? Treat yourself to our Waffles, doughnuts & more only from \u00a32.50!\nTop Selling Items\nSalads\nEnd of the Day Mystery Boxes\nCoffee & Tea\nCakes & Desserts\nBreakfast Menu\nLunch Sandwiches\nBreads\nTea\nWater\nWaffles & Other Sweets\nViennoiserie & Danish Pastry\nJuices\nSoft Drinks\nCoffee & Tea (Delta Go-Chill)\nWines\nBeers & Ciders\nSparkling Wine\nTop Selling Items\nA quick look at our top sellers chosen by you!\nPlain Croissant\n\u00a32.95\nCiabatta\nOut of stock\nClub Sandwich\nChicken breast, bacon, lettuce, tomato slice, mayonnaise\n\u00a36.30\nPlain Sourdough 1kg\n\u00a36.75\nCinnamon Rolls\n\u00a33.95\nSalads\nCaesar salad\nlettuce, chicken, bacon, parmesan cheese, crutons & caesar dressing\n\u00a37.65\nGreek Yogurt & Granola\n\u00a34.35\nChia Pudding\n\u00a34.35\nTuna salad\nlettuce, tuna, boiled egg, cucumber, onion, cherry tomatoes & olive oil dressing\n\u00a37.10\nEnd of the Day Mystery Boxes\nAvailable from 5PM till 6PM\nMystery Box - Guaranteed 1 x bread and 1 x sandwich\n\u00a315.00\nMystery Box - Guaranteed One Bread\n\u00a310.00\nPackages End of day mystery box\nA mystery box in every sense of the word. Complete pot luck with the potential to be massively suprised!\n\u00a35.00\nCoffee & Tea\nEspresso\nSmall Size\n\u00a32.40\nDouble Espresso\nMedium Size\n\u00a32.85\nCortado\n\u00a33.10\nAmericano\n\u00a32.60\nFlat White\n\u00a33.40\nCappuccino\n\u00a32.90\nHot Chocolate\n\u00a33.90\nWhite Coffee\n\u00a32.90\nLatte\n\u00a32.90\nCaf\u00e9 Mocha\n\u00a33.40\nCoffee syrup\nAdd your fav syrup in your coffee!\n\u00a30.90\nCakes & Desserts\nMacarons (Assorted Flavours & Colours)\n\u00a32.40\nBox of Macarons (Assorted Flavours & Colours)\n\u00a322.00\nPistachio & White chocolate pie\n\u00a34.25\nCheesecake\nOut of stock\nLemon & Meringue Tart\n\u00a34",
+            "notices": [
+              {
+                "text": "Coke\n\nCan\n\n1\nAdd to order\n\u00a32.30",
+                "buttons": [
+                  "",
+                  "",
+                  "",
+                  "Add to order\n\u00a32.30"
+                ],
+                "has_inputs": false
+              }
+            ]
+          },
+          {
+            "phase": "basket_added",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nCoke\n\u00a32.30\n1\nSubtotal\n\u00a32.30\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a35.59\nAdd special instructions\nCheckout\nDon't miss out our End of the Day Mystery Boxes from just \u00a35 - surprise yourself with a great deal!\nCraving something sweet? Treat yourself to our Waffles, doughnuts & more only from \u00a32.50!\nTop Selling Items\nSalads\nEnd of the Day Mystery Boxes\nCoffee & Tea\nCakes & Desserts\nBreakfast Menu\nLunch Sandwiches\nBreads\nTea\nWater\nWaffles & Other Sweets\nViennoiserie & Danish Pastry\nJuices\nSoft Drinks\nCoffee & Tea (Delta Go-Chill)\nWines\nBeers & Ciders\nSparkling Wine\nTop Selling Items\nA quick look at our top sellers chosen by you!\nPlain Croissant\n\u00a32.95\nCiabatta\nOut of stock\nClub Sandwich\nChicken breast, bacon, lettuce, tomato slice, mayonnaise\n\u00a36.30\nPlain Sourdough 1kg\n\u00a36.75\nCinnamon Rolls\n\u00a33.95\nSalads\nCaesar salad\nlettuce, chicken, bacon, parmesan cheese, crutons & caesar dressing\n\u00a37.65\nGreek Yogurt & Granola\n\u00a34.35\nChia Pudding\n\u00a34.35\nTuna salad\nlettuce, tuna, boiled egg, cucumber, onion, cherry tomatoes & olive oil dressing\n\u00a37.10\nEnd of the Day Mystery Boxes\nAvailable from 5PM till 6PM\nMystery Box - Guaranteed 1 x bread and 1 x sandwich\n\u00a315.00\nMystery Box - Guaranteed One Bread\n\u00a310.00\nPackages End of day mystery box\nA mystery box in every sense of the word. Complete pot luck with the potential to be massively suprised!\n\u00a35.00\nCoffee & Tea\nEspresso\nSmall Size\n\u00a32.40\nDouble Espresso\nMedium Size\n\u00a32.85\nCortado\n\u00a33.10\nAmericano\n\u00a32.60\nFlat White\n\u00a33.40\nCappuccino\n\u00a32.90\nHot Chocolate\n\u00a33.90\nWhite Coffee\n\u00a32.90\nLatte\n\u00a32.90\nCaf\u00e9 Mocha\n\u00a33.40\nCoffee syrup\nAdd your fav syrup in your coffee!\n\u00a30.90\nCakes & Desserts\nMacarons (Assorted Flavours & Colours)\n\u00a32.40\nBox of Macarons (Assorted Flavours & Colour",
+            "notices": []
+          }
+        ],
+        "item": "Coke",
         "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
       }
     }
@@ -798,9 +798,9 @@
   ],
   "recovery_streak": 0,
   "last_result": "open",
-  "last_confirmed_at": "2026-12-03T16:23:53.235357+01:00",
+  "last_confirmed_at": "2026-12-03T16:25:53.235273+01:00",
   "last_sample_check": {
-    "at": "2026-12-03T16:23:53.235357+01:00",
+    "at": "2026-12-03T16:25:53.235273+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
