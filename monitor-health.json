@@ -1,15 +1,15 @@
 {
-  "last_attempt_started_at": "2026-12-03T11:01:24.860514+01:00",
-  "last_attempt_finished_at": "2026-12-03T11:02:18.075848+01:00",
+  "last_attempt_started_at": "2026-12-03T11:03:24.860613+01:00",
+  "last_attempt_finished_at": "2026-12-03T11:04:18.225511+01:00",
   "last_exit_code": 0,
   "run_id": "47063341965",
   "status": "healthy",
   "session_stops_at": "2026-12-03T14:05:24.852480+01:00",
-  "next_check_at": "2026-12-03T11:03:24.860514+01:00",
+  "next_check_at": "2026-12-03T11:05:24.860613+01:00",
   "consecutive_failures": 0,
-  "last_success_at": "2026-12-03T11:02:18.075848+01:00",
+  "last_success_at": "2026-12-03T11:04:18.225511+01:00",
   "notification_delivery_confirmed": true,
-  "last_website_read_at": "2026-12-03T11:02:18.075848+01:00",
+  "last_website_read_at": "2026-12-03T11:04:18.225511+01:00",
   "ops_notification_delivery_confirmed": true,
   "ops_delivery_status": "healthy"
 }
