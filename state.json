@@ -1,8 +1,8 @@
 {
-  "status": "closed",
-  "since": "2026-12-03T19:16:26.560879+01:00",
-  "alerted": true,
-  "notice": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.",
+  "status": "open",
+  "since": "2026-12-03T19:32:26.560597+01:00",
+  "alerted": false,
+  "notice": "",
   "last_checked_date": "2026-12-03",
   "applied_recoveries": [
     "2026-09-25-missed-closure-reopening",
@@ -10,23 +10,16 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-03T19:30:26.564190+01:00",
+  "last_observed_at": "2026-12-03T19:32:26.560597+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
       "status": "open",
-      "notice": "Everyone is a Hungry Monkey today! To avoid delays and to maintain optimal service, we will resume our deliveries at 19:30pm. Our apologies for the inconvenience caused.",
+      "notice": "",
       "notice_transcript": [
         {
           "step": 0,
           "notices": [
-            {
-              "text": "Everyone is a Hungry Monkey today! To avoid delays and to maintain optimal service, we will resume our deliveries at 19:30pm. Our apologies for the inconvenience caused.\nOK",
-              "buttons": [
-                "OK"
-              ],
-              "has_inputs": false
-            },
             {
               "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
               "buttons": [
@@ -42,19 +35,6 @@
         },
         {
           "step": 1,
-          "notices": [
-            {
-              "text": "Everyone is a Hungry Monkey today! To avoid delays and to maintain optimal service, we will resume our deliveries at 19:30pm. Our apologies for the inconvenience caused.\nOK",
-              "buttons": [
-                "OK"
-              ],
-              "has_inputs": false
-            }
-          ],
-          "action": "OK"
-        },
-        {
-          "step": 2,
           "notices": []
         },
         {
@@ -65,8 +45,8 @@
       ],
       "unresolved_notice": false,
       "order_button_after_notices": true,
-      "closure_notice_only": true,
-      "stale_closure_notice": true,
+      "closure_notice_only": false,
+      "stale_closure_notice": false,
       "basket_probe": {
         "passed": true,
         "steps": [
@@ -172,24 +152,17 @@
           }
         ],
         "item": "Southern Fried Chicken Strips",
-        "reason": "item appeared in fresh basket despite earlier dismissed closure notice; no current refusal or pre-order"
+        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
       }
     },
     {
       "name": "TopDogs Gibraltar",
       "status": "open",
-      "notice": "Everyone is a Hungry Monkey today! To avoid delays and to maintain optimal service, we will resume our deliveries at 19:30pm. Our apologies for the inconvenience caused.",
+      "notice": "",
       "notice_transcript": [
         {
           "step": 0,
           "notices": [
-            {
-              "text": "Everyone is a Hungry Monkey today! To avoid delays and to maintain optimal service, we will resume our deliveries at 19:30pm. Our apologies for the inconvenience caused.\nOK",
-              "buttons": [
-                "OK"
-              ],
-              "has_inputs": false
-            },
             {
               "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
               "buttons": [
@@ -205,19 +178,6 @@
         },
         {
           "step": 1,
-          "notices": [
-            {
-              "text": "Everyone is a Hungry Monkey today! To avoid delays and to maintain optimal service, we will resume our deliveries at 19:30pm. Our apologies for the inconvenience caused.\nOK",
-              "buttons": [
-                "OK"
-              ],
-              "has_inputs": false
-            }
-          ],
-          "action": "OK"
-        },
-        {
-          "step": 2,
           "notices": []
         },
         {
@@ -228,8 +188,8 @@
       ],
       "unresolved_notice": false,
       "order_button_after_notices": true,
-      "closure_notice_only": true,
-      "stale_closure_notice": true,
+      "closure_notice_only": false,
+      "stale_closure_notice": false,
       "basket_probe": {
         "passed": true,
         "steps": [
@@ -261,7 +221,7 @@
           }
         ],
         "item": "Coke",
-        "reason": "item appeared in fresh basket despite earlier dismissed closure notice; no current refusal or pre-order"
+        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
       }
     },
     {
@@ -335,11 +295,6 @@
     }
   ],
   "notification_receipts": [
-    {
-      "id": "2026-11-29T19:15:36.203494+01:00:closed",
-      "subject": "Hungry Monkey is STILL not taking orders (19:15)",
-      "delivered_at": "2026-11-29T19:16:11.930925+01:00"
-    },
     {
       "id": "2026-11-29T19:17:36.204007+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (19:17)",
@@ -834,21 +789,22 @@
       "id": "2026-12-03T19:30:26.564190+01:00:closed",
       "subject": "Hungry Monkey: 19:30 check unconfirmed - last confirmed not taking orders at 19:28",
       "delivered_at": "2026-12-03T19:31:21.457936+01:00"
+    },
+    {
+      "id": "2026-12-03T19:32:26.560597+01:00:open",
+      "subject": "Hungry Monkey is taking orders again (19:32) - basket test passed",
+      "delivered_at": "2026-12-03T19:33:19.151357+01:00"
     }
   ],
-  "recovery_streak": 1,
+  "recovery_streak": 0,
   "last_result": "open",
-  "last_confirmed_at": "2026-12-03T19:28:26.560656+01:00",
+  "last_confirmed_at": "2026-12-03T19:32:26.560597+01:00",
   "last_sample_check": {
-    "at": "2026-12-03T19:30:26.564190+01:00",
+    "at": "2026-12-03T19:32:26.560597+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
   "ops_notification_receipts": [
-    {
-      "id": "2026-11-01T20:43:59.166136+01:00:open",
-      "delivered_at": "2026-11-01T20:44:54.371174+01:00"
-    },
     {
       "id": "2026-11-04T17:35:06.004409+01:00:closed",
       "delivered_at": "2026-11-04T17:35:42.473877+01:00"
@@ -1244,7 +1200,10 @@
     {
       "id": "2026-12-03T19:16:26.560879+01:00:closed",
       "delivered_at": "2026-12-03T19:17:04.055593+01:00"
+    },
+    {
+      "id": "2026-12-03T19:32:26.560597+01:00:open",
+      "delivered_at": "2026-12-03T19:33:19.316821+01:00"
     }
-  ],
-  "recovery_candidate_at": "2026-12-03T19:30:26.564190+01:00"
+  ]
 }
