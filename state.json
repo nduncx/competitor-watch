@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-03T20:12:26.564076+01:00",
+  "last_observed_at": "2026-12-03T20:14:26.563903+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -233,13 +233,6 @@
           "step": 0,
           "notices": [
             {
-              "text": "10% Discount and FREE DELIVERY across the full menu!\nOK",
-              "buttons": [
-                "OK"
-              ],
-              "has_inputs": false
-            },
-            {
               "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
               "buttons": [
                 "Accept all",
@@ -249,11 +242,16 @@
               ],
               "has_inputs": false
             }
-          ]
+          ],
+          "action": "Reject non-essential"
+        },
+        {
+          "step": 1,
+          "notices": []
         }
       ],
-      "unresolved_notice": true,
-      "order_button_after_notices": false,
+      "unresolved_notice": false,
+      "order_button_after_notices": true,
       "closure_notice_only": false,
       "stale_closure_notice": false,
       "basket_probe": {}
@@ -832,9 +830,9 @@
   ],
   "recovery_streak": 0,
   "last_result": "open",
-  "last_confirmed_at": "2026-12-03T20:12:26.564076+01:00",
+  "last_confirmed_at": "2026-12-03T20:14:26.563903+01:00",
   "last_sample_check": {
-    "at": "2026-12-03T20:12:26.564076+01:00",
+    "at": "2026-12-03T20:14:26.563903+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
