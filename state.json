@@ -126,11 +126,6 @@
   ],
   "notification_receipts": [
     {
-      "id": "2026-12-01T20:05:51.801022+01:00:closed",
-      "subject": "Hungry Monkey is STILL not taking orders (20:05)",
-      "delivered_at": "2026-12-01T20:06:27.938781+01:00"
-    },
-    {
       "id": "2026-12-01T20:07:51.798553+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (20:07)",
       "delivered_at": "2026-12-01T20:08:27.083265+01:00"
@@ -624,14 +619,38 @@
       "id": "2026-12-04T19:38:13.790500+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (19:38)",
       "delivered_at": "2026-12-04T19:38:48.262013+01:00"
+    },
+    {
+      "id": "monitor:2026-12-04T19:40:13.722284+01:00:failed",
+      "subject": "Competitor Watch: monitoring problem",
+      "delivered_at": "2026-12-04T19:41:37.025711+01:00"
     }
   ],
   "recovery_streak": 0,
   "last_result": "closed",
   "last_confirmed_at": "2026-12-04T19:38:13.790500+01:00",
   "last_sample_check": {
-    "at": "2026-12-04T19:38:13.790500+01:00",
-    "eligible": true
+    "at": "2026-12-04T19:40:13.790692+01:00",
+    "eligible": false,
+    "exclusions_confirmed": false,
+    "venues": [
+      {
+        "name": "Essaouira",
+        "status": "unknown"
+      },
+      {
+        "name": "TopDogs Gibraltar",
+        "status": "open"
+      },
+      {
+        "name": "Royal Calpe",
+        "status": "open"
+      },
+      {
+        "name": "Starbucks",
+        "status": "open"
+      }
+    ]
   },
   "pending_ops_notifications": [],
   "ops_notification_receipts": [
