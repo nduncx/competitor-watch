@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-04T23:00:13.946610+01:00",
+  "last_observed_at": "2026-12-04T23:02:13.946915+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -223,40 +223,6 @@
         "item": "Pepsi Can",
         "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
       }
-    },
-    {
-      "name": "Donations, Gifts, Vouchers and Bags!",
-      "status": "unknown",
-      "notice": "",
-      "notice_transcript": [
-        {
-          "step": 0,
-          "notices": [
-            {
-              "text": "Donate, Vouchers, Gifts or Bag For Life ?\nDonate \u00a32 - Get a \u00a32 Hungry Monkey Voucher\nLimited Edition Monkey!\nHungry Monkey Vouchers\nGifts\nBag For Life\nContinue",
-              "buttons": [
-                "Continue"
-              ],
-              "has_inputs": false
-            },
-            {
-              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
-              "buttons": [
-                "Accept all",
-                "Reject non-essential",
-                "Manage cookies",
-                ""
-              ],
-              "has_inputs": false
-            }
-          ]
-        }
-      ],
-      "unresolved_notice": true,
-      "order_button_after_notices": false,
-      "closure_notice_only": false,
-      "stale_closure_notice": false,
-      "basket_probe": {}
     },
     {
       "name": "Shack 2",
@@ -832,9 +798,9 @@
   ],
   "recovery_streak": 0,
   "last_result": "open",
-  "last_confirmed_at": "2026-12-04T23:00:13.946610+01:00",
+  "last_confirmed_at": "2026-12-04T23:02:13.946915+01:00",
   "last_sample_check": {
-    "at": "2026-12-04T23:00:13.946610+01:00",
+    "at": "2026-12-04T23:02:13.946915+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
