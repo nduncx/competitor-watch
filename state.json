@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-04T20:34:13.793441+01:00",
+  "last_observed_at": "2026-12-04T20:36:13.794617+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -226,6 +226,28 @@
     },
     {
       "name": "Salt n Pepper Kitchen",
+      "status": "unknown",
+      "notice": "",
+      "notice_transcript": [
+        {
+          "step": 0,
+          "notices": [
+            {
+              "text": "Sorry we're offline\nWe're not currently accepting online orders. Please try again at a later date.",
+              "buttons": [],
+              "has_inputs": false
+            }
+          ]
+        }
+      ],
+      "unresolved_notice": true,
+      "order_button_after_notices": false,
+      "closure_notice_only": false,
+      "stale_closure_notice": false,
+      "basket_probe": {}
+    },
+    {
+      "name": "Special Olympics Cafe",
       "status": "open",
       "notice": "",
       "notice_transcript": [
@@ -264,20 +286,20 @@
         "steps": [
           {
             "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nCrispy, bold & seriously satisfying - Grab your favourite Salt n Pepper Spice Bag from just \u00a35.95!\nNo fuss, no frills. Just honest to goodess Butties from \u00a32.50!\nTop Selling Items\nNEW! Salt 'n' Pepper Spice Bags\nOur Classic Salt 'n' Pepper Dishes\nSalt 'n' Pepper Wrap & Burger Bun\nButties\nSunday Roast\nStarters\nMains\nSandwiches, Wraps & Baguettes\nBeef Burgers\nChicken Burgers\nPulled Pork & Lamb Burgers\nFish & Vegan Burgers\nBuild Your Own Burger\nSides\nKids Meals\nSoft Drinks\nBeers & Ciders\nWines\nTop Selling Items\nA quick look at our top sellers chosen by you!\nSmoky BBQ Rack of Ribs\nTender, slow-cooked honey glazed ribs in a rich smoky BBQ sauce. Served with chips\n\u00a313.95\nBob Marley Reggae Reggae Burger\nHomemade beef patty, lettuce, tomato, red onion, Reggae Reggae Sauce. Comes with homemade chips.\n\u00a313.95\nSausage and Mash\nHearty sausages on a bed of creamy mash (or fries) with rich gravy\n\u00a310.95\nGluten Free\nNew! Salt n Pepper Crunchy Punchy Prawns\nChoose from Starter and Main Dish size\n\u00a39.95\nNEW! Salt 'n' Pepper Spice Bags\nSalt n Pepper Chicken Spice Bag\nStir-fried chicken strips and chips with a fragrant mix of chilli, peppers, onions, and our signature salt n pepper seasoning. Served with side of our chip shop curry sauce.\n\u00a38.95\nSalt n Pepper Chicken Sharing Spice Bag\nStir-fried chicken strips and chips with a fragrant mix of chilli, peppers, onions, and our signature salt n pepper seasoning. Served with side of our chip shop curry sauce.\n\u00a313.95\nSalt n Pepper Chicken Wings Spice Bag\nStir-fried chicken wings and chips with a fragrant mix of chilli, peppers, onions, and our signature salt n pepper seasoning. Served with side of our chip shop curry sauce.\n\u00a36.95\nSalt n Pepper",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nSpecial Olympics Cafe\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our variety of Combis: Chicken Tikka, Lemon Chicken & more, with chips or rice only for \u00a38.15!\nOur irresistible Smash Burgers served in a brioche bun only from \u00a36.90!\nL\nLaunch Deals\nTop Selling Items\nEggs on Toast\nBreakfast\nWaffles\nSandwiches\nTapas & Snacks\nHot Rolls\nCold Rolls\nHot Food & Mains\nSmash Burgers\nBYOB - Build Your Own Burger\nHouse Specials\nKids Meals\nSides\nSoft Drinks\nLaunch Deals\nSmash Night for Two\n2 Double Smash burgers, Large Chips and 2 soft drinks of your choice. Launch week deal, normally \u00a328.10.\n\u00a322.50\nTop Selling Items\nA quick look at our top sellers chosen by you!\nBreakfast Roll\nTwo fried eggs, two rashers of bacon and two pork sausages in a roll, with your choice of sauce.\n\u00a37.70\nChicken Africano Roll\nChicken fillet with Africano spice, mayo and grilled onions in a roll.\n\u00a36.30\nDouble Smash: 2 Beef Patties with Cheese\nTwo smashed beef patties with two slices of cheese.\n\u00a310.30\nChicken Tikka Combo\nChicken tikka. Served with chips, rice, or half and half.\n\u00a39.00\nEggs on Toast\nHuevos con Tostada\n2 Fried Eggs on Toast\nTwo fried eggs on toast.\n\u00a34.50\n2 Scrambled Eggs on Toast\nTwo scrambled eggs on toast.\n\u00a34.50\n2 Fried Eggs + 2 Bacon on Toast\nTwo fried eggs and two rashers of bacon on toast.\n\u00a35.80\n2 Fried Eggs + 2 Sausage on Toast\nTwo fried eggs and two sausages on toast.\n\u00a35.80\nBreakfast\nDesayuno\nToasts\nToasted bread with butter and jam, or crushed tomato.\n\u00a32.60\nOmelette\nOmelette with up to two fillings of your choice: tomato, onion, ham, cheese, tuna or olive.\n\u00a35.20\nCatalana Roll\nToasted roll with tomato and jam\u00f3n serrano.\n\u00a35.20\nBreakfast Roll\nTwo fried eggs, two rashers of bacon and two pork sausages in a roll, with your choic",
             "notices": []
           },
           {
             "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nCrispy, bold & seriously satisfying - Grab your favourite Salt n Pepper Spice Bag from just \u00a35.95!\nNo fuss, no frills. Just honest to goodess Butties from \u00a32.50!\nTop Selling Items\nNEW! Salt 'n' Pepper Spice Bags\nOur Classic Salt 'n' Pepper Dishes\nSalt 'n' Pepper Wrap & Burger Bun\nButties\nSunday Roast\nStarters\nMains\nSandwiches, Wraps & Baguettes\nBeef Burgers\nChicken Burgers\nPulled Pork & Lamb Burgers\nFish & Vegan Burgers\nBuild Your Own Burger\nSides\nKids Meals\nSoft Drinks\nBeers & Ciders\nWines\nTop Selling Items\nA quick look at our top sellers chosen by you!\nSmoky BBQ Rack of Ribs\nTender, slow-cooked honey glazed ribs in a rich smoky BBQ sauce. Served with chips\n\u00a313.95\nBob Marley Reggae Reggae Burger\nHomemade beef patty, lettuce, tomato, red onion, Reggae Reggae Sauce. Comes with homemade chips.\n\u00a313.95\nSausage and Mash\nHearty sausages on a bed of creamy mash (or fries) with rich gravy\n\u00a310.95\nGluten Free\nNew! Salt n Pepper Crunchy Punchy Prawns\nChoose from Starter and Main Dish size\n\u00a39.95\nNEW! Salt 'n' Pepper Spice Bags\nSalt n Pepper Chicken Spice Bag\nStir-fried chicken strips and chips with a fragrant mix of chilli, peppers, onions, and our signature salt n pepper seasoning. Served with side of our chip shop curry sauce.\n\u00a38.95\nSalt n Pepper Chicken Sharing Spice Bag\nStir-fried chicken strips and chips with a fragrant mix of chilli, peppers, onions, and our signature salt n pepper seasoning. Served with side of our chip shop curry sauce.\n\u00a313.95\nSalt n Pepper Chicken Wings Spice Bag\nStir-fried chicken wings and chips with a fragrant mix of chilli, peppers, onions, and our signature salt n pepper seasoning. Served with side of our chip shop curry sauce.\n\u00a36.95\nSalt n Pepper",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nSpecial Olympics Cafe\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our variety of Combis: Chicken Tikka, Lemon Chicken & more, with chips or rice only for \u00a38.15!\nOur irresistible Smash Burgers served in a brioche bun only from \u00a36.90!\nLaunch Deals\nTop Selling Items\nEggs on Toast\nBreakfast\nWaffles\nSandwiches\nTapas & Snacks\nHot Rolls\nCold Rolls\nHot Food & Mains\nSmash Burgers\nBYOB - Build Your Own Burger\nHouse Specials\nKids Meals\nSides\nSoft Drinks\nLaunch Deals\nSmash Night for Two\n2 Double Smash burgers, Large Chips and 2 soft drinks of your choice. Launch week deal, normally \u00a328.10.\n\u00a322.50\nTop Selling Items\nA quick look at our top sellers chosen by you!\nBreakfast Roll\nTwo fried eggs, two rashers of bacon and two pork sausages in a roll, with your choice of sauce.\n\u00a37.70\nChicken Africano Roll\nChicken fillet with Africano spice, mayo and grilled onions in a roll.\n\u00a36.30\nDouble Smash: 2 Beef Patties with Cheese\nTwo smashed beef patties with two slices of cheese.\n\u00a310.30\nChicken Tikka Combo\nChicken tikka. Served with chips, rice, or half and half.\n\u00a39.00\nEggs on Toast\nHuevos con Tostada\n2 Fried Eggs on Toast\nTwo fried eggs on toast.\n\u00a34.50\n2 Scrambled Eggs on Toast\nTwo scrambled eggs on toast.\n\u00a34.50\n2 Fried Eggs + 2 Bacon on Toast\nTwo fried eggs and two rashers of bacon on toast.\n\u00a35.80\n2 Fried Eggs + 2 Sausage on Toast\nTwo fried eggs and two sausages on toast.\n\u00a35.80\nBreakfast\nDesayuno\nToasts\nToasted bread with butter and jam, or crushed tomato.\n\u00a32.60\nOmelette\nOmelette with up to two fillings of your choice: tomato, onion, ham, cheese, tuna or olive.\n\u00a35.20\nCatalana Roll\nToasted roll with tomato and jam\u00f3n serrano.\n\u00a35.20\nBreakfast Roll\nTwo fried eggs, two rashers of bacon and two pork sausages in a roll, with your choice ",
             "notices": [
               {
-                "text": "Coke 330ml\n1\nAdd to order\n\u00a32.65",
+                "text": "Small Chips\n\nPatatas Fritas Peque\u00f1as\n\nSides\nSelect up to 1 option\nSmall Chips\n\u00a33.00\nLarge Chips\n\u00a34.50\nYour Sauce\nSelect up to 1 option\nKetchup\nMayonnaise\nMustard\nHouse Sauce\nBBQ\nGaucha\nAlioli\n1\nAdd to order\n\u00a33.00",
                 "buttons": [
                   "",
                   "",
                   "",
-                  "Add to order\n\u00a32.65"
+                  "Add to order\n\u00a33.00"
                 ],
                 "has_inputs": false
               }
@@ -285,11 +307,11 @@
           },
           {
             "phase": "basket_added",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nCoke 330ml\n\u00a32.65\n1\nSubtotal\n\u00a32.65\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a35.94\nAdd special instructions\nCheckout\nCrispy, bold & seriously satisfying - Grab your favourite Salt n Pepper Spice Bag from just \u00a35.95!\nNo fuss, no frills. Just honest to goodess Butties from \u00a32.50!\nTop Selling Items\nNEW! Salt 'n' Pepper Spice Bags\nOur Classic Salt 'n' Pepper Dishes\nSalt 'n' Pepper Wrap & Burger Bun\nButties\nSunday Roast\nStarters\nMains\nSandwiches, Wraps & Baguettes\nBeef Burgers\nChicken Burgers\nPulled Pork & Lamb Burgers\nFish & Vegan Burgers\nBuild Your Own Burger\nSides\nKids Meals\nSoft Drinks\nBeers & Ciders\nWines\nTop Selling Items\nA quick look at our top sellers chosen by you!\nSmoky BBQ Rack of Ribs\nTender, slow-cooked honey glazed ribs in a rich smoky BBQ sauce. Served with chips\n\u00a313.95\nBob Marley Reggae Reggae Burger\nHomemade beef patty, lettuce, tomato, red onion, Reggae Reggae Sauce. Comes with homemade chips.\n\u00a313.95\nSausage and Mash\nHearty sausages on a bed of creamy mash (or fries) with rich gravy\n\u00a310.95\nGluten Free\nNew! Salt n Pepper Crunchy Punchy Prawns\nChoose from Starter and Main Dish size\n\u00a39.95\nNEW! Salt 'n' Pepper Spice Bags\nSalt n Pepper Chicken Spice Bag\nStir-fried chicken strips and chips with a fragrant mix of chilli, peppers, onions, and our signature salt n pepper seasoning. Served with side of our chip shop curry sauce.\n\u00a38.95\nSalt n Pepper Chicken Sharing Spice Bag\nStir-fried chicken strips and chips with a fragrant mix of chilli, peppers, onions, and our signature salt n pepper seasoning. Served with side of our chip shop curry sauce.\n\u00a313.95\nSalt n Pepper Chicken Wings Spice Bag\nStir-fried chicken wings and chips with a fragrant mix of chilli, peppers, onions, and our",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nSpecial Olympics Cafe\nBasket\nCollection or Delivery\nYour order\nSmall Chips\n\u00a33.00\n1\nSubtotal\n\u00a33.00\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a36.29\nAdd special instructions\nCheckout\nTry our variety of Combis: Chicken Tikka, Lemon Chicken & more, with chips or rice only for \u00a38.15!\nOur irresistible Smash Burgers served in a brioche bun only from \u00a36.90!\nLaunch Deals\nTop Selling Items\nEggs on Toast\nBreakfast\nWaffles\nSandwiches\nTapas & Snacks\nHot Rolls\nCold Rolls\nHot Food & Mains\nSmash Burgers\nBYOB - Build Your Own Burger\nHouse Specials\nKids Meals\nSides\nSoft Drinks\nLaunch Deals\nSmash Night for Two\n2 Double Smash burgers, Large Chips and 2 soft drinks of your choice. Launch week deal, normally \u00a328.10.\n\u00a322.50\nTop Selling Items\nA quick look at our top sellers chosen by you!\nBreakfast Roll\nTwo fried eggs, two rashers of bacon and two pork sausages in a roll, with your choice of sauce.\n\u00a37.70\nChicken Africano Roll\nChicken fillet with Africano spice, mayo and grilled onions in a roll.\n\u00a36.30\nDouble Smash: 2 Beef Patties with Cheese\nTwo smashed beef patties with two slices of cheese.\n\u00a310.30\nChicken Tikka Combo\nChicken tikka. Served with chips, rice, or half and half.\n\u00a39.00\nEggs on Toast\nHuevos con Tostada\n2 Fried Eggs on Toast\nTwo fried eggs on toast.\n\u00a34.50\n2 Scrambled Eggs on Toast\nTwo scrambled eggs on toast.\n\u00a34.50\n2 Fried Eggs + 2 Bacon on Toast\nTwo fried eggs and two rashers of bacon on toast.\n\u00a35.80\n2 Fried Eggs + 2 Sausage on Toast\nTwo fried eggs and two sausages on toast.\n\u00a35.80\nBreakfast\nDesayuno\nToasts\nToasted bread with butter and jam, or crushed tomato.\n\u00a32.60\nOmelette\nOmelette with up to two fillings of your choice: tomato, onion, ham, cheese, tuna or olive.\n\u00a35.20\nCatalana Roll\nToasted roll with tomato and jam\u00f3n serrano.\n\u00a35.20",
             "notices": []
           }
         ],
-        "item": "Coke 330ml",
+        "item": "Small Chips",
         "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
       }
     }
@@ -798,9 +820,9 @@
   ],
   "recovery_streak": 0,
   "last_result": "open",
-  "last_confirmed_at": "2026-12-04T20:34:13.793441+01:00",
+  "last_confirmed_at": "2026-12-04T20:36:13.794617+01:00",
   "last_sample_check": {
-    "at": "2026-12-04T20:34:13.793441+01:00",
+    "at": "2026-12-04T20:36:13.794617+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
