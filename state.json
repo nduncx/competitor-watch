@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-05T18:12:04.910635+01:00",
+  "last_observed_at": "2026-12-05T18:14:04.909730+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -265,6 +265,13 @@
           "step": 0,
           "notices": [
             {
+              "text": "Christmas Drinks Offer! 10% Discount and FREE DELIVERY unlocked! *Min Order \u00a310\nOK",
+              "buttons": [
+                "OK"
+              ],
+              "has_inputs": false
+            },
+            {
               "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
               "buttons": [
                 "Accept all",
@@ -274,114 +281,14 @@
               ],
               "has_inputs": false
             }
-          ],
-          "action": "Reject non-essential"
-        },
-        {
-          "step": 1,
-          "notices": []
-        },
-        {
-          "step": 0,
-          "notices": [
-            {
-              "text": "Ham & Cheese Croissant\n1\nAdd to order\n\u00a35.90",
-              "buttons": [
-                "",
-                "",
-                "",
-                "Add to order\n\u00a35.90"
-              ],
-              "has_inputs": false
-            }
-          ],
-          "phase": "after_add"
+          ]
         }
       ],
-      "unresolved_notice": false,
-      "order_button_after_notices": true,
+      "unresolved_notice": true,
+      "order_button_after_notices": false,
       "closure_notice_only": false,
       "stale_closure_notice": false,
-      "basket_probe": {
-        "passed": false,
-        "steps": [
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\nCelebrate the holiday season with limited-edition Toffee Nut Coffee Capsules\nSip into Our new Christmas Flavours! Gringerbread Matcha Latte - Smooth, sweet & spiced!\nChristmas Drinks Offer! 10% Discount and FREE DELIVERY unlocked! *Min Order \u00a310\nTop Selling Items\nChristmas Beverages 10% Off\nThere's Joy in the Making\nHot Coffee\nIced Coffee\nHot/Iced Tea\nHot/Iced Chocolate\nCoffee Frappuccinos\nCream Frappuccinos\nProtein Beverages\nRefreshers\nBakery Breakfast\nBakery Cookies\nBakery Muffins\nCakes\nDonuts & Slices\nSandwiches & Bagels\nChilled Sandwiches & Wraps\nChilled Fruits & Yogurt\nReady to Drink\nWholebean Coffee Core\nCapsules\nDo you have a food allergy?\nTop Selling Items\nA quick look at our top sellers chosen by you!\nCaramel Macchiato\n\u00a35.90\nCaramel Protein Latte\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\u00a35.40\nHam & Cheese Croissant\n\u00a35.90\nFive Cheese Toastie\n\u00a36.40\nEgg Sandwich\nEgg Sandwich with smoked bacon, cheese and a hollandaise sauce.\n\u00a36.40\nJamon Iberico & Manchego Cheese Sandwich\nBocadillo jam\u00f3n ib\u00e9rico y queso manchego\n\u00a37.40\nMortadela Focaccia\nMortadela Focaccia with pesto and grano padano\n\u00a38.90\nChristmas Beverages 10% Off\n*Min Order \u00a310, Discount Automatically applies at checkout.\nGINGERBREAD LATTE 10% OFF\nDiscount Automatically applies at checkout. Espresso with Gingerbread syrup and steamed milk, topped with Gingerbread whipped cream. Sweet, spiced and comforting.\n\u00a35.90\nICED GINGERBREAD LATTE 10% OFF\nDiscount Automatically applies at checkout. Espresso with Gingerbread syrup, milk and ice, topped with Gingerbread whipped cream. Sweet, spiced and refres",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\nCelebrate the holiday season with limited-edition Toffee Nut Coffee Capsules\nSip into Our new Christmas Flavours! Gringerbread Matcha Latte - Smooth, sweet & spiced!\nChristmas Drinks Offer! 10% Discount and FREE DELIVERY unlocked! *Min Order \u00a310\nTop Selling Items\nChristmas Beverages 10% Off\nThere's Joy in the Making\nHot Coffee\nIced Coffee\nHot/Iced Tea\nHot/Iced Chocolate\nCoffee Frappuccinos\nCream Frappuccinos\nProtein Beverages\nRefreshers\nBakery Breakfast\nBakery Cookies\nBakery Muffins\nCakes\nDonuts & Slices\nSandwiches & Bagels\nChilled Sandwiches & Wraps\nChilled Fruits & Yogurt\nReady to Drink\nWholebean Coffee Core\nCapsules\nDo you have a food allergy?\nTop Selling Items\nA quick look at our top sellers chosen by you!\nCaramel Macchiato\n\u00a35.90\nCaramel Protein Latte\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\u00a35.40\nHam & Cheese Croissant\n\u00a35.90\nFive Cheese Toastie\n\u00a36.40\nEgg Sandwich\nEgg Sandwich with smoked bacon, cheese and a hollandaise sauce.\n\u00a36.40\nJamon Iberico & Manchego Cheese Sandwich\nBocadillo jam\u00f3n ib\u00e9rico y queso manchego\n\u00a37.40\nMortadela Focaccia\nMortadela Focaccia with pesto and grano padano\n\u00a38.90\nChristmas Beverages 10% Off\n*Min Order \u00a310, Discount Automatically applies at checkout.\nGINGERBREAD LATTE 10% OFF\nDiscount Automatically applies at checkout. Espresso with Gingerbread syrup and steamed milk, topped with Gingerbread whipped cream. Sweet, spiced and comforting.\n\u00a35.90\nICED GINGERBREAD LATTE 10% OFF\nDiscount Automatically applies at checkout. Espresso with Gingerbread syrup, milk and ice, topped with Gingerbread whipped cream. Sweet, spiced and refres",
-            "notices": [
-              {
-                "text": "Caramel Macchiato\nChoose a size\nSelect 1 option\nTall\n\u00a35.90\nGrande\n\u00a36.70\nVenti\n\u00a37.40\nWould you like to customise this drink?\nYes, customize\n1\nAdd to order\n\u00a36.70",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a36.70"
-                ],
-                "has_inputs": false
-              }
-            ]
-          },
-          {
-            "phase": "skip_item",
-            "item": "Caramel Macchiato",
-            "reason": "pre-order or required choices or disabled add"
-          },
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\nCelebrate the holiday season with limited-edition Toffee Nut Coffee Capsules\nSip into Our new Christmas Flavours! Gringerbread Matcha Latte - Smooth, sweet & spiced!\nChristmas Drinks Offer! 10% Discount and FREE DELIVERY unlocked! *Min Order \u00a310\nTop Selling Items\nChristmas Beverages 10% Off\nThere's Joy in the Making\nHot Coffee\nIced Coffee\nHot/Iced Tea\nHot/Iced Chocolate\nCoffee Frappuccinos\nCream Frappuccinos\nProtein Beverages\nRefreshers\nBakery Breakfast\nBakery Cookies\nBakery Muffins\nCakes\nDonuts & Slices\nSandwiches & Bagels\nChilled Sandwiches & Wraps\nChilled Fruits & Yogurt\nReady to Drink\nWholebean Coffee Core\nCapsules\nDo you have a food allergy?\nTop Selling Items\nA quick look at our top sellers chosen by you!\nCaramel Macchiato\n\u00a35.90\nCaramel Protein Latte\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\u00a35.40\nHam & Cheese Croissant\n\u00a35.90\nFive Cheese Toastie\n\u00a36.40\nEgg Sandwich\nEgg Sandwich with smoked bacon, cheese and a hollandaise sauce.\n\u00a36.40\nJamon Iberico & Manchego Cheese Sandwich\nBocadillo jam\u00f3n ib\u00e9rico y queso manchego\n\u00a37.40\nMortadela Focaccia\nMortadela Focaccia with pesto and grano padano\n\u00a38.90\nChristmas Beverages 10% Off\n*Min Order \u00a310, Discount Automatically applies at checkout.\nGINGERBREAD LATTE 10% OFF\nDiscount Automatically applies at checkout. Espresso with Gingerbread syrup and steamed milk, topped with Gingerbread whipped cream. Sweet, spiced and comforting.\n\u00a35.90\nICED GINGERBREAD LATTE 10% OFF\nDiscount Automatically applies at checkout. Espresso with Gingerbread syrup, milk and ice, topped with Gingerbread whipped cream. Sweet, spiced and refres",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\nCelebrate the holiday season with limited-edition Toffee Nut Coffee Capsules\nSip into Our new Christmas Flavours! Gringerbread Matcha Latte - Smooth, sweet & spiced!\nChristmas Drinks Offer! 10% Discount and FREE DELIVERY unlocked! *Min Order \u00a310\nTop Selling Items\nChristmas Beverages 10% Off\nThere's Joy in the Making\nHot Coffee\nIced Coffee\nHot/Iced Tea\nHot/Iced Chocolate\nCoffee Frappuccinos\nCream Frappuccinos\nProtein Beverages\nRefreshers\nBakery Breakfast\nBakery Cookies\nBakery Muffins\nCakes\nDonuts & Slices\nSandwiches & Bagels\nChilled Sandwiches & Wraps\nChilled Fruits & Yogurt\nReady to Drink\nWholebean Coffee Core\nCapsules\nDo you have a food allergy?\nTop Selling Items\nA quick look at our top sellers chosen by you!\nCaramel Macchiato\n\u00a35.90\nCaramel Protein Latte\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\u00a35.40\nHam & Cheese Croissant\n\u00a35.90\nFive Cheese Toastie\n\u00a36.40\nEgg Sandwich\nEgg Sandwich with smoked bacon, cheese and a hollandaise sauce.\n\u00a36.40\nJamon Iberico & Manchego Cheese Sandwich\nBocadillo jam\u00f3n ib\u00e9rico y queso manchego\n\u00a37.40\nMortadela Focaccia\nMortadela Focaccia with pesto and grano padano\n\u00a38.90\nChristmas Beverages 10% Off\n*Min Order \u00a310, Discount Automatically applies at checkout.\nGINGERBREAD LATTE 10% OFF\nDiscount Automatically applies at checkout. Espresso with Gingerbread syrup and steamed milk, topped with Gingerbread whipped cream. Sweet, spiced and comforting.\n\u00a35.90\nICED GINGERBREAD LATTE 10% OFF\nDiscount Automatically applies at checkout. Espresso with Gingerbread syrup, milk and ice, topped with Gingerbread whipped cream. Sweet, spiced and refres",
-            "notices": [
-              {
-                "text": "Caramel Protein Latte\n\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\nChoose a size\nSelect 1 option\nTall\n\u00a35.40\nGrande\n\u00a36.40\nVenti\n\u00a36.90\nWould you like to customise this drink?\nYes, customize\n1\nAdd to order\n\u00a36.40",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a36.40"
-                ],
-                "has_inputs": false
-              }
-            ]
-          },
-          {
-            "phase": "skip_item",
-            "item": "Caramel Protein Latte",
-            "reason": "pre-order or required choices or disabled add"
-          },
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\nCelebrate the holiday season with limited-edition Toffee Nut Coffee Capsules\nSip into Our new Christmas Flavours! Gringerbread Matcha Latte - Smooth, sweet & spiced!\nChristmas Drinks Offer! 10% Discount and FREE DELIVERY unlocked! *Min Order \u00a310\nTop Selling Items\nChristmas Beverages 10% Off\nThere's Joy in the Making\nHot Coffee\nIced Coffee\nHot/Iced Tea\nHot/Iced Chocolate\nCoffee Frappuccinos\nCream Frappuccinos\nProtein Beverages\nRefreshers\nBakery Breakfast\nBakery Cookies\nBakery Muffins\nCakes\nDonuts & Slices\nSandwiches & Bagels\nChilled Sandwiches & Wraps\nChilled Fruits & Yogurt\nReady to Drink\nWholebean Coffee Core\nCapsules\nDo you have a food allergy?\nTop Selling Items\nA quick look at our top sellers chosen by you!\nCaramel Macchiato\n\u00a35.90\nCaramel Protein Latte\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\u00a35.40\nHam & Cheese Croissant\n\u00a35.90\nFive Cheese Toastie\n\u00a36.40\nEgg Sandwich\nEgg Sandwich with smoked bacon, cheese and a hollandaise sauce.\n\u00a36.40\nJamon Iberico & Manchego Cheese Sandwich\nBocadillo jam\u00f3n ib\u00e9rico y queso manchego\n\u00a37.40\nMortadela Focaccia\nMortadela Focaccia with pesto and grano padano\n\u00a38.90\nChristmas Beverages 10% Off\n*Min Order \u00a310, Discount Automatically applies at checkout.\nGINGERBREAD LATTE 10% OFF\nDiscount Automatically applies at checkout. Espresso with Gingerbread syrup and steamed milk, topped with Gingerbread whipped cream. Sweet, spiced and comforting.\n\u00a35.90\nICED GINGERBREAD LATTE 10% OFF\nDiscount Automatically applies at checkout. Espresso with Gingerbread syrup, milk and ice, topped with Gingerbread whipped cream. Sweet, spiced and refres",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\nCelebrate the holiday season with limited-edition Toffee Nut Coffee Capsules\nSip into Our new Christmas Flavours! Gringerbread Matcha Latte - Smooth, sweet & spiced!\nChristmas Drinks Offer! 10% Discount and FREE DELIVERY unlocked! *Min Order \u00a310\nTop Selling Items\nChristmas Beverages 10% Off\nThere's Joy in the Making\nHot Coffee\nIced Coffee\nHot/Iced Tea\nHot/Iced Chocolate\nCoffee Frappuccinos\nCream Frappuccinos\nProtein Beverages\nRefreshers\nBakery Breakfast\nBakery Cookies\nBakery Muffins\nCakes\nDonuts & Slices\nSandwiches & Bagels\nChilled Sandwiches & Wraps\nChilled Fruits & Yogurt\nReady to Drink\nWholebean Coffee Core\nCapsules\nDo you have a food allergy?\nTop Selling Items\nA quick look at our top sellers chosen by you!\nCaramel Macchiato\n\u00a35.90\nCaramel Protein Latte\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\u00a35.40\nHam & Cheese Croissant\n\u00a35.90\nFive Cheese Toastie\n\u00a36.40\nEgg Sandwich\nEgg Sandwich with smoked bacon, cheese and a hollandaise sauce.\n\u00a36.40\nJamon Iberico & Manchego Cheese Sandwich\nBocadillo jam\u00f3n ib\u00e9rico y queso manchego\n\u00a37.40\nMortadela Focaccia\nMortadela Focaccia with pesto and grano padano\n\u00a38.90\nChristmas Beverages 10% Off\n*Min Order \u00a310, Discount Automatically applies at checkout.\nGINGERBREAD LATTE 10% OFF\nDiscount Automatically applies at checkout. Espresso with Gingerbread syrup and steamed milk, topped with Gingerbread whipped cream. Sweet, spiced and comforting.\n\u00a35.90\nICED GINGERBREAD LATTE 10% OFF\nDiscount Automatically applies at checkout. Espresso with Gingerbread syrup, milk and ice, topped with Gingerbread whipped cream. Sweet, spiced and refres",
-            "notices": [
-              {
-                "text": "Ham & Cheese Croissant\n1\nAdd to order\n\u00a35.90",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a35.90"
-                ],
-                "has_inputs": false
-              }
-            ]
-          }
-        ],
-        "item": "Ham & Cheese Croissant",
-        "reason": "notices or ordering unavailable after adding"
-      }
+      "basket_probe": {}
     },
     {
       "name": "TopDogs Gibraltar",
@@ -957,9 +864,9 @@
   ],
   "recovery_streak": 0,
   "last_result": "open",
-  "last_confirmed_at": "2026-12-05T18:12:04.910635+01:00",
+  "last_confirmed_at": "2026-12-05T18:14:04.909730+01:00",
   "last_sample_check": {
-    "at": "2026-12-05T18:12:04.910635+01:00",
+    "at": "2026-12-05T18:14:04.909730+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
