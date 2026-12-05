@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-05T09:59:33.625561+01:00",
+  "last_observed_at": "2026-12-05T10:01:33.624650+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -46,7 +46,7 @@
     },
     {
       "name": "The Portuguese Nata",
-      "status": "unknown",
+      "status": "open",
       "notice": "",
       "notice_transcript": [
         {
@@ -71,18 +71,7 @@
         },
         {
           "step": 0,
-          "notices": [
-            {
-              "text": "Box of 4 Past\u00e9is de Nata\n\nA flaky Portuguese custard tart with a creamy egg-custard filling, baked until golden.\n\n1\nAdd to order\n\u00a39.80",
-              "buttons": [
-                "",
-                "",
-                "",
-                "Add to order\n\u00a39.80"
-              ],
-              "has_inputs": false
-            }
-          ],
+          "notices": [],
           "phase": "after_add"
         }
       ],
@@ -91,7 +80,7 @@
       "closure_notice_only": false,
       "stale_closure_notice": false,
       "basket_probe": {
-        "passed": false,
+        "passed": true,
         "steps": [
           {
             "phase": "before_item",
@@ -113,10 +102,15 @@
                 "has_inputs": false
               }
             ]
+          },
+          {
+            "phase": "basket_added",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nThe Portuguese Nata\nBasket\nCollection or Delivery\nYour order\nBox of 4 Past\u00e9is de Nata\n\u00a39.80\n1\nSubtotal\n\u00a39.80\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a313.09\nAdd special instructions\nCheckout\nDiscover our signature liquor cocktails, from creamy Pastel de Nata to fruity Ginja, from \u00a35.90!\nCool down with our Signature Cream Coolersr! From Berry Crush to Cookie Cream, from just \u00a33.90!\nEnjoy our 'Popular Breaks' offer! Coffee & Pastel de Nata from 4.20!\nTop Selling Items\nPast\u00e9is de Nata\nP\u00e3o de Queijo\nPopular Breaks\nHot Drinks\nIced Drinks\nPortuguese Signature Liqueur Cocktails\nSoft Drinks\nTeas\nTop Selling Items\n1\nBox of 4 Past\u00e9is de Nata\nA flaky Portuguese custard tart with a creamy egg-custard filling, baked until golden.\n\u00a39.80\nFlat White + Pastel de Nata\n\u00a34.70\nIced Latte\nDouble shot espresso with cold milk and ice.\n\u00a33.30\nIced Pastel de Nata Liquor (400cc)\nIndulgent and creamy with the flavour of our iconic Pastel de Nata. The only one made with milk.\n\u00a35.90\nPast\u00e9is de Nata\nA flaky Portuguese custard tart with a creamy egg-custard filling, baked until golden.\nPastel de Nata\nA flaky Portuguese custard tart with a creamy egg-custard filling, baked until golden.\n\u00a32.70\n1\nBox of 4 Past\u00e9is de Nata\nA flaky Portuguese custard tart with a creamy egg-custard filling, baked until golden.\n\u00a39.80\nBox of 6 Past\u00e9is de Nata\nA flaky Portuguese custard tart with a creamy egg-custard filling, baked until golden.\n\u00a313.20\nP\u00e3o de Queijo\nWarm, chewy Portuguese cheesy balls with a lightly crisp, golden crust.\n1 P\u00e3o de Queijo\nWarm, chewy Portuguese cheese bread with a lightly crisp, golden crust.\n\u00a31.00\n2 P\u00e3es de Queijo\nWarm, chewy Portuguese cheese bread with a lightly crisp, golden crust.\n\u00a31.80\n3 P\u00e3es de Queijo\nWarm, chewy Portuguese cheese bread wit",
+            "notices": []
           }
         ],
         "item": "Box of 4 Past\u00e9is de Nata",
-        "reason": "notices or ordering unavailable after adding"
+        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
       }
     },
     {
@@ -254,75 +248,6 @@
           }
         ],
         "item": "Coca Cola 500ml",
-        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
-      }
-    },
-    {
-      "name": "Cafe Louis",
-      "status": "open",
-      "notice": "",
-      "notice_transcript": [
-        {
-          "step": 0,
-          "notices": [
-            {
-              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
-              "buttons": [
-                "Accept all",
-                "Reject non-essential",
-                "Manage cookies",
-                ""
-              ],
-              "has_inputs": false
-            }
-          ],
-          "action": "Reject non-essential"
-        },
-        {
-          "step": 1,
-          "notices": []
-        },
-        {
-          "step": 0,
-          "notices": [],
-          "phase": "after_add"
-        }
-      ],
-      "unresolved_notice": false,
-      "order_button_after_notices": true,
-      "closure_notice_only": false,
-      "stale_closure_notice": false,
-      "basket_probe": {
-        "passed": true,
-        "steps": [
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nDon't miss out our End of the Day Mystery Boxes from just \u00a35 - surprise yourself with a great deal!\nCraving something sweet? Treat yourself to our Waffles, doughnuts & more only from \u00a32.50!\nTop Selling Items\nSalads\nEnd of the Day Mystery Boxes\nCoffee & Tea\nCakes & Desserts\nBreakfast Menu\nLunch Sandwiches\nBreads\nTea\nWater\nWaffles & Other Sweets\nJuices\nViennoiserie & Danish Pastry\nSoft Drinks\nCoffee & Tea (Delta Go-Chill)\nWines\nBeers & Ciders\nSparkling Wine\nTop Selling Items\nA quick look at our top sellers chosen by you!\nPlain Croissant\n\u00a32.95\nCiabatta\n\u00a30.90\nClub Sandwich\nChicken breast, bacon, lettuce, tomato slice, mayonnaise\n\u00a36.30\nPlain Sourdough 1kg\n\u00a36.75\nCinnamon Rolls\n\u00a33.95\nSalads\nCaesar salad\nlettuce, chicken, bacon, parmesan cheese, crutons & caesar dressing\n\u00a37.65\nGreek Yogurt & Granola\n\u00a34.35\nChia Pudding\nOut of stock\nTuna salad\nlettuce, tuna, boiled egg, cucumber, onion, cherry tomatoes & olive oil dressing\n\u00a37.10\nEnd of the Day Mystery Boxes\nAvailable from 5PM till 6PM\nMystery Box - Guaranteed 1 x bread and 1 x sandwich\n\u00a315.00\nMystery Box - Guaranteed One Bread\n\u00a310.00\nPackages End of day mystery box\nA mystery box in every sense of the word. Complete pot luck with the potential to be massively suprised!\n\u00a35.00\nCoffee & Tea\nEspresso\nSmall Size\n\u00a32.40\nDouble Espresso\nMedium Size\n\u00a32.85\nCortado\n\u00a33.10\nAmericano\n\u00a32.60\nFlat White\n\u00a33.40\nCappuccino\n\u00a32.90\nHot Chocolate\n\u00a33.90\nWhite Coffee\n\u00a32.90\nLatte\n\u00a32.90\nCaf\u00e9 Mocha\n\u00a33.40\nCoffee syrup\nAdd your fav syrup in your coffee!\n\u00a30.90\nCakes & Desserts\nMacarons (Assorted Flavours & Colours)\n\u00a32.40\nBox of Macarons (Assorted Flavours & Colours)\n\u00a322.00\nPistachio & White chocolate pie\n\u00a34.25\nLemon & Meringue Tart\n\u00a34.25\nBrownie\n\u00a34.25\nBreakf",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nDon't miss out our End of the Day Mystery Boxes from just \u00a35 - surprise yourself with a great deal!\nCraving something sweet? Treat yourself to our Waffles, doughnuts & more only from \u00a32.50!\nTop Selling Items\nSalads\nEnd of the Day Mystery Boxes\nCoffee & Tea\nCakes & Desserts\nBreakfast Menu\nLunch Sandwiches\nBreads\nTea\nWater\nWaffles & Other Sweets\nJuices\nViennoiserie & Danish Pastry\nSoft Drinks\nCoffee & Tea (Delta Go-Chill)\nWines\nBeers & Ciders\nSparkling Wine\nTop Selling Items\nA quick look at our top sellers chosen by you!\nPlain Croissant\n\u00a32.95\nCiabatta\n\u00a30.90\nClub Sandwich\nChicken breast, bacon, lettuce, tomato slice, mayonnaise\n\u00a36.30\nPlain Sourdough 1kg\n\u00a36.75\nCinnamon Rolls\n\u00a33.95\nSalads\nCaesar salad\nlettuce, chicken, bacon, parmesan cheese, crutons & caesar dressing\n\u00a37.65\nGreek Yogurt & Granola\n\u00a34.35\nChia Pudding\nOut of stock\nTuna salad\nlettuce, tuna, boiled egg, cucumber, onion, cherry tomatoes & olive oil dressing\n\u00a37.10\nEnd of the Day Mystery Boxes\nAvailable from 5PM till 6PM\nMystery Box - Guaranteed 1 x bread and 1 x sandwich\n\u00a315.00\nMystery Box - Guaranteed One Bread\n\u00a310.00\nPackages End of day mystery box\nA mystery box in every sense of the word. Complete pot luck with the potential to be massively suprised!\n\u00a35.00\nCoffee & Tea\nEspresso\nSmall Size\n\u00a32.40\nDouble Espresso\nMedium Size\n\u00a32.85\nCortado\n\u00a33.10\nAmericano\n\u00a32.60\nFlat White\n\u00a33.40\nCappuccino\n\u00a32.90\nHot Chocolate\n\u00a33.90\nWhite Coffee\n\u00a32.90\nLatte\n\u00a32.90\nCaf\u00e9 Mocha\n\u00a33.40\nCoffee syrup\nAdd your fav syrup in your coffee!\n\u00a30.90\nCakes & Desserts\nMacarons (Assorted Flavours & Colours)\n\u00a32.40\nBox of Macarons (Assorted Flavours & Colours)\n\u00a322.00\nPistachio & White chocolate pie\n\u00a34.25\nLemon & Meringue Tart\n\u00a34.25\nBrownie\n\u00a34.25\nBreakf",
-            "notices": [
-              {
-                "text": "Coke\n\nCan\n\n1\nAdd to order\n\u00a32.30",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a32.30"
-                ],
-                "has_inputs": false
-              }
-            ]
-          },
-          {
-            "phase": "basket_added",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nCoke\n\u00a32.30\n1\nSubtotal\n\u00a32.30\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a35.59\nAdd special instructions\nCheckout\nDon't miss out our End of the Day Mystery Boxes from just \u00a35 - surprise yourself with a great deal!\nCraving something sweet? Treat yourself to our Waffles, doughnuts & more only from \u00a32.50!\nTop Selling Items\nSalads\nEnd of the Day Mystery Boxes\nCoffee & Tea\nCakes & Desserts\nBreakfast Menu\nLunch Sandwiches\nBreads\nTea\nWater\nWaffles & Other Sweets\nJuices\nViennoiserie & Danish Pastry\nSoft Drinks\nCoffee & Tea (Delta Go-Chill)\nWines\nBeers & Ciders\nSparkling Wine\nTop Selling Items\nA quick look at our top sellers chosen by you!\nPlain Croissant\n\u00a32.95\nCiabatta\n\u00a30.90\nClub Sandwich\nChicken breast, bacon, lettuce, tomato slice, mayonnaise\n\u00a36.30\nPlain Sourdough 1kg\n\u00a36.75\nCinnamon Rolls\n\u00a33.95\nSalads\nCaesar salad\nlettuce, chicken, bacon, parmesan cheese, crutons & caesar dressing\n\u00a37.65\nGreek Yogurt & Granola\n\u00a34.35\nChia Pudding\nOut of stock\nTuna salad\nlettuce, tuna, boiled egg, cucumber, onion, cherry tomatoes & olive oil dressing\n\u00a37.10\nEnd of the Day Mystery Boxes\nAvailable from 5PM till 6PM\nMystery Box - Guaranteed 1 x bread and 1 x sandwich\n\u00a315.00\nMystery Box - Guaranteed One Bread\n\u00a310.00\nPackages End of day mystery box\nA mystery box in every sense of the word. Complete pot luck with the potential to be massively suprised!\n\u00a35.00\nCoffee & Tea\nEspresso\nSmall Size\n\u00a32.40\nDouble Espresso\nMedium Size\n\u00a32.85\nCortado\n\u00a33.10\nAmericano\n\u00a32.60\nFlat White\n\u00a33.40\nCappuccino\n\u00a32.90\nHot Chocolate\n\u00a33.90\nWhite Coffee\n\u00a32.90\nLatte\n\u00a32.90\nCaf\u00e9 Mocha\n\u00a33.40\nCoffee syrup\nAdd your fav syrup in your coffee!\n\u00a30.90\nCakes & Desserts\nMacarons (Assorted Flavours & Colours)\n\u00a32.40\nBox of Macarons (Assorted Flavours & Colour",
-            "notices": []
-          }
-        ],
-        "item": "Coke",
         "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
       }
     }
@@ -831,9 +756,9 @@
   ],
   "recovery_streak": 0,
   "last_result": "open",
-  "last_confirmed_at": "2026-12-05T09:59:33.625561+01:00",
+  "last_confirmed_at": "2026-12-05T10:01:33.624650+01:00",
   "last_sample_check": {
-    "at": "2026-12-05T09:59:33.625561+01:00",
+    "at": "2026-12-05T10:01:33.624650+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
