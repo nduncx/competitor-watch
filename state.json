@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-05T17:28:04.906430+01:00",
+  "last_observed_at": "2026-12-05T17:30:04.906303+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -157,81 +157,6 @@
     },
     {
       "name": "Taco Bell",
-      "status": "unknown",
-      "notice": "",
-      "notice_transcript": [
-        {
-          "step": 0,
-          "notices": [
-            {
-              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
-              "buttons": [
-                "Accept all",
-                "Reject non-essential",
-                "Manage cookies",
-                ""
-              ],
-              "has_inputs": false
-            }
-          ],
-          "action": "Reject non-essential"
-        },
-        {
-          "step": 1,
-          "notices": []
-        },
-        {
-          "step": 0,
-          "notices": [
-            {
-              "text": "2 Chicken Strips with Barbecue Sauce\n\nCrispy chicken pieces, perfect for dipping in Barbecue Sauce.\n\nDo you want to remove any ingredients?\nSelect up to 1 option\nNO BBQ Sauce\nOut of stock\n1\nAdd to order\n\u00a33.80",
-              "buttons": [
-                "",
-                "",
-                "",
-                "Add to order\n\u00a33.80"
-              ],
-              "has_inputs": false
-            }
-          ],
-          "phase": "after_add"
-        }
-      ],
-      "unresolved_notice": false,
-      "order_button_after_notices": true,
-      "closure_notice_only": false,
-      "stale_closure_notice": false,
-      "basket_probe": {
-        "passed": false,
-        "steps": [
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nValue Pack for 2! Enjoy 1 Crunchywrap, 1 Quesarito, 6 Chicken Nachos, & 2 Fries for only \u00a322.50!\nEnjoy our 3 Tacos Supreme Meal with meat of your choice, side & drink only \u00a311.60!\nNEW ITEMS\nVALUE PACKS\nDeluxe\nMeals\nCompletes Meals\nBurritos\nCrunchywraps\nTacos\nQuesadillas\nSalads\nSides\nDesserts\nSauces\nDrinks\nNEW ITEMS\nQuesarito Deluxe Meal\nYour choice of meat, rice, habanero sauce and sour cream, wrapped in a hot quesadilla with melted cheese, topped with melted cheese and bacon strips.\n\u00a313.95\nQuesarito Deluxe\nYour choice of meat, rice, habanero sauce and sour cream, wrapped in a hot quesadilla with melted cheese, topped with melted cheese and bacon strips.\n\u00a39.05\nVALUE PACKS\nFor 2: Quesarito and Crunchywrap with Chicken Nachos\n1x Crunchywrap + 1x Quesarito + Chicken Nachos 6 units. + 2x Seasoned Fries\n\u00a322.50\nFor 2: Chicken Burrito and Crunchywrap with Nachos Supreme\n1x Chicken Burrito + 1x Crunchywrap + 1x Nachos Supreme + 2x medium Seasoned Fries\n\u00a322.50\nFor 2: Quesarito and Crunchywrap with Nachos with meat and cheese or spicy chicken\n1x Quesarito + 1x Crunchywrap + 1x Nachos with meat and cheese or 1x Spicy Chicken Nachos + 2x small Seasoned Fries\n\u00a326.50\nDeluxe\nQuesadilla Deluxe Cheese + Bacon Meal\nQuesadilla Deluxe Cheese + Bacon with your choice of meat, accompanied by nachos with cheese or seasoned fries or salad and a drink. (The image shows a Quesadilla Deluxe cut into 4 pieces).\n\u00a313.75\nQuesarito Deluxe Meal\nYour choice of meat, rice, habanero sauce and sour cream, wrapped in a hot quesadilla with melted cheese, topped with melted cheese and bacon strips.\n\u00a313.95\nQuesadilla Deluxe Cheese Meal\nQuesadilla Deluxe Cheese with your choice of meat, accompanied by nacho",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nValue Pack for 2! Enjoy 1 Crunchywrap, 1 Quesarito, 6 Chicken Nachos, & 2 Fries for only \u00a322.50!\nEnjoy our 3 Tacos Supreme Meal with meat of your choice, side & drink only \u00a311.60!\nNEW ITEMS\nVALUE PACKS\nDeluxe\nMeals\nCompletes Meals\nBurritos\nCrunchywraps\nTacos\nQuesadillas\nSalads\nSides\nDesserts\nSauces\nDrinks\nNEW ITEMS\nQuesarito Deluxe Meal\nYour choice of meat, rice, habanero sauce and sour cream, wrapped in a hot quesadilla with melted cheese, topped with melted cheese and bacon strips.\n\u00a313.95\nQuesarito Deluxe\nYour choice of meat, rice, habanero sauce and sour cream, wrapped in a hot quesadilla with melted cheese, topped with melted cheese and bacon strips.\n\u00a39.05\nVALUE PACKS\nFor 2: Quesarito and Crunchywrap with Chicken Nachos\n1x Crunchywrap + 1x Quesarito + Chicken Nachos 6 units. + 2x Seasoned Fries\n\u00a322.50\nFor 2: Chicken Burrito and Crunchywrap with Nachos Supreme\n1x Chicken Burrito + 1x Crunchywrap + 1x Nachos Supreme + 2x medium Seasoned Fries\n\u00a322.50\nFor 2: Quesarito and Crunchywrap with Nachos with meat and cheese or spicy chicken\n1x Quesarito + 1x Crunchywrap + 1x Nachos with meat and cheese or 1x Spicy Chicken Nachos + 2x small Seasoned Fries\n\u00a326.50\nDeluxe\nQuesadilla Deluxe Cheese + Bacon Meal\nQuesadilla Deluxe Cheese + Bacon with your choice of meat, accompanied by nachos with cheese or seasoned fries or salad and a drink. (The image shows a Quesadilla Deluxe cut into 4 pieces).\n\u00a313.75\nQuesarito Deluxe Meal\nYour choice of meat, rice, habanero sauce and sour cream, wrapped in a hot quesadilla with melted cheese, topped with melted cheese and bacon strips.\n\u00a313.95\nQuesadilla Deluxe Cheese Meal\nQuesadilla Deluxe Cheese with your choice of meat, accompanied by nacho",
-            "notices": [
-              {
-                "text": "2 Chicken Strips with Barbecue Sauce\n\nCrispy chicken pieces, perfect for dipping in Barbecue Sauce.\n\nDo you want to remove any ingredients?\nSelect up to 1 option\nNO BBQ Sauce\nOut of stock\n1\nAdd to order\n\u00a33.80",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a33.80"
-                ],
-                "has_inputs": false
-              }
-            ]
-          }
-        ],
-        "item": "2 Chicken Strips with Barbecue Sauce",
-        "reason": "notices or ordering unavailable after adding"
-      }
-    },
-    {
-      "name": "Beeyo",
       "status": "open",
       "notice": "",
       "notice_transcript": [
@@ -270,20 +195,20 @@
         "steps": [
           {
             "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBeeyo\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nCloud Specials are here! Enjoy hot or iced flavours like Cherry, Raspberry & more, from just \u00a35.20!\nFreshen up with our Natural Frozen Yogurt Specials! Oreo, Biscoff & more from \u00a312.99!\n20% OFF Hungry Monkey Launch offer! Natural Froyo Dubai\nTop Selling Items\nFrozen Yogurt\nFrozen Yoghurt Specials\nMilkshakes\nSmoothies\nFreezo & Hottie\nCoffee Lovers\nSpecial Coffees\nBeeyo's Favourite Coffee\nMatchas\nEnergy & Wellness\nFrapp\u00e9s\nBites to Delight\nDrinks\n20% OFF Hungry Monkey Launch offer! Natural Froyo Dubai\nChoose your Dubai toppings\nFrozen Yogurt Dubai - 500ml Was \u00a313.90 Now \u00a311.00\nCreamy frozen yogurt layered with Nutella, crunchy kunafa, and rich pistachio sauce, topped with a generous swirl of frozen yogurt, Nutella chocolate drizzle and pistachio cream.\n\u00a311.00\nTop Selling Items\nOriginal Bubble Waffle\nFreshly made original vanilla bubble waffle, served warm and crispy on the outside, soft and fluffy on the inside. Choose up to 3 toppings to create your perfect waffle.\n\u00a310.95\nMini Pancakes\nWarm, fluffy mini pancakes served fresh. Customize them with up to 3 toppings of your choice.\n\u00a310.95\nSignature Lotus\nA creamy blend of milk and rich Lotus Biscoff flavour, topped with smooth cream, Biscoff biscuit and crunchy crumbs.\n\u00a36.35\nFrozen Yogurt Dubai - 500ml\nCreamy frozen yogurt layered with Nutella, crunchy kunafa, and rich pistachio sauce, topped with a generous swirl of frozen yogurt, Nutella chocolate drizzle and pistachio cream.\n\u00a311.00\nFrozen Yogurt\nBuild Your Own Natural Frozen Yogurt\nFrozen Yogurt - 500ml\nChoose up to 3 toppings from our delicious selection of chocolates, biscuits, fruits, sauces and crunchy favourites. Want more? Extra toppings are available for a",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nValue Pack for 2! Enjoy 1 Crunchywrap, 1 Quesarito, 6 Chicken Nachos, & 2 Fries for only \u00a322.50!\nEnjoy our 3 Tacos Supreme Meal with meat of your choice, side & drink only \u00a311.60!\nNEW ITEMS\nVALUE PACKS\nDeluxe\nMeals\nCompletes Meals\nBurritos\nCrunchywraps\nTacos\nQuesadillas\nSalads\nSides\nDesserts\nSauces\nDrinks\nNEW ITEMS\nQuesarito Deluxe Meal\nYour choice of meat, rice, habanero sauce and sour cream, wrapped in a hot quesadilla with melted cheese, topped with melted cheese and bacon strips.\n\u00a313.95\nQuesarito Deluxe\nYour choice of meat, rice, habanero sauce and sour cream, wrapped in a hot quesadilla with melted cheese, topped with melted cheese and bacon strips.\n\u00a39.05\nVALUE PACKS\nFor 2: Quesarito and Crunchywrap with Chicken Nachos\n1x Crunchywrap + 1x Quesarito + Chicken Nachos 6 units. + 2x Seasoned Fries\n\u00a322.50\nFor 2: Chicken Burrito and Crunchywrap with Nachos Supreme\n1x Chicken Burrito + 1x Crunchywrap + 1x Nachos Supreme + 2x medium Seasoned Fries\n\u00a322.50\nFor 2: Quesarito and Crunchywrap with Nachos with meat and cheese or spicy chicken\n1x Quesarito + 1x Crunchywrap + 1x Nachos with meat and cheese or 1x Spicy Chicken Nachos + 2x small Seasoned Fries\n\u00a326.50\nDeluxe\nQuesadilla Deluxe Cheese + Bacon Meal\nQuesadilla Deluxe Cheese + Bacon with your choice of meat, accompanied by nachos with cheese or seasoned fries or salad and a drink. (The image shows a Quesadilla Deluxe cut into 4 pieces).\n\u00a313.75\nQuesarito Deluxe Meal\nYour choice of meat, rice, habanero sauce and sour cream, wrapped in a hot quesadilla with melted cheese, topped with melted cheese and bacon strips.\n\u00a313.95\nQuesadilla Deluxe Cheese Meal\nQuesadilla Deluxe Cheese with your choice of meat, accompanied by nacho",
             "notices": []
           },
           {
             "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBeeyo\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nCloud Specials are here! Enjoy hot or iced flavours like Cherry, Raspberry & more, from just \u00a35.20!\nFreshen up with our Natural Frozen Yogurt Specials! Oreo, Biscoff & more from \u00a312.99!\n20% OFF Hungry Monkey Launch offer! Natural Froyo Dubai\nTop Selling Items\nFrozen Yogurt\nFrozen Yoghurt Specials\nMilkshakes\nSmoothies\nFreezo & Hottie\nCoffee Lovers\nSpecial Coffees\nBeeyo's Favourite Coffee\nMatchas\nEnergy & Wellness\nFrapp\u00e9s\nBites to Delight\nDrinks\n20% OFF Hungry Monkey Launch offer! Natural Froyo Dubai\nChoose your Dubai toppings\nFrozen Yogurt Dubai - 500ml Was \u00a313.90 Now \u00a311.00\nCreamy frozen yogurt layered with Nutella, crunchy kunafa, and rich pistachio sauce, topped with a generous swirl of frozen yogurt, Nutella chocolate drizzle and pistachio cream.\n\u00a311.00\nTop Selling Items\nOriginal Bubble Waffle\nFreshly made original vanilla bubble waffle, served warm and crispy on the outside, soft and fluffy on the inside. Choose up to 3 toppings to create your perfect waffle.\n\u00a310.95\nMini Pancakes\nWarm, fluffy mini pancakes served fresh. Customize them with up to 3 toppings of your choice.\n\u00a310.95\nSignature Lotus\nA creamy blend of milk and rich Lotus Biscoff flavour, topped with smooth cream, Biscoff biscuit and crunchy crumbs.\n\u00a36.35\nFrozen Yogurt Dubai - 500ml\nCreamy frozen yogurt layered with Nutella, crunchy kunafa, and rich pistachio sauce, topped with a generous swirl of frozen yogurt, Nutella chocolate drizzle and pistachio cream.\n\u00a311.00\nFrozen Yogurt\nBuild Your Own Natural Frozen Yogurt\nFrozen Yogurt - 500ml\nChoose up to 3 toppings from our delicious selection of chocolates, biscuits, fruits, sauces and crunchy favourites. Want more? Extra toppings are available for a",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nValue Pack for 2! Enjoy 1 Crunchywrap, 1 Quesarito, 6 Chicken Nachos, & 2 Fries for only \u00a322.50!\nEnjoy our 3 Tacos Supreme Meal with meat of your choice, side & drink only \u00a311.60!\nNEW ITEMS\nVALUE PACKS\nDeluxe\nMeals\nCompletes Meals\nBurritos\nCrunchywraps\nTacos\nQuesadillas\nSalads\nSides\nDesserts\nSauces\nDrinks\nNEW ITEMS\nQuesarito Deluxe Meal\nYour choice of meat, rice, habanero sauce and sour cream, wrapped in a hot quesadilla with melted cheese, topped with melted cheese and bacon strips.\n\u00a313.95\nQuesarito Deluxe\nYour choice of meat, rice, habanero sauce and sour cream, wrapped in a hot quesadilla with melted cheese, topped with melted cheese and bacon strips.\n\u00a39.05\nVALUE PACKS\nFor 2: Quesarito and Crunchywrap with Chicken Nachos\n1x Crunchywrap + 1x Quesarito + Chicken Nachos 6 units. + 2x Seasoned Fries\n\u00a322.50\nFor 2: Chicken Burrito and Crunchywrap with Nachos Supreme\n1x Chicken Burrito + 1x Crunchywrap + 1x Nachos Supreme + 2x medium Seasoned Fries\n\u00a322.50\nFor 2: Quesarito and Crunchywrap with Nachos with meat and cheese or spicy chicken\n1x Quesarito + 1x Crunchywrap + 1x Nachos with meat and cheese or 1x Spicy Chicken Nachos + 2x small Seasoned Fries\n\u00a326.50\nDeluxe\nQuesadilla Deluxe Cheese + Bacon Meal\nQuesadilla Deluxe Cheese + Bacon with your choice of meat, accompanied by nachos with cheese or seasoned fries or salad and a drink. (The image shows a Quesadilla Deluxe cut into 4 pieces).\n\u00a313.75\nQuesarito Deluxe Meal\nYour choice of meat, rice, habanero sauce and sour cream, wrapped in a hot quesadilla with melted cheese, topped with melted cheese and bacon strips.\n\u00a313.95\nQuesadilla Deluxe Cheese Meal\nQuesadilla Deluxe Cheese with your choice of meat, accompanied by nacho",
             "notices": [
               {
-                "text": "Coca Cola\n1\nAdd to order\n\u00a32.00",
+                "text": "2 Chicken Strips with Barbecue Sauce\n\nCrispy chicken pieces, perfect for dipping in Barbecue Sauce.\n\nDo you want to remove any ingredients?\nSelect up to 1 option\nNO BBQ Sauce\nOut of stock\n1\nAdd to order\n\u00a33.80",
                 "buttons": [
                   "",
                   "",
                   "",
-                  "Add to order\n\u00a32.00"
+                  "Add to order\n\u00a33.80"
                 ],
                 "has_inputs": false
               }
@@ -291,11 +216,11 @@
           },
           {
             "phase": "basket_added",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBeeyo\nBasket\nCollection or Delivery\nYour order\nCoca Cola\n\u00a32.00\n1\nSubtotal\n\u00a32.00\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a35.29\nAdd special instructions\nCheckout\nCloud Specials are here! Enjoy hot or iced flavours like Cherry, Raspberry & more, from just \u00a35.20!\nFreshen up with our Natural Frozen Yogurt Specials! Oreo, Biscoff & more from \u00a312.99!\n20% OFF Hungry Monkey Launch offer! Natural Froyo Dubai\nTop Selling Items\nFrozen Yogurt\nFrozen Yoghurt Specials\nMilkshakes\nSmoothies\nFreezo & Hottie\nCoffee Lovers\nSpecial Coffees\nBeeyo's Favourite Coffee\nMatchas\nEnergy & Wellness\nFrapp\u00e9s\nBites to Delight\nDrinks\n20% OFF Hungry Monkey Launch offer! Natural Froyo Dubai\nChoose your Dubai toppings\nFrozen Yogurt Dubai - 500ml Was \u00a313.90 Now \u00a311.00\nCreamy frozen yogurt layered with Nutella, crunchy kunafa, and rich pistachio sauce, topped with a generous swirl of frozen yogurt, Nutella chocolate drizzle and pistachio cream.\n\u00a311.00\nTop Selling Items\nOriginal Bubble Waffle\nFreshly made original vanilla bubble waffle, served warm and crispy on the outside, soft and fluffy on the inside. Choose up to 3 toppings to create your perfect waffle.\n\u00a310.95\nMini Pancakes\nWarm, fluffy mini pancakes served fresh. Customize them with up to 3 toppings of your choice.\n\u00a310.95\nSignature Lotus\nA creamy blend of milk and rich Lotus Biscoff flavour, topped with smooth cream, Biscoff biscuit and crunchy crumbs.\n\u00a36.35\nFrozen Yogurt Dubai - 500ml\nCreamy frozen yogurt layered with Nutella, crunchy kunafa, and rich pistachio sauce, topped with a generous swirl of frozen yogurt, Nutella chocolate drizzle and pistachio cream.\n\u00a311.00\nFrozen Yogurt\nBuild Your Own Natural Frozen Yogurt\nFrozen Yogurt - 500ml\nChoose up to 3 toppings from our delicious selection of choco",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\n2 Chicken Strips with Barbecue Sauce\n\u00a33.80\n1\nSubtotal\n\u00a33.80\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a37.09\nAdd special instructions\nCheckout\nValue Pack for 2! Enjoy 1 Crunchywrap, 1 Quesarito, 6 Chicken Nachos, & 2 Fries for only \u00a322.50!\nEnjoy our 3 Tacos Supreme Meal with meat of your choice, side & drink only \u00a311.60!\nNEW ITEMS\nVALUE PACKS\nDeluxe\nMeals\nCompletes Meals\nBurritos\nCrunchywraps\nTacos\nQuesadillas\nSalads\nSides\nDesserts\nSauces\nDrinks\nNEW ITEMS\nQuesarito Deluxe Meal\nYour choice of meat, rice, habanero sauce and sour cream, wrapped in a hot quesadilla with melted cheese, topped with melted cheese and bacon strips.\n\u00a313.95\nQuesarito Deluxe\nYour choice of meat, rice, habanero sauce and sour cream, wrapped in a hot quesadilla with melted cheese, topped with melted cheese and bacon strips.\n\u00a39.05\nVALUE PACKS\nFor 2: Quesarito and Crunchywrap with Chicken Nachos\n1x Crunchywrap + 1x Quesarito + Chicken Nachos 6 units. + 2x Seasoned Fries\n\u00a322.50\nFor 2: Chicken Burrito and Crunchywrap with Nachos Supreme\n1x Chicken Burrito + 1x Crunchywrap + 1x Nachos Supreme + 2x medium Seasoned Fries\n\u00a322.50\nFor 2: Quesarito and Crunchywrap with Nachos with meat and cheese or spicy chicken\n1x Quesarito + 1x Crunchywrap + 1x Nachos with meat and cheese or 1x Spicy Chicken Nachos + 2x small Seasoned Fries\n\u00a326.50\nDeluxe\nQuesadilla Deluxe Cheese + Bacon Meal\nQuesadilla Deluxe Cheese + Bacon with your choice of meat, accompanied by nachos with cheese or seasoned fries or salad and a drink. (The image shows a Quesadilla Deluxe cut into 4 pieces).\n\u00a313.75\nQuesarito Deluxe Meal\nYour choice of meat, rice, habanero sauce and sour cream, wrapped in a hot quesadilla with melted cheese, topped with melted chees",
             "notices": []
           }
         ],
-        "item": "Coca Cola",
+        "item": "2 Chicken Strips with Barbecue Sauce",
         "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
       }
     },
@@ -873,9 +798,9 @@
   ],
   "recovery_streak": 0,
   "last_result": "open",
-  "last_confirmed_at": "2026-12-05T17:28:04.906430+01:00",
+  "last_confirmed_at": "2026-12-05T17:30:04.906303+01:00",
   "last_sample_check": {
-    "at": "2026-12-05T17:28:04.906430+01:00",
+    "at": "2026-12-05T17:30:04.906303+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
