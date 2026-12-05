@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-05T16:28:04.902290+01:00",
+  "last_observed_at": "2026-12-05T16:30:04.902308+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -156,75 +156,6 @@
       }
     },
     {
-      "name": "Hotel Chocolat",
-      "status": "open",
-      "notice": "",
-      "notice_transcript": [
-        {
-          "step": 0,
-          "notices": [
-            {
-              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
-              "buttons": [
-                "Accept all",
-                "Reject non-essential",
-                "Manage cookies",
-                ""
-              ],
-              "has_inputs": false
-            }
-          ],
-          "action": "Reject non-essential"
-        },
-        {
-          "step": 1,
-          "notices": []
-        },
-        {
-          "step": 0,
-          "notices": [],
-          "phase": "after_add"
-        }
-      ],
-      "unresolved_notice": false,
-      "order_button_after_notices": true,
-      "closure_notice_only": false,
-      "stale_closure_notice": false,
-      "basket_probe": {
-        "passed": true,
-        "steps": [
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nDiscover our New Chocolate Boxes! Patisserie Dreamer Chocolate Box 27-Piece & more for \u00a334!\nCan you get a more classic pairing? Strawberry & Cream Puddles for \u00a37.95!\nCelebrate the sweet side of Halloween with our frighteningly flavoursome chocolates from \u00a35.45!\nChristmas Stocking Filler Offer! FREE DELIVERY until 24th December\nCHRISTMAS\nNEW CHOCOLATE BOXES\nNEW VELVETISER!!!\nSPECIALITIES - GIFTS\nGIFT BAGS\nSELECTORS\nBATONS\nALCOHOL\nENROBED FRUIT\nSPECIALS FOR KIDS\nRIBBON BAGS\nGIFT CARDS\nDRINKING CHOCOLATE\nCHRISTMAS\nCHRISTMAS\nMilk Santa Lick\nHow many sleeps? As excitement builds, treat them to a milk chocolate Santa lolly. The perfect treat for those who love the moreishness of milk chocolate. Dont worry if you dont think youve made it onto Santas nice list this year - we wont tell if you let yourself have a little nibble on our Milk Santa! He may be on the smaller side, but our Milk Santa Lick is big in cocoa flavour. Mainstream milk chocolate can contain as little as 20% cocoa. We double that starting point in our house grade so that we can keep the cocoa content high, allowing you (or them) to enjoy the nuanced notes of the cocoa bean. Anything lower and you risk losing the more delicate levels of cocoa flavour.\n\u00a32.95\nSanta Tiddly Pot\nDinky drops of milk chocolate in a resealable pot.\n\u00a32.95\nPenguin Tiddly Pot\n\u00a32.95\nPosse of Penguins | Milk Chocolate\nFour snug little penguins all wrapped up in 40% milk chocolate.\n\u00a313.95\nJolly Penguin\n\u00a39.95\nThe Nice Slice Christmas Edition\nSumptuously smooth hazelnut and almond praline, packed with crunch. Inspired by the beloved fridge cake, our Christmas Nice Slice is an elegant treat for all the family.\n\u00a317.95\nLarge Festive Wreath Mi",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nDiscover our New Chocolate Boxes! Patisserie Dreamer Chocolate Box 27-Piece & more for \u00a334!\nCan you get a more classic pairing? Strawberry & Cream Puddles for \u00a37.95!\nCelebrate the sweet side of Halloween with our frighteningly flavoursome chocolates from \u00a35.45!\nChristmas Stocking Filler Offer! FREE DELIVERY until 24th December\nCHRISTMAS\nNEW CHOCOLATE BOXES\nNEW VELVETISER!!!\nSPECIALITIES - GIFTS\nGIFT BAGS\nSELECTORS\nBATONS\nALCOHOL\nENROBED FRUIT\nSPECIALS FOR KIDS\nRIBBON BAGS\nGIFT CARDS\nDRINKING CHOCOLATE\nCHRISTMAS\nCHRISTMAS\nMilk Santa Lick\nHow many sleeps? As excitement builds, treat them to a milk chocolate Santa lolly. The perfect treat for those who love the moreishness of milk chocolate. Dont worry if you dont think youve made it onto Santas nice list this year - we wont tell if you let yourself have a little nibble on our Milk Santa! He may be on the smaller side, but our Milk Santa Lick is big in cocoa flavour. Mainstream milk chocolate can contain as little as 20% cocoa. We double that starting point in our house grade so that we can keep the cocoa content high, allowing you (or them) to enjoy the nuanced notes of the cocoa bean. Anything lower and you risk losing the more delicate levels of cocoa flavour.\n\u00a32.95\nSanta Tiddly Pot\nDinky drops of milk chocolate in a resealable pot.\n\u00a32.95\nPenguin Tiddly Pot\n\u00a32.95\nPosse of Penguins | Milk Chocolate\nFour snug little penguins all wrapped up in 40% milk chocolate.\n\u00a313.95\nJolly Penguin\n\u00a39.95\nThe Nice Slice Christmas Edition\nSumptuously smooth hazelnut and almond praline, packed with crunch. Inspired by the beloved fridge cake, our Christmas Nice Slice is an elegant treat for all the family.\n\u00a317.95\nLarge Festive Wreath Mi",
-            "notices": [
-              {
-                "text": "Milk Santa Lick\n\nHow many sleeps? As excitement builds, treat them to a milk chocolate Santa lolly. The perfect treat for those who love the moreishness of milk chocolate. Dont worry if you dont think youve made it onto Santas nice list this year - we wont tell if you let yourself have a little nibble on our Milk Santa! He may be on the smaller side, but our Milk Santa Lick is big in cocoa flavour. Mainstream milk chocolate can contain as little as 20% cocoa. We double that starting point in our house grade so that we can keep the cocoa content high, allowing you (or them) to enjoy the nuanced notes of the cocoa bean. Anything lower and you risk losing the more delicate levels of cocoa flavour.\n\n1\nAdd to order\n\u00a32.95",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a32.95"
-                ],
-                "has_inputs": false
-              }
-            ]
-          },
-          {
-            "phase": "basket_added",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nMilk Santa Lick\n\u00a32.95\n1\nSubtotal\n\u00a32.95\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a32.95\nAdd special instructions\nCheckout\nDiscover our New Chocolate Boxes! Patisserie Dreamer Chocolate Box 27-Piece & more for \u00a334!\nCan you get a more classic pairing? Strawberry & Cream Puddles for \u00a37.95!\nCelebrate the sweet side of Halloween with our frighteningly flavoursome chocolates from \u00a35.45!\nChristmas Stocking Filler Offer! FREE DELIVERY until 24th December\nCHRISTMAS\nNEW CHOCOLATE BOXES\nNEW VELVETISER!!!\nSPECIALITIES - GIFTS\nGIFT BAGS\nSELECTORS\nBATONS\nALCOHOL\nENROBED FRUIT\nSPECIALS FOR KIDS\nRIBBON BAGS\nGIFT CARDS\nDRINKING CHOCOLATE\nCHRISTMAS\nCHRISTMAS\n1\nMilk Santa Lick\nHow many sleeps? As excitement builds, treat them to a milk chocolate Santa lolly. The perfect treat for those who love the moreishness of milk chocolate. Dont worry if you dont think youve made it onto Santas nice list this year - we wont tell if you let yourself have a little nibble on our Milk Santa! He may be on the smaller side, but our Milk Santa Lick is big in cocoa flavour. Mainstream milk chocolate can contain as little as 20% cocoa. We double that starting point in our house grade so that we can keep the cocoa content high, allowing you (or them) to enjoy the nuanced notes of the cocoa bean. Anything lower and you risk losing the more delicate levels of cocoa flavour.\n\u00a32.95\nSanta Tiddly Pot\nDinky drops of milk chocolate in a resealable pot.\n\u00a32.95\nPenguin Tiddly Pot\n\u00a32.95\nPosse of Penguins | Milk Chocolate\nFour snug little penguins all wrapped up in 40% milk chocolate.\n\u00a313.95\nJolly Penguin\n\u00a39.95\nThe Nice Slice Christmas Edition\nSumptuously smooth hazelnut and almond praline, packed with crunch. Inspired by the beloved fridge cake, o",
-            "notices": []
-          }
-        ],
-        "item": "Milk Santa Lick",
-        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
-      }
-    },
-    {
       "name": "Costa Coffee",
       "status": "open",
       "notice": "",
@@ -290,6 +221,75 @@
           }
         ],
         "item": "Coca Cola Pet 50",
+        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
+      }
+    },
+    {
+      "name": "Taco Bell",
+      "status": "open",
+      "notice": "",
+      "notice_transcript": [
+        {
+          "step": 0,
+          "notices": [
+            {
+              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
+              "buttons": [
+                "Accept all",
+                "Reject non-essential",
+                "Manage cookies",
+                ""
+              ],
+              "has_inputs": false
+            }
+          ],
+          "action": "Reject non-essential"
+        },
+        {
+          "step": 1,
+          "notices": []
+        },
+        {
+          "step": 0,
+          "notices": [],
+          "phase": "after_add"
+        }
+      ],
+      "unresolved_notice": false,
+      "order_button_after_notices": true,
+      "closure_notice_only": false,
+      "stale_closure_notice": false,
+      "basket_probe": {
+        "passed": true,
+        "steps": [
+          {
+            "phase": "before_item",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nValue Pack for 2! Enjoy 1 Crunchywrap, 1 Quesarito, 6 Chicken Nachos, & 2 Fries for only \u00a322.50!\nEnjoy our 3 Tacos Supreme Meal with meat of your choice, side & drink only \u00a311.60!\nNEW ITEMS\nVALUE PACKS\nDeluxe\nMeals\nCompletes Meals\nBurritos\nCrunchywraps\nTacos\nQuesadillas\nSalads\nSides\nDesserts\nSauces\nDrinks\nNEW ITEMS\nQuesarito Deluxe Meal\nYour choice of meat, rice, habanero sauce and sour cream, wrapped in a hot quesadilla with melted cheese, topped with melted cheese and bacon strips.\n\u00a313.95\nQuesarito Deluxe\nYour choice of meat, rice, habanero sauce and sour cream, wrapped in a hot quesadilla with melted cheese, topped with melted cheese and bacon strips.\n\u00a39.05\nVALUE PACKS\nFor 2: Quesarito and Crunchywrap with Chicken Nachos\n1x Crunchywrap + 1x Quesarito + Chicken Nachos 6 units. + 2x Seasoned Fries\n\u00a322.50\nFor 2: Chicken Burrito and Crunchywrap with Nachos Supreme\n1x Chicken Burrito + 1x Crunchywrap + 1x Nachos Supreme + 2x medium Seasoned Fries\n\u00a322.50\nFor 2: Quesarito and Crunchywrap with Nachos with meat and cheese or spicy chicken\n1x Quesarito + 1x Crunchywrap + 1x Nachos with meat and cheese or 1x Spicy Chicken Nachos + 2x small Seasoned Fries\n\u00a326.50\nDeluxe\nQuesadilla Deluxe Cheese + Bacon Meal\nQuesadilla Deluxe Cheese + Bacon with your choice of meat, accompanied by nachos with cheese or seasoned fries or salad and a drink. (The image shows a Quesadilla Deluxe cut into 4 pieces).\n\u00a313.75\nQuesarito Deluxe Meal\nYour choice of meat, rice, habanero sauce and sour cream, wrapped in a hot quesadilla with melted cheese, topped with melted cheese and bacon strips.\n\u00a313.95\nQuesadilla Deluxe Cheese Meal\nQuesadilla Deluxe Cheese with your choice of meat, accompanied by nacho",
+            "notices": []
+          },
+          {
+            "phase": "item_dialog",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nValue Pack for 2! Enjoy 1 Crunchywrap, 1 Quesarito, 6 Chicken Nachos, & 2 Fries for only \u00a322.50!\nEnjoy our 3 Tacos Supreme Meal with meat of your choice, side & drink only \u00a311.60!\nNEW ITEMS\nVALUE PACKS\nDeluxe\nMeals\nCompletes Meals\nBurritos\nCrunchywraps\nTacos\nQuesadillas\nSalads\nSides\nDesserts\nSauces\nDrinks\nNEW ITEMS\nQuesarito Deluxe Meal\nYour choice of meat, rice, habanero sauce and sour cream, wrapped in a hot quesadilla with melted cheese, topped with melted cheese and bacon strips.\n\u00a313.95\nQuesarito Deluxe\nYour choice of meat, rice, habanero sauce and sour cream, wrapped in a hot quesadilla with melted cheese, topped with melted cheese and bacon strips.\n\u00a39.05\nVALUE PACKS\nFor 2: Quesarito and Crunchywrap with Chicken Nachos\n1x Crunchywrap + 1x Quesarito + Chicken Nachos 6 units. + 2x Seasoned Fries\n\u00a322.50\nFor 2: Chicken Burrito and Crunchywrap with Nachos Supreme\n1x Chicken Burrito + 1x Crunchywrap + 1x Nachos Supreme + 2x medium Seasoned Fries\n\u00a322.50\nFor 2: Quesarito and Crunchywrap with Nachos with meat and cheese or spicy chicken\n1x Quesarito + 1x Crunchywrap + 1x Nachos with meat and cheese or 1x Spicy Chicken Nachos + 2x small Seasoned Fries\n\u00a326.50\nDeluxe\nQuesadilla Deluxe Cheese + Bacon Meal\nQuesadilla Deluxe Cheese + Bacon with your choice of meat, accompanied by nachos with cheese or seasoned fries or salad and a drink. (The image shows a Quesadilla Deluxe cut into 4 pieces).\n\u00a313.75\nQuesarito Deluxe Meal\nYour choice of meat, rice, habanero sauce and sour cream, wrapped in a hot quesadilla with melted cheese, topped with melted cheese and bacon strips.\n\u00a313.95\nQuesadilla Deluxe Cheese Meal\nQuesadilla Deluxe Cheese with your choice of meat, accompanied by nacho",
+            "notices": [
+              {
+                "text": "2 Chicken Strips with Barbecue Sauce\n\nCrispy chicken pieces, perfect for dipping in Barbecue Sauce.\n\nDo you want to remove any ingredients?\nSelect up to 1 option\nNO BBQ Sauce\nOut of stock\n1\nAdd to order\n\u00a33.80",
+                "buttons": [
+                  "",
+                  "",
+                  "",
+                  "Add to order\n\u00a33.80"
+                ],
+                "has_inputs": false
+              }
+            ]
+          },
+          {
+            "phase": "basket_added",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\n2 Chicken Strips with Barbecue Sauce\n\u00a33.80\n1\nSubtotal\n\u00a33.80\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a37.09\nAdd special instructions\nCheckout\nValue Pack for 2! Enjoy 1 Crunchywrap, 1 Quesarito, 6 Chicken Nachos, & 2 Fries for only \u00a322.50!\nEnjoy our 3 Tacos Supreme Meal with meat of your choice, side & drink only \u00a311.60!\nNEW ITEMS\nVALUE PACKS\nDeluxe\nMeals\nCompletes Meals\nBurritos\nCrunchywraps\nTacos\nQuesadillas\nSalads\nSides\nDesserts\nSauces\nDrinks\nNEW ITEMS\nQuesarito Deluxe Meal\nYour choice of meat, rice, habanero sauce and sour cream, wrapped in a hot quesadilla with melted cheese, topped with melted cheese and bacon strips.\n\u00a313.95\nQuesarito Deluxe\nYour choice of meat, rice, habanero sauce and sour cream, wrapped in a hot quesadilla with melted cheese, topped with melted cheese and bacon strips.\n\u00a39.05\nVALUE PACKS\nFor 2: Quesarito and Crunchywrap with Chicken Nachos\n1x Crunchywrap + 1x Quesarito + Chicken Nachos 6 units. + 2x Seasoned Fries\n\u00a322.50\nFor 2: Chicken Burrito and Crunchywrap with Nachos Supreme\n1x Chicken Burrito + 1x Crunchywrap + 1x Nachos Supreme + 2x medium Seasoned Fries\n\u00a322.50\nFor 2: Quesarito and Crunchywrap with Nachos with meat and cheese or spicy chicken\n1x Quesarito + 1x Crunchywrap + 1x Nachos with meat and cheese or 1x Spicy Chicken Nachos + 2x small Seasoned Fries\n\u00a326.50\nDeluxe\nQuesadilla Deluxe Cheese + Bacon Meal\nQuesadilla Deluxe Cheese + Bacon with your choice of meat, accompanied by nachos with cheese or seasoned fries or salad and a drink. (The image shows a Quesadilla Deluxe cut into 4 pieces).\n\u00a313.75\nQuesarito Deluxe Meal\nYour choice of meat, rice, habanero sauce and sour cream, wrapped in a hot quesadilla with melted cheese, topped with melted chees",
+            "notices": []
+          }
+        ],
+        "item": "2 Chicken Strips with Barbecue Sauce",
         "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
       }
     }
@@ -798,9 +798,9 @@
   ],
   "recovery_streak": 0,
   "last_result": "open",
-  "last_confirmed_at": "2026-12-05T16:28:04.902290+01:00",
+  "last_confirmed_at": "2026-12-05T16:30:04.902308+01:00",
   "last_sample_check": {
-    "at": "2026-12-05T16:28:04.902290+01:00",
+    "at": "2026-12-05T16:30:04.902308+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
