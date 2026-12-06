@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-06T19:33:27.206992+01:00",
+  "last_observed_at": "2026-12-06T19:35:27.210340+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -157,7 +157,7 @@
     },
     {
       "name": "TopDogs Gibraltar",
-      "status": "open",
+      "status": "unknown",
       "notice": "",
       "notice_transcript": [
         {
@@ -182,7 +182,18 @@
         },
         {
           "step": 0,
-          "notices": [],
+          "notices": [
+            {
+              "text": "Coke\n1\nAdd to order\n\u00a31.00",
+              "buttons": [
+                "",
+                "",
+                "",
+                "Add to order\n\u00a31.00"
+              ],
+              "has_inputs": false
+            }
+          ],
           "phase": "after_add"
         }
       ],
@@ -191,7 +202,7 @@
       "closure_notice_only": false,
       "stale_closure_notice": false,
       "basket_probe": {
-        "passed": true,
+        "passed": false,
         "steps": [
           {
             "phase": "before_item",
@@ -213,15 +224,10 @@
                 "has_inputs": false
               }
             ]
-          },
-          {
-            "phase": "basket_added",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nCoke\n\u00a31.00\n1\nSubtotal\n\u00a31.00\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a34.29\nAdd special instructions\nCheckout\nTreat yourself to our Pulled Dog packed with pulled pork & crispy onions. Comes with Chips.\nBuild Your Own Jacket Potato only from \u00a37!\nTop Selling Items\nHotdogs (Halal)\nSmash Burgers\nCrispy Chicken Burgers\nCroquettes\nChips\nJacket Potatoes\nDrinks\nTop Selling Items\nA quick look at our top sellers chosen by you!\nBuild Your Own Jacket Potato\nSpud with a choice of Sweet Corn, Beetroot, Carrots, Tuna, Crab Sticks, Olives, Cheese, Jalape\u00f1os, Cooked Ham.\n\u00a37.00\nSimple Dog\nHotdog with a choice of sauce. Served with a side of chips.\n\u00a33.50\nCheesy Crispy Chicken Burger\nCrispy Chicken, Cheese, & Cheese Sauce. Served with a side of chips.\n\u00a36.00\nBacon Smash Burger\nDouble Beef Patty, Cheese, Bacon Bits, Crispy Onions & Baconnaise Sauce. Served with a side of chips.\n\u00a37.00\nMexican Smash Burger\nDouble Beef Patty, Chilli con Carne, Jalape\u00f1os & Chilli Sauce. Served with a side of chips.\n\u00a37.00\nHotdogs (Halal)\nAll Hotdogs are served with a side of chips.\nSimple Dog\nHotdog with a choice of sauce. Served with a side of chips.\n\u00a33.50\nClassic Dog\nHotdog, Crispy Onions and a choice of Sauce. Served with a side of chips\n\u00a34.00\nCheesy Dog\nHotdog, Cheese Sauce, Mozarella & Crispy Onions and a choice of Sauce. Served with a side of chips.\n\u00a34.50\nBacon Dog\nHotdog, Bacon Bits, Crispy Onions & Baconnaise Sauce. Served with a side of chips.\n\u00a35.50\nKebab Dog\nHotdog, Chicken Kebab, Crispy Onions and a choice of Sauce. Served with a side of chips.\n\u00a35.50\nPulled Dog\nHotdog, BBQ Pulled Pork, Crispy Onions and a choice of Sauce. Served with a side of chips.\n\u00a35.50\nMexican Dog\nHotdog, Minced Pork, Chilli Tomato Salsa, Ja",
-            "notices": []
           }
         ],
         "item": "Coke",
-        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
+        "reason": "notices or ordering unavailable after adding"
       }
     },
     {
@@ -290,6 +296,75 @@
           }
         ],
         "item": "Classic Bowl (350ml)",
+        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
+      }
+    },
+    {
+      "name": "Wagamama",
+      "status": "open",
+      "notice": "",
+      "notice_transcript": [
+        {
+          "step": 0,
+          "notices": [
+            {
+              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
+              "buttons": [
+                "Accept all",
+                "Reject non-essential",
+                "Manage cookies",
+                ""
+              ],
+              "has_inputs": false
+            }
+          ],
+          "action": "Reject non-essential"
+        },
+        {
+          "step": 1,
+          "notices": []
+        },
+        {
+          "step": 0,
+          "notices": [],
+          "phase": "after_add"
+        }
+      ],
+      "unresolved_notice": false,
+      "order_button_after_notices": true,
+      "closure_notice_only": false,
+      "stale_closure_notice": false,
+      "basket_probe": {
+        "passed": true,
+        "steps": [
+          {
+            "phase": "before_item",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nIndulge in Chicken Katsu Curry: Crispy panko-coated chicken, curry sauce, rice & salad just \u00a316.70!\nEnjoy our Donburi Rice Bowls in different flavours from \u00a316.50!\nTop Selling Items\n**new** fresh juices\nbao buns\ngyoza\nsmall plates big flavour\nlighter bites\niconic curries\ndonburi rice bowls\nramen\nteppanyaki\nvibrant salads\nvegan mains\nchopsticks + napkins\nkids\nextras\nextra sauces\ndesserts\nsoft drinks\nbeer + cider\nred wine\nwhite wine\nrose wine\nsparkling wine\nTop Selling Items\nA quick look at our top sellers chosen by you!\n2512 | full roast ramen\nchicken. beef brisket. pork belly with brussels + kale on a bed of ramen noodles in a chicken broth. finished with hot honey carrots, parsnips + sweet potato. with a christmas gravy filled yorkshire pudding\n\u00a323.50\n1225 | festive fire sprouts\nbrussels sprouts with red + spring onion. cranberry gochujang tamarind sauce. ginger + coriander\n\u00a34.50\n71 | chicken katsu curry\npanko. sticky white rice. katsu curry sauce. dressed salad. japanese pickles\n\u00a316.90\n89 | grilled duck donburi\nteriyaki sauce. carrots. mangetout. sweet potato. cucumber. onion. fried egg. kimchee. sticky white rice\n\u00a319.90\n30 | tantanmen beef brisket ramen\nramen noodles. extra rich chicken broth. menma. kimchee. spring onion. coriander. chilli oil. tea-stained egg\n\u00a318.80\n**new** fresh juices\nnutrient powerhouses squeezed and freshly poured\n06 | kick start\nstrawberry. apple. mint. lemon\n\u00a37.20\nVeganVegetarian\n05 | high five\nmelon. pineapple. lemon. apple. orange juice\n\u00a37.20\nVegetarian\n08 | tropical\nmango. apple. orange juice\n\u00a37.20\n13 | repair\nkale. apple. lime. pear\n\u00a37.20\nVegan\n02 | fruit\napple. orange. passion fruit\n\u00a37.20\n10 | blueberry spice\nblueberry, apple and car",
+            "notices": []
+          },
+          {
+            "phase": "item_dialog",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nIndulge in Chicken Katsu Curry: Crispy panko-coated chicken, curry sauce, rice & salad just \u00a316.70!\nEnjoy our Donburi Rice Bowls in different flavours from \u00a316.50!\nTop Selling Items\n**new** fresh juices\nbao buns\ngyoza\nsmall plates big flavour\nlighter bites\niconic curries\ndonburi rice bowls\nramen\nteppanyaki\nvibrant salads\nvegan mains\nchopsticks + napkins\nkids\nextras\nextra sauces\ndesserts\nsoft drinks\nbeer + cider\nred wine\nwhite wine\nrose wine\nsparkling wine\nTop Selling Items\nA quick look at our top sellers chosen by you!\n2512 | full roast ramen\nchicken. beef brisket. pork belly with brussels + kale on a bed of ramen noodles in a chicken broth. finished with hot honey carrots, parsnips + sweet potato. with a christmas gravy filled yorkshire pudding\n\u00a323.50\n1225 | festive fire sprouts\nbrussels sprouts with red + spring onion. cranberry gochujang tamarind sauce. ginger + coriander\n\u00a34.50\n71 | chicken katsu curry\npanko. sticky white rice. katsu curry sauce. dressed salad. japanese pickles\n\u00a316.90\n89 | grilled duck donburi\nteriyaki sauce. carrots. mangetout. sweet potato. cucumber. onion. fried egg. kimchee. sticky white rice\n\u00a319.90\n30 | tantanmen beef brisket ramen\nramen noodles. extra rich chicken broth. menma. kimchee. spring onion. coriander. chilli oil. tea-stained egg\n\u00a318.80\n**new** fresh juices\nnutrient powerhouses squeezed and freshly poured\n06 | kick start\nstrawberry. apple. mint. lemon\n\u00a37.20\nVeganVegetarian\n05 | high five\nmelon. pineapple. lemon. apple. orange juice\n\u00a37.20\nVegetarian\n08 | tropical\nmango. apple. orange juice\n\u00a37.20\n13 | repair\nkale. apple. lime. pear\n\u00a37.20\nVegan\n02 | fruit\napple. orange. passion fruit\n\u00a37.20\n10 | blueberry spice\nblueberry, apple and car",
+            "notices": [
+              {
+                "text": "7705 | coke\n\n330ml\n\n1\nAdd to order\n\u00a32.95",
+                "buttons": [
+                  "",
+                  "",
+                  "",
+                  "Add to order\n\u00a32.95"
+                ],
+                "has_inputs": false
+              }
+            ]
+          },
+          {
+            "phase": "basket_added",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\n7705 | coke\n\u00a32.95\n1\nSubtotal\n\u00a32.95\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a36.24\nAdd special instructions\nCheckout\nIndulge in Chicken Katsu Curry: Crispy panko-coated chicken, curry sauce, rice & salad just \u00a316.70!\nEnjoy our Donburi Rice Bowls in different flavours from \u00a316.50!\nTop Selling Items\n**new** fresh juices\nbao buns\ngyoza\nsmall plates big flavour\nlighter bites\niconic curries\ndonburi rice bowls\nramen\nteppanyaki\nvibrant salads\nvegan mains\nchopsticks + napkins\nkids\nextras\nextra sauces\ndesserts\nsoft drinks\nbeer + cider\nred wine\nwhite wine\nrose wine\nsparkling wine\nTop Selling Items\nA quick look at our top sellers chosen by you!\n2512 | full roast ramen\nchicken. beef brisket. pork belly with brussels + kale on a bed of ramen noodles in a chicken broth. finished with hot honey carrots, parsnips + sweet potato. with a christmas gravy filled yorkshire pudding\n\u00a323.50\n1225 | festive fire sprouts\nbrussels sprouts with red + spring onion. cranberry gochujang tamarind sauce. ginger + coriander\n\u00a34.50\n71 | chicken katsu curry\npanko. sticky white rice. katsu curry sauce. dressed salad. japanese pickles\n\u00a316.90\n89 | grilled duck donburi\nteriyaki sauce. carrots. mangetout. sweet potato. cucumber. onion. fried egg. kimchee. sticky white rice\n\u00a319.90\n30 | tantanmen beef brisket ramen\nramen noodles. extra rich chicken broth. menma. kimchee. spring onion. coriander. chilli oil. tea-stained egg\n\u00a318.80\n**new** fresh juices\nnutrient powerhouses squeezed and freshly poured\n06 | kick start\nstrawberry. apple. mint. lemon\n\u00a37.20\nVeganVegetarian\n05 | high five\nmelon. pineapple. lemon. apple. orange juice\n\u00a37.20\nVegetarian\n08 | tropical\nmango. apple. orange juice\n\u00a37.20\n13 | repair\nkale. apple. lime. pear\n",
+            "notices": []
+          }
+        ],
+        "item": "7705 | coke",
         "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
       }
     }
@@ -798,9 +873,9 @@
   ],
   "recovery_streak": 0,
   "last_result": "open",
-  "last_confirmed_at": "2026-12-06T19:33:27.206992+01:00",
+  "last_confirmed_at": "2026-12-06T19:35:27.210340+01:00",
   "last_sample_check": {
-    "at": "2026-12-06T19:33:27.206992+01:00",
+    "at": "2026-12-06T19:35:27.210340+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
