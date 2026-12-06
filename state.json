@@ -1,8 +1,8 @@
 {
-  "status": "open",
-  "since": "2026-12-06T13:59:03.880019+01:00",
-  "alerted": false,
-  "notice": "",
+  "status": "closed",
+  "since": "2026-12-06T18:42:54.088269+01:00",
+  "alerted": true,
+  "notice": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.",
   "last_checked_date": "2026-12-06",
   "applied_recoveries": [
     "2026-09-25-missed-closure-reopening",
@@ -10,16 +10,60 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-06T18:40:54.089309+01:00",
+  "last_observed_at": "2026-12-06T18:42:54.088269+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
-      "status": "unknown",
-      "notice": "",
+      "status": "closed",
+      "notice": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.",
       "notice_transcript": [
         {
           "step": 0,
           "notices": [
+            {
+              "text": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.\nGOT IT",
+              "buttons": [
+                "GOT IT"
+              ],
+              "has_inputs": false
+            },
+            {
+              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
+              "buttons": [
+                "Accept all",
+                "Reject non-essential",
+                "Manage cookies",
+                ""
+              ],
+              "has_inputs": false
+            }
+          ],
+          "covered_buttons": [
+            "Reject non-essential"
+          ]
+        }
+      ],
+      "unresolved_notice": true,
+      "order_button_after_notices": false,
+      "closure_notice_only": false,
+      "stale_closure_notice": false,
+      "basket_probe": {}
+    },
+    {
+      "name": "Eroski VIP",
+      "status": "closed",
+      "notice": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.",
+      "notice_transcript": [
+        {
+          "step": 0,
+          "notices": [
+            {
+              "text": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.\nGOT IT",
+              "buttons": [
+                "GOT IT"
+              ],
+              "has_inputs": false
+            },
             {
               "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
               "buttons": [
@@ -44,254 +88,6 @@
     },
     {
       "name": "Gela Ti Amo",
-      "status": "open",
-      "notice": "",
-      "notice_transcript": [
-        {
-          "step": 0,
-          "notices": [
-            {
-              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
-              "buttons": [
-                "Accept all",
-                "Reject non-essential",
-                "Manage cookies",
-                ""
-              ],
-              "has_inputs": false
-            }
-          ],
-          "action": "Reject non-essential"
-        },
-        {
-          "step": 1,
-          "notices": []
-        },
-        {
-          "step": 0,
-          "notices": [],
-          "phase": "after_add"
-        }
-      ],
-      "unresolved_notice": false,
-      "order_button_after_notices": true,
-      "closure_notice_only": false,
-      "stale_closure_notice": false,
-      "basket_probe": {
-        "passed": true,
-        "steps": [
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nEnjoy our Italian gelato, made fresh daily with the finest locally sourced ingredients only for \u00a35!\nSip on pure indulgence! Try our creamy milkshakes in Cookie, Kinder Bueno and more only for \u00a36!\nTop Selling Items\nSummer Beach Box\nMix & Match\nFresh Authentic Italian Gelato\nMilkshakes\nExtras\nIced Coffee\nGranitas\nDrinks\nTop Selling Items\nA quick look at our top sellers chosen by you!\nAero Mint\nAuthentic Italian Gelato made fresh daily using the best locally sourced natural ingredients.\n\u00a35.00\nMedium Tub (200ml)\nChoose up to 2 Flavours from our entire range.\n\u00a35.00\nKinder Bueno\nAuthentic Italian Gelato made fresh daily using the best locally sourced natural ingredients.\nOut of stock\nPistachio\nAuthentic Italian Gelato made fresh daily using the best locally sourced natural ingredients.\n\u00a35.00\n1/2 Litre Tub (500ml)\nChoose up to 2 Flavours from our entire range.\n\u00a311.00\nSummer Beach Box\nExtra Large Tub (1L) + 4 Gelato Cones\nChoose up to 2 flavours from our entire range.\n\u00a322.00\nMix & Match\nMedium Tub (200ml)\nChoose up to 2 Flavours from our entire range.\n\u00a35.00\nLarge Tub (300ml)\nChoose up to 2 Flavours from our entire range.\n\u00a36.00\n1/2 Litre Tub (500ml)\nChoose up to 2 Flavours from our entire range.\n\u00a311.00\n3/4 Litre Tub (750ml)\nChoose up to 2 Flavours from our entire range.\nOut of stock\n1 Litre Tub (1000ml)\nChoose up to 2 Flavours from our entire range.\n\u00a319.00\nFresh Authentic Italian Gelato\nAmarena (Cherry)\nAuthentic Italian Gelato made fresh daily using the best locally sourced natural ingredients.\nOut of stock\nCookie\nAuthentic Italian Gelato made fresh daily using the best locally sourced natural ingredients.\nOut of stock\nOreo\nAuthentic Italian Gelato made fresh daily using th",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nEnjoy our Italian gelato, made fresh daily with the finest locally sourced ingredients only for \u00a35!\nSip on pure indulgence! Try our creamy milkshakes in Cookie, Kinder Bueno and more only for \u00a36!\nTop Selling Items\nSummer Beach Box\nMix & Match\nFresh Authentic Italian Gelato\nMilkshakes\nExtras\nIced Coffee\nGranitas\nDrinks\nTop Selling Items\nA quick look at our top sellers chosen by you!\nAero Mint\nAuthentic Italian Gelato made fresh daily using the best locally sourced natural ingredients.\n\u00a35.00\nMedium Tub (200ml)\nChoose up to 2 Flavours from our entire range.\n\u00a35.00\nKinder Bueno\nAuthentic Italian Gelato made fresh daily using the best locally sourced natural ingredients.\nOut of stock\nPistachio\nAuthentic Italian Gelato made fresh daily using the best locally sourced natural ingredients.\n\u00a35.00\n1/2 Litre Tub (500ml)\nChoose up to 2 Flavours from our entire range.\n\u00a311.00\nSummer Beach Box\nExtra Large Tub (1L) + 4 Gelato Cones\nChoose up to 2 flavours from our entire range.\n\u00a322.00\nMix & Match\nMedium Tub (200ml)\nChoose up to 2 Flavours from our entire range.\n\u00a35.00\nLarge Tub (300ml)\nChoose up to 2 Flavours from our entire range.\n\u00a36.00\n1/2 Litre Tub (500ml)\nChoose up to 2 Flavours from our entire range.\n\u00a311.00\n3/4 Litre Tub (750ml)\nChoose up to 2 Flavours from our entire range.\nOut of stock\n1 Litre Tub (1000ml)\nChoose up to 2 Flavours from our entire range.\n\u00a319.00\nFresh Authentic Italian Gelato\nAmarena (Cherry)\nAuthentic Italian Gelato made fresh daily using the best locally sourced natural ingredients.\nOut of stock\nCookie\nAuthentic Italian Gelato made fresh daily using the best locally sourced natural ingredients.\nOut of stock\nOreo\nAuthentic Italian Gelato made fresh daily using th",
-            "notices": [
-              {
-                "text": "Coca Cola\n\nCan 330ml\n\n1\nAdd to order\n\u00a31.50",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a31.50"
-                ],
-                "has_inputs": false
-              }
-            ]
-          },
-          {
-            "phase": "basket_added",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nCoca Cola\n\u00a31.50\n1\nSubtotal\n\u00a31.50\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a34.79\nAdd special instructions\nCheckout\nEnjoy our Italian gelato, made fresh daily with the finest locally sourced ingredients only for \u00a35!\nSip on pure indulgence! Try our creamy milkshakes in Cookie, Kinder Bueno and more only for \u00a36!\nTop Selling Items\nSummer Beach Box\nMix & Match\nFresh Authentic Italian Gelato\nMilkshakes\nExtras\nIced Coffee\nGranitas\nDrinks\nTop Selling Items\nA quick look at our top sellers chosen by you!\nAero Mint\nAuthentic Italian Gelato made fresh daily using the best locally sourced natural ingredients.\n\u00a35.00\nMedium Tub (200ml)\nChoose up to 2 Flavours from our entire range.\n\u00a35.00\nKinder Bueno\nAuthentic Italian Gelato made fresh daily using the best locally sourced natural ingredients.\nOut of stock\nPistachio\nAuthentic Italian Gelato made fresh daily using the best locally sourced natural ingredients.\n\u00a35.00\n1/2 Litre Tub (500ml)\nChoose up to 2 Flavours from our entire range.\n\u00a311.00\nSummer Beach Box\nExtra Large Tub (1L) + 4 Gelato Cones\nChoose up to 2 flavours from our entire range.\n\u00a322.00\nMix & Match\nMedium Tub (200ml)\nChoose up to 2 Flavours from our entire range.\n\u00a35.00\nLarge Tub (300ml)\nChoose up to 2 Flavours from our entire range.\n\u00a36.00\n1/2 Litre Tub (500ml)\nChoose up to 2 Flavours from our entire range.\n\u00a311.00\n3/4 Litre Tub (750ml)\nChoose up to 2 Flavours from our entire range.\nOut of stock\n1 Litre Tub (1000ml)\nChoose up to 2 Flavours from our entire range.\n\u00a319.00\nFresh Authentic Italian Gelato\nAmarena (Cherry)\nAuthentic Italian Gelato made fresh daily using the best locally sourced natural ingredients.\nOut of stock\nCookie\nAuthentic Italian Gelato made fresh daily using the best loca",
-            "notices": []
-          }
-        ],
-        "item": "Coca Cola",
-        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
-      }
-    },
-    {
-      "name": "Lord Nelson",
-      "status": "unknown",
-      "notice": "",
-      "notice_transcript": [
-        {
-          "step": 0,
-          "notices": [
-            {
-              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
-              "buttons": [
-                "Accept all",
-                "Reject non-essential",
-                "Manage cookies",
-                ""
-              ],
-              "has_inputs": false
-            }
-          ],
-          "action": "Reject non-essential"
-        },
-        {
-          "step": 1,
-          "notices": []
-        }
-      ],
-      "unresolved_notice": false,
-      "order_button_after_notices": false,
-      "closure_notice_only": false,
-      "stale_closure_notice": false,
-      "basket_probe": {}
-    },
-    {
-      "name": "Starbucks",
-      "status": "open",
-      "notice": "",
-      "notice_transcript": [
-        {
-          "step": 0,
-          "notices": [
-            {
-              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
-              "buttons": [
-                "Accept all",
-                "Reject non-essential",
-                "Manage cookies",
-                ""
-              ],
-              "has_inputs": false
-            }
-          ],
-          "action": "Reject non-essential"
-        },
-        {
-          "step": 1,
-          "notices": []
-        },
-        {
-          "step": 0,
-          "notices": [],
-          "phase": "after_add"
-        }
-      ],
-      "unresolved_notice": false,
-      "order_button_after_notices": true,
-      "closure_notice_only": false,
-      "stale_closure_notice": false,
-      "basket_probe": {
-        "passed": true,
-        "steps": [
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\nCelebrate the holiday season with limited-edition Toffee Nut Coffee Capsules\nSip into Our new Christmas Flavours! Gringerbread Matcha Latte - Smooth, sweet & spiced!\nChristmas Drinks Offer! 10% Discount and FREE DELIVERY unlocked! *Min Order \u00a310\nTop Selling Items\nChristmas Beverages 10% Off\nThere's Joy in the Making\nHot Coffee\nIced Coffee\nHot/Iced Tea\nHot/Iced Chocolate\nCoffee Frappuccinos\nCream Frappuccinos\nProtein Beverages\nRefreshers\nBakery Breakfast\nBakery Cookies\nBakery Muffins\nCakes\nDonuts & Slices\nSandwiches & Bagels\nChilled Sandwiches & Wraps\nReady to Drink\nWholebean Coffee Core\nCapsules\nDo you have a food allergy?\nTop Selling Items\nA quick look at our top sellers chosen by you!\nWhite Mocha Latte\nEspresso with white chocolate flavoured sauce and steamed milk & topped with Whipped Cream. Please check the label for allergens. We cannot guarantee any of our delivered products are free of a particular allergen. For full allergen and nutritional info, please visit https://www.starbucks.co.uk/nutrition\n\u00a35.90\nCaramel Macchiato\n\u00a35.90\nCaramel Protein Latte\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\u00a35.40\nJamon Iberico & Manchego Cheese Sandwich\nBocadillo jam\u00f3n ib\u00e9rico y queso manchego\n\u00a37.40\nRED VELVET MUFFIN\nA soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\n\u00a34.20\nBANANA BREAD\nSoft and moist banana bread with rich banana flavour and natural sweetness.\n\u00a33.90\nChristmas Beverages 10% Off\n*Min Order \u00a310, Discount Automatically applies at checkout.\nGINGERBREAD LATTE 10% OFF\nDiscount Automatically applies at checkout. Espresso with Ging",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\nCelebrate the holiday season with limited-edition Toffee Nut Coffee Capsules\nSip into Our new Christmas Flavours! Gringerbread Matcha Latte - Smooth, sweet & spiced!\nChristmas Drinks Offer! 10% Discount and FREE DELIVERY unlocked! *Min Order \u00a310\nTop Selling Items\nChristmas Beverages 10% Off\nThere's Joy in the Making\nHot Coffee\nIced Coffee\nHot/Iced Tea\nHot/Iced Chocolate\nCoffee Frappuccinos\nCream Frappuccinos\nProtein Beverages\nRefreshers\nBakery Breakfast\nBakery Cookies\nBakery Muffins\nCakes\nDonuts & Slices\nSandwiches & Bagels\nChilled Sandwiches & Wraps\nReady to Drink\nWholebean Coffee Core\nCapsules\nDo you have a food allergy?\nTop Selling Items\nA quick look at our top sellers chosen by you!\nWhite Mocha Latte\nEspresso with white chocolate flavoured sauce and steamed milk & topped with Whipped Cream. Please check the label for allergens. We cannot guarantee any of our delivered products are free of a particular allergen. For full allergen and nutritional info, please visit https://www.starbucks.co.uk/nutrition\n\u00a35.90\nCaramel Macchiato\n\u00a35.90\nCaramel Protein Latte\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\u00a35.40\nJamon Iberico & Manchego Cheese Sandwich\nBocadillo jam\u00f3n ib\u00e9rico y queso manchego\n\u00a37.40\nRED VELVET MUFFIN\nA soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\n\u00a34.20\nBANANA BREAD\nSoft and moist banana bread with rich banana flavour and natural sweetness.\n\u00a33.90\nChristmas Beverages 10% Off\n*Min Order \u00a310, Discount Automatically applies at checkout.\nGINGERBREAD LATTE 10% OFF\nDiscount Automatically applies at checkout. Espresso with Ging",
-            "notices": [
-              {
-                "text": "White Mocha Latte\n\nEspresso with white chocolate flavoured sauce and steamed milk & topped with Whipped Cream. Please check the label for allergens. We cannot guarantee any of our delivered products are free of a particular allergen. For full allergen and nutritional info, please visit https://www.starbucks.co.uk/nutrition\n\nChoose a size\nSelect 1 option\nTall\n\u00a35.90\nGrande\n\u00a36.70\nVenti\n\u00a37.40\nWould you like to customise this drink?\nYes, customize\n1\nAdd to order\n\u00a36.70",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a36.70"
-                ],
-                "has_inputs": false
-              }
-            ]
-          },
-          {
-            "phase": "skip_item",
-            "item": "White Mocha Latte",
-            "reason": "pre-order or required choices or disabled add"
-          },
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\nCelebrate the holiday season with limited-edition Toffee Nut Coffee Capsules\nSip into Our new Christmas Flavours! Gringerbread Matcha Latte - Smooth, sweet & spiced!\nChristmas Drinks Offer! 10% Discount and FREE DELIVERY unlocked! *Min Order \u00a310\nTop Selling Items\nChristmas Beverages 10% Off\nThere's Joy in the Making\nHot Coffee\nIced Coffee\nHot/Iced Tea\nHot/Iced Chocolate\nCoffee Frappuccinos\nCream Frappuccinos\nProtein Beverages\nRefreshers\nBakery Breakfast\nBakery Cookies\nBakery Muffins\nCakes\nDonuts & Slices\nSandwiches & Bagels\nChilled Sandwiches & Wraps\nReady to Drink\nWholebean Coffee Core\nCapsules\nDo you have a food allergy?\nTop Selling Items\nA quick look at our top sellers chosen by you!\nWhite Mocha Latte\nEspresso with white chocolate flavoured sauce and steamed milk & topped with Whipped Cream. Please check the label for allergens. We cannot guarantee any of our delivered products are free of a particular allergen. For full allergen and nutritional info, please visit https://www.starbucks.co.uk/nutrition\n\u00a35.90\nCaramel Macchiato\n\u00a35.90\nCaramel Protein Latte\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\u00a35.40\nJamon Iberico & Manchego Cheese Sandwich\nBocadillo jam\u00f3n ib\u00e9rico y queso manchego\n\u00a37.40\nRED VELVET MUFFIN\nA soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\n\u00a34.20\nBANANA BREAD\nSoft and moist banana bread with rich banana flavour and natural sweetness.\n\u00a33.90\nChristmas Beverages 10% Off\n*Min Order \u00a310, Discount Automatically applies at checkout.\nGINGERBREAD LATTE 10% OFF\nDiscount Automatically applies at checkout. Espresso with Ging",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\nCelebrate the holiday season with limited-edition Toffee Nut Coffee Capsules\nSip into Our new Christmas Flavours! Gringerbread Matcha Latte - Smooth, sweet & spiced!\nChristmas Drinks Offer! 10% Discount and FREE DELIVERY unlocked! *Min Order \u00a310\nTop Selling Items\nChristmas Beverages 10% Off\nThere's Joy in the Making\nHot Coffee\nIced Coffee\nHot/Iced Tea\nHot/Iced Chocolate\nCoffee Frappuccinos\nCream Frappuccinos\nProtein Beverages\nRefreshers\nBakery Breakfast\nBakery Cookies\nBakery Muffins\nCakes\nDonuts & Slices\nSandwiches & Bagels\nChilled Sandwiches & Wraps\nReady to Drink\nWholebean Coffee Core\nCapsules\nDo you have a food allergy?\nTop Selling Items\nA quick look at our top sellers chosen by you!\nWhite Mocha Latte\nEspresso with white chocolate flavoured sauce and steamed milk & topped with Whipped Cream. Please check the label for allergens. We cannot guarantee any of our delivered products are free of a particular allergen. For full allergen and nutritional info, please visit https://www.starbucks.co.uk/nutrition\n\u00a35.90\nCaramel Macchiato\n\u00a35.90\nCaramel Protein Latte\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\u00a35.40\nJamon Iberico & Manchego Cheese Sandwich\nBocadillo jam\u00f3n ib\u00e9rico y queso manchego\n\u00a37.40\nRED VELVET MUFFIN\nA soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\n\u00a34.20\nBANANA BREAD\nSoft and moist banana bread with rich banana flavour and natural sweetness.\n\u00a33.90\nChristmas Beverages 10% Off\n*Min Order \u00a310, Discount Automatically applies at checkout.\nGINGERBREAD LATTE 10% OFF\nDiscount Automatically applies at checkout. Espresso with Ging",
-            "notices": [
-              {
-                "text": "Caramel Macchiato\nChoose a size\nSelect 1 option\nTall\n\u00a35.90\nGrande\n\u00a36.70\nVenti\n\u00a37.40\nWould you like to customise this drink?\nYes, customize\n1\nAdd to order\n\u00a36.70",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a36.70"
-                ],
-                "has_inputs": false
-              }
-            ]
-          },
-          {
-            "phase": "skip_item",
-            "item": "Caramel Macchiato",
-            "reason": "pre-order or required choices or disabled add"
-          },
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\nCelebrate the holiday season with limited-edition Toffee Nut Coffee Capsules\nSip into Our new Christmas Flavours! Gringerbread Matcha Latte - Smooth, sweet & spiced!\nChristmas Drinks Offer! 10% Discount and FREE DELIVERY unlocked! *Min Order \u00a310\nTop Selling Items\nChristmas Beverages 10% Off\nThere's Joy in the Making\nHot Coffee\nIced Coffee\nHot/Iced Tea\nHot/Iced Chocolate\nCoffee Frappuccinos\nCream Frappuccinos\nProtein Beverages\nRefreshers\nBakery Breakfast\nBakery Cookies\nBakery Muffins\nCakes\nDonuts & Slices\nSandwiches & Bagels\nChilled Sandwiches & Wraps\nReady to Drink\nWholebean Coffee Core\nCapsules\nDo you have a food allergy?\nTop Selling Items\nA quick look at our top sellers chosen by you!\nWhite Mocha Latte\nEspresso with white chocolate flavoured sauce and steamed milk & topped with Whipped Cream. Please check the label for allergens. We cannot guarantee any of our delivered products are free of a particular allergen. For full allergen and nutritional info, please visit https://www.starbucks.co.uk/nutrition\n\u00a35.90\nCaramel Macchiato\n\u00a35.90\nCaramel Protein Latte\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\u00a35.40\nJamon Iberico & Manchego Cheese Sandwich\nBocadillo jam\u00f3n ib\u00e9rico y queso manchego\n\u00a37.40\nRED VELVET MUFFIN\nA soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\n\u00a34.20\nBANANA BREAD\nSoft and moist banana bread with rich banana flavour and natural sweetness.\n\u00a33.90\nChristmas Beverages 10% Off\n*Min Order \u00a310, Discount Automatically applies at checkout.\nGINGERBREAD LATTE 10% OFF\nDiscount Automatically applies at checkout. Espresso with Ging",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\nCelebrate the holiday season with limited-edition Toffee Nut Coffee Capsules\nSip into Our new Christmas Flavours! Gringerbread Matcha Latte - Smooth, sweet & spiced!\nChristmas Drinks Offer! 10% Discount and FREE DELIVERY unlocked! *Min Order \u00a310\nTop Selling Items\nChristmas Beverages 10% Off\nThere's Joy in the Making\nHot Coffee\nIced Coffee\nHot/Iced Tea\nHot/Iced Chocolate\nCoffee Frappuccinos\nCream Frappuccinos\nProtein Beverages\nRefreshers\nBakery Breakfast\nBakery Cookies\nBakery Muffins\nCakes\nDonuts & Slices\nSandwiches & Bagels\nChilled Sandwiches & Wraps\nReady to Drink\nWholebean Coffee Core\nCapsules\nDo you have a food allergy?\nTop Selling Items\nA quick look at our top sellers chosen by you!\nWhite Mocha Latte\nEspresso with white chocolate flavoured sauce and steamed milk & topped with Whipped Cream. Please check the label for allergens. We cannot guarantee any of our delivered products are free of a particular allergen. For full allergen and nutritional info, please visit https://www.starbucks.co.uk/nutrition\n\u00a35.90\nCaramel Macchiato\n\u00a35.90\nCaramel Protein Latte\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\u00a35.40\nJamon Iberico & Manchego Cheese Sandwich\nBocadillo jam\u00f3n ib\u00e9rico y queso manchego\n\u00a37.40\nRED VELVET MUFFIN\nA soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\n\u00a34.20\nBANANA BREAD\nSoft and moist banana bread with rich banana flavour and natural sweetness.\n\u00a33.90\nChristmas Beverages 10% Off\n*Min Order \u00a310, Discount Automatically applies at checkout.\nGINGERBREAD LATTE 10% OFF\nDiscount Automatically applies at checkout. Espresso with Ging",
-            "notices": [
-              {
-                "text": "Caramel Protein Latte\n\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\nChoose a size\nSelect 1 option\nTall\n\u00a35.40\nGrande\n\u00a36.40\nVenti\n\u00a36.90\nWould you like to customise this drink?\nYes, customize\n1\nAdd to order\n\u00a36.40",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a36.40"
-                ],
-                "has_inputs": false
-              }
-            ]
-          },
-          {
-            "phase": "skip_item",
-            "item": "Caramel Protein Latte",
-            "reason": "pre-order or required choices or disabled add"
-          },
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\nCelebrate the holiday season with limited-edition Toffee Nut Coffee Capsules\nSip into Our new Christmas Flavours! Gringerbread Matcha Latte - Smooth, sweet & spiced!\nChristmas Drinks Offer! 10% Discount and FREE DELIVERY unlocked! *Min Order \u00a310\nTop Selling Items\nChristmas Beverages 10% Off\nThere's Joy in the Making\nHot Coffee\nIced Coffee\nHot/Iced Tea\nHot/Iced Chocolate\nCoffee Frappuccinos\nCream Frappuccinos\nProtein Beverages\nRefreshers\nBakery Breakfast\nBakery Cookies\nBakery Muffins\nCakes\nDonuts & Slices\nSandwiches & Bagels\nChilled Sandwiches & Wraps\nReady to Drink\nWholebean Coffee Core\nCapsules\nDo you have a food allergy?\nTop Selling Items\nA quick look at our top sellers chosen by you!\nWhite Mocha Latte\nEspresso with white chocolate flavoured sauce and steamed milk & topped with Whipped Cream. Please check the label for allergens. We cannot guarantee any of our delivered products are free of a particular allergen. For full allergen and nutritional info, please visit https://www.starbucks.co.uk/nutrition\n\u00a35.90\nCaramel Macchiato\n\u00a35.90\nCaramel Protein Latte\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\u00a35.40\nJamon Iberico & Manchego Cheese Sandwich\nBocadillo jam\u00f3n ib\u00e9rico y queso manchego\n\u00a37.40\nRED VELVET MUFFIN\nA soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\n\u00a34.20\nBANANA BREAD\nSoft and moist banana bread with rich banana flavour and natural sweetness.\n\u00a33.90\nChristmas Beverages 10% Off\n*Min Order \u00a310, Discount Automatically applies at checkout.\nGINGERBREAD LATTE 10% OFF\nDiscount Automatically applies at checkout. Espresso with Ging",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\nCelebrate the holiday season with limited-edition Toffee Nut Coffee Capsules\nSip into Our new Christmas Flavours! Gringerbread Matcha Latte - Smooth, sweet & spiced!\nChristmas Drinks Offer! 10% Discount and FREE DELIVERY unlocked! *Min Order \u00a310\nTop Selling Items\nChristmas Beverages 10% Off\nThere's Joy in the Making\nHot Coffee\nIced Coffee\nHot/Iced Tea\nHot/Iced Chocolate\nCoffee Frappuccinos\nCream Frappuccinos\nProtein Beverages\nRefreshers\nBakery Breakfast\nBakery Cookies\nBakery Muffins\nCakes\nDonuts & Slices\nSandwiches & Bagels\nChilled Sandwiches & Wraps\nReady to Drink\nWholebean Coffee Core\nCapsules\nDo you have a food allergy?\nTop Selling Items\nA quick look at our top sellers chosen by you!\nWhite Mocha Latte\nEspresso with white chocolate flavoured sauce and steamed milk & topped with Whipped Cream. Please check the label for allergens. We cannot guarantee any of our delivered products are free of a particular allergen. For full allergen and nutritional info, please visit https://www.starbucks.co.uk/nutrition\n\u00a35.90\nCaramel Macchiato\n\u00a35.90\nCaramel Protein Latte\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\u00a35.40\nJamon Iberico & Manchego Cheese Sandwich\nBocadillo jam\u00f3n ib\u00e9rico y queso manchego\n\u00a37.40\nRED VELVET MUFFIN\nA soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\n\u00a34.20\nBANANA BREAD\nSoft and moist banana bread with rich banana flavour and natural sweetness.\n\u00a33.90\nChristmas Beverages 10% Off\n*Min Order \u00a310, Discount Automatically applies at checkout.\nGINGERBREAD LATTE 10% OFF\nDiscount Automatically applies at checkout. Espresso with Ging",
-            "notices": [
-              {
-                "text": "Jamon Iberico & Manchego Cheese Sandwich\n\nBocadillo jam\u00f3n ib\u00e9rico y queso manchego\n\n1\nAdd to order\n\u00a37.40",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a37.40"
-                ],
-                "has_inputs": false
-              }
-            ]
-          },
-          {
-            "phase": "basket_added",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nJamon Iberico & Manchego Cheese Sandwich\n\u00a37.40\n1\nSubtotal\n\u00a37.40\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a37.40\nAdd special instructions\nCheckout\nTry our soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\nCelebrate the holiday season with limited-edition Toffee Nut Coffee Capsules\nSip into Our new Christmas Flavours! Gringerbread Matcha Latte - Smooth, sweet & spiced!\nChristmas Drinks Offer! 10% Discount and FREE DELIVERY unlocked! *Min Order \u00a310\nTop Selling Items\nChristmas Beverages 10% Off\nThere's Joy in the Making\nHot Coffee\nIced Coffee\nHot/Iced Tea\nHot/Iced Chocolate\nCoffee Frappuccinos\nCream Frappuccinos\nProtein Beverages\nRefreshers\nBakery Breakfast\nBakery Cookies\nBakery Muffins\nCakes\nDonuts & Slices\nSandwiches & Bagels\nChilled Sandwiches & Wraps\nReady to Drink\nWholebean Coffee Core\nCapsules\nDo you have a food allergy?\nTop Selling Items\nA quick look at our top sellers chosen by you!\nWhite Mocha Latte\nEspresso with white chocolate flavoured sauce and steamed milk & topped with Whipped Cream. Please check the label for allergens. We cannot guarantee any of our delivered products are free of a particular allergen. For full allergen and nutritional info, please visit https://www.starbucks.co.uk/nutrition\n\u00a35.90\nCaramel Macchiato\n\u00a35.90\nCaramel Protein Latte\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\u00a35.40\n1\nJamon Iberico & Manchego Cheese Sandwich\nBocadillo jam\u00f3n ib\u00e9rico y queso manchego\n\u00a37.40\nRED VELVET MUFFIN\nA soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\n\u00a34.20\nBANANA BREAD\nSoft and moist banana bread with rich banana flavour and natural sweetness.\n\u00a33.90\nChristmas Beverages 10% Off\n*Min Order \u00a310, Discount Auto",
-            "notices": []
-          }
-        ],
-        "item": "Jamon Iberico & Manchego Cheese Sandwich",
-        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
-      }
-    },
-    {
-      "name": "TopDogs Gibraltar",
       "status": "closed",
       "notice": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.",
       "notice_transcript": [
@@ -329,11 +125,6 @@
     }
   ],
   "notification_receipts": [
-    {
-      "id": "monitor:2026-12-01T23:29:51.757008+01:00:no_samples",
-      "subject": "Competitor Watch: no suitable stores available to test",
-      "delivered_at": "2026-12-01T23:31:17.432265+01:00"
-    },
     {
       "id": "monitor:2026-12-02T09:05:34.028134+01:00:restored",
       "subject": "Competitor Watch: suitable stores available again",
@@ -828,21 +619,22 @@
       "id": "2026-12-06T13:59:03.880019+01:00:open",
       "subject": "Hungry Monkey is taking orders again (13:59) - basket test passed",
       "delivered_at": "2026-12-06T14:00:02.489571+01:00"
+    },
+    {
+      "id": "2026-12-06T18:42:54.088269+01:00:closed",
+      "subject": "Hungry Monkey has STOPPED taking orders (18:42)",
+      "delivered_at": "2026-12-06T18:43:29.510067+01:00"
     }
   ],
   "recovery_streak": 0,
-  "last_result": "open",
-  "last_confirmed_at": "2026-12-06T18:40:54.089309+01:00",
+  "last_result": "closed",
+  "last_confirmed_at": "2026-12-06T18:42:54.088269+01:00",
   "last_sample_check": {
-    "at": "2026-12-06T18:40:54.089309+01:00",
+    "at": "2026-12-06T18:42:54.088269+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
   "ops_notification_receipts": [
-    {
-      "id": "2026-11-05T19:29:08.960019+01:00:closed",
-      "delivered_at": "2026-11-05T19:29:42.619598+01:00"
-    },
     {
       "id": "2026-11-05T19:55:08.962003+01:00:open",
       "delivered_at": "2026-11-05T19:56:01.816060+01:00"
@@ -1238,6 +1030,10 @@
     {
       "id": "2026-12-06T13:59:03.880019+01:00:open",
       "delivered_at": "2026-12-06T14:00:03.271444+01:00"
+    },
+    {
+      "id": "2026-12-06T18:42:54.088269+01:00:closed",
+      "delivered_at": "2026-12-06T18:43:29.668868+01:00"
     }
   ]
 }
