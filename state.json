@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-08T22:54:18.648369+01:00",
+  "last_observed_at": "2026-12-08T22:56:18.646608+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -156,7 +156,41 @@
       }
     },
     {
-      "name": "Chinese Kitchen",
+      "name": "Donations, Gifts, Vouchers and Bags!",
+      "status": "unknown",
+      "notice": "",
+      "notice_transcript": [
+        {
+          "step": 0,
+          "notices": [
+            {
+              "text": "Donate, Vouchers, Gifts or Bag For Life ?\nDonate \u00a32 - Get a \u00a32 Hungry Monkey Voucher\nLimited Edition Monkey!\nHungry Monkey Vouchers\nGifts\nBag For Life\nContinue",
+              "buttons": [
+                "Continue"
+              ],
+              "has_inputs": false
+            },
+            {
+              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
+              "buttons": [
+                "Accept all",
+                "Reject non-essential",
+                "Manage cookies",
+                ""
+              ],
+              "has_inputs": false
+            }
+          ]
+        }
+      ],
+      "unresolved_notice": true,
+      "order_button_after_notices": false,
+      "closure_notice_only": false,
+      "stale_closure_notice": false,
+      "basket_probe": {}
+    },
+    {
+      "name": "Neha Curry House",
       "status": "open",
       "notice": "",
       "notice_transcript": [
@@ -195,20 +229,20 @@
         "steps": [
           {
             "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nEnjoy our Price Crash Offers - whether you're dining solo or in a group, a meal waiting for you!\nExperience our Special Meals: Braised Eggplant, Assorted Shrimp & more from 8.50!\nTop Selling Items\nPrice Crash Offers!\nSpecial Meals (new menu)\nBubble Milk Tea\nZang Zang Tea\nFruit Tea\nSoup\nAppetiser\nSeafood\nDuck Specials\nMeat\nChicken\nNoodles\nRice Dishes\nVegetarian\nTomato Dishes\nRice Noodles\nChinese Dim Sum\nLunch Menu\nDrinks\nSauces\nDesserts\nSoft Drinks\nBeer & Cider\nBeers and Ciders\nChinese New Year Wall Calendar (Free)\nTop Selling Items\nA quick look at our top sellers chosen by you!\n66. Chicken Noodles\n\u00a37.20\n11. Salt & Pepper Spare Ribs\n\u00a39.00\nHot\n40. Peking Duck (Half) No Bone\nServed with 10 Pancakes, Cucumber & Sauce\n\u00a321.00\n61A. Sweet and Sour Chicken Hong Kong Style\nPineapple, Peppers, Sweet and sour\n\u00a38.50\n10. Spare Ribs Peking Style\n\u00a39.50\nPrice Crash Offers!\nA. Meal For One Person - Low Fat Dishes\nMixed Chinese Vegetables + Plain Soft Noodles\n\u00a313.80\nB. Meal For Two People - Low Fat Dishes\nSliced Beef with Mushrooms + Chicken Soft Noodles + Boiled Rice + Kung Po Chilli Chicken. ( \u00a310.50 p.person )\n\u00a326.80\nC. Meal for a Minimum or Two People\nPrawn Crackers + Sweet and Sour Pork Peking Style + Chicken Peking Style + Fried Mixed Vegetables + Egg Fried Rice.\n\u00a329.00\nD. Meal for a Minimum of Two People\nPrawn Crackers + Sweet and Sour Pork Peking Style + Chicken with Mushrooms + Vegetable Noodle + Special Fried Rice.\n\u00a337.00\nE. Meals for Three People or More\nPrawn Crackers + Crispy Beef Szechuan Style + Sweet and Sour Pork Peking Style + Roast Pork with Mushrooms + Chicken in Pepper and Black Bean Sauce + Mixed Vegetable + Beef Noodles & Special Fried Rice\n\u00a360.00\nF. Meal for Th",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nKids Meal Now Available - Mild and Delicious Meals For Your Children\nFree Pani Puri (min spend \u00a350)!! Type \"FREE PANI PURI\" at checkout\nNeha's Curry Meal Deal Now Available!\nNeha's Curry Night for 4 Combo: 4 appetisers, 4 mains, 2 rices, 2 naans & 2 drinks only for \u00a349!\nTop Selling Items\n**OFFER** Neha's Curry Night for 4 Combo @ \u00a349\n**OFFER** Neha's Dinner Date for 2 Combo @ \u00a329\nNeha's Curry Meal Deal\nBooze Promos!\nVapes\nIndian Starters\nChinese Entrees\nChips\nKid's Meal\nTandoori Kebabs & Tikka\nNeha Fried Chicken\nStuffed Naans\nThai Noodles (Gluten Free)\nChinese Noodles\nRice Dishes & Biryani Dishes\nThai Curries (*NEW*)\nIndian Veg Curries\nIndian Chicken Curries (Boneless)\nIndian Chicken Curries (On-The-Bone)\nIndian Seafood Curries\nIndian Lamb Curries\nSauces & Chutneys\nDesserts (Indian Sweets)\nSoft Drinks\nSalitos / Breezers\nEnergy Drinks\nBeers & Ciders\nWines\nVodka\nGin\nRum\nWhiskey\nTop Selling Items\nA quick look at our top sellers chosen by you!\nChicken Tikka Dry 2.0\nCOOKED IN TANDOOR! Juicy boneless chicken breast chunks marinated in yogurt and spices and then cooked in the tandoor\n\u00a37.99\nChicken Korma\nTender chicken simmered in a rich, creamy sauce made with yogurt, coconut, and ground nuts, delicately spiced for a mild and slightly sweet flavor. A luxurious, comforting classic.\n\u00a38.40\nCreamy Butter Chicken\nTender pieces of chicken cooked in a rich, buttery tomato and cream-based sauce, lightly spiced with aromatic Indian herbs. Smooth, mildly sweet, and a beloved North Indian classic.\n\u00a38.40\nChicken Hakka Noodles\nStir-fried noodles tossed with tender chicken, fresh vegetables, and savory Indo-Chinese sauces. A delicious, well-balanced dish full of flavor and texture.\n\u00a37.9",
             "notices": []
           },
           {
             "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nEnjoy our Price Crash Offers - whether you're dining solo or in a group, a meal waiting for you!\nExperience our Special Meals: Braised Eggplant, Assorted Shrimp & more from 8.50!\nTop Selling Items\nPrice Crash Offers!\nSpecial Meals (new menu)\nBubble Milk Tea\nZang Zang Tea\nFruit Tea\nSoup\nAppetiser\nSeafood\nDuck Specials\nMeat\nChicken\nNoodles\nRice Dishes\nVegetarian\nTomato Dishes\nRice Noodles\nChinese Dim Sum\nLunch Menu\nDrinks\nSauces\nDesserts\nSoft Drinks\nBeer & Cider\nBeers and Ciders\nChinese New Year Wall Calendar (Free)\nTop Selling Items\nA quick look at our top sellers chosen by you!\n66. Chicken Noodles\n\u00a37.20\n11. Salt & Pepper Spare Ribs\n\u00a39.00\nHot\n40. Peking Duck (Half) No Bone\nServed with 10 Pancakes, Cucumber & Sauce\n\u00a321.00\n61A. Sweet and Sour Chicken Hong Kong Style\nPineapple, Peppers, Sweet and sour\n\u00a38.50\n10. Spare Ribs Peking Style\n\u00a39.50\nPrice Crash Offers!\nA. Meal For One Person - Low Fat Dishes\nMixed Chinese Vegetables + Plain Soft Noodles\n\u00a313.80\nB. Meal For Two People - Low Fat Dishes\nSliced Beef with Mushrooms + Chicken Soft Noodles + Boiled Rice + Kung Po Chilli Chicken. ( \u00a310.50 p.person )\n\u00a326.80\nC. Meal for a Minimum or Two People\nPrawn Crackers + Sweet and Sour Pork Peking Style + Chicken Peking Style + Fried Mixed Vegetables + Egg Fried Rice.\n\u00a329.00\nD. Meal for a Minimum of Two People\nPrawn Crackers + Sweet and Sour Pork Peking Style + Chicken with Mushrooms + Vegetable Noodle + Special Fried Rice.\n\u00a337.00\nE. Meals for Three People or More\nPrawn Crackers + Crispy Beef Szechuan Style + Sweet and Sour Pork Peking Style + Roast Pork with Mushrooms + Chicken in Pepper and Black Bean Sauce + Mixed Vegetable + Beef Noodles & Special Fried Rice\n\u00a360.00\nF. Meal for Th",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nKids Meal Now Available - Mild and Delicious Meals For Your Children\nFree Pani Puri (min spend \u00a350)!! Type \"FREE PANI PURI\" at checkout\nNeha's Curry Meal Deal Now Available!\nNeha's Curry Night for 4 Combo: 4 appetisers, 4 mains, 2 rices, 2 naans & 2 drinks only for \u00a349!\nTop Selling Items\n**OFFER** Neha's Curry Night for 4 Combo @ \u00a349\n**OFFER** Neha's Dinner Date for 2 Combo @ \u00a329\nNeha's Curry Meal Deal\nBooze Promos!\nVapes\nIndian Starters\nChinese Entrees\nChips\nKid's Meal\nTandoori Kebabs & Tikka\nNeha Fried Chicken\nStuffed Naans\nThai Noodles (Gluten Free)\nChinese Noodles\nRice Dishes & Biryani Dishes\nThai Curries (*NEW*)\nIndian Veg Curries\nIndian Chicken Curries (Boneless)\nIndian Chicken Curries (On-The-Bone)\nIndian Seafood Curries\nIndian Lamb Curries\nSauces & Chutneys\nDesserts (Indian Sweets)\nSoft Drinks\nSalitos / Breezers\nEnergy Drinks\nBeers & Ciders\nWines\nVodka\nGin\nRum\nWhiskey\nTop Selling Items\nA quick look at our top sellers chosen by you!\nChicken Tikka Dry 2.0\nCOOKED IN TANDOOR! Juicy boneless chicken breast chunks marinated in yogurt and spices and then cooked in the tandoor\n\u00a37.99\nChicken Korma\nTender chicken simmered in a rich, creamy sauce made with yogurt, coconut, and ground nuts, delicately spiced for a mild and slightly sweet flavor. A luxurious, comforting classic.\n\u00a38.40\nCreamy Butter Chicken\nTender pieces of chicken cooked in a rich, buttery tomato and cream-based sauce, lightly spiced with aromatic Indian herbs. Smooth, mildly sweet, and a beloved North Indian classic.\n\u00a38.40\nChicken Hakka Noodles\nStir-fried noodles tossed with tender chicken, fresh vegetables, and savory Indo-Chinese sauces. A delicious, well-balanced dish full of flavor and texture.\n\u00a37.9",
             "notices": [
               {
-                "text": "Coke\n1\nAdd to order\n\u00a31.80",
+                "text": "Pepsi Can\n\n330ml Can\n\n1\nAdd to order\n\u00a31.50",
                 "buttons": [
                   "",
                   "",
                   "",
-                  "Add to order\n\u00a31.80"
+                  "Add to order\n\u00a31.50"
                 ],
                 "has_inputs": false
               }
@@ -216,18 +250,18 @@
           },
           {
             "phase": "basket_added",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nCoke\n\u00a31.80\n1\nSubtotal\n\u00a31.80\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a35.09\nAdd special instructions\nCheckout\nEnjoy our Price Crash Offers - whether you're dining solo or in a group, a meal waiting for you!\nExperience our Special Meals: Braised Eggplant, Assorted Shrimp & more from 8.50!\nTop Selling Items\nPrice Crash Offers!\nSpecial Meals (new menu)\nBubble Milk Tea\nZang Zang Tea\nFruit Tea\nSoup\nAppetiser\nSeafood\nDuck Specials\nMeat\nChicken\nNoodles\nRice Dishes\nVegetarian\nTomato Dishes\nRice Noodles\nChinese Dim Sum\nLunch Menu\nDrinks\nSauces\nDesserts\nSoft Drinks\nBeer & Cider\nBeers and Ciders\nChinese New Year Wall Calendar (Free)\nTop Selling Items\nA quick look at our top sellers chosen by you!\n66. Chicken Noodles\n\u00a37.20\n11. Salt & Pepper Spare Ribs\n\u00a39.00\nHot\n40. Peking Duck (Half) No Bone\nServed with 10 Pancakes, Cucumber & Sauce\n\u00a321.00\n61A. Sweet and Sour Chicken Hong Kong Style\nPineapple, Peppers, Sweet and sour\n\u00a38.50\n10. Spare Ribs Peking Style\n\u00a39.50\nPrice Crash Offers!\nA. Meal For One Person - Low Fat Dishes\nMixed Chinese Vegetables + Plain Soft Noodles\n\u00a313.80\nB. Meal For Two People - Low Fat Dishes\nSliced Beef with Mushrooms + Chicken Soft Noodles + Boiled Rice + Kung Po Chilli Chicken. ( \u00a310.50 p.person )\n\u00a326.80\nC. Meal for a Minimum or Two People\nPrawn Crackers + Sweet and Sour Pork Peking Style + Chicken Peking Style + Fried Mixed Vegetables + Egg Fried Rice.\n\u00a329.00\nD. Meal for a Minimum of Two People\nPrawn Crackers + Sweet and Sour Pork Peking Style + Chicken with Mushrooms + Vegetable Noodle + Special Fried Rice.\n\u00a337.00\nE. Meals for Three People or More\nPrawn Crackers + Crispy Beef Szechuan Style + Sweet and Sour Pork Peking Style + Roast Pork with Mushrooms + Chicken in Pepper ",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nPepsi Can\n\u00a31.50\n1\nSubtotal\n\u00a31.50\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a34.79\nAdd special instructions\nCheckout\nKids Meal Now Available - Mild and Delicious Meals For Your Children\nFree Pani Puri (min spend \u00a350)!! Type \"FREE PANI PURI\" at checkout\nNeha's Curry Meal Deal Now Available!\nNeha's Curry Night for 4 Combo: 4 appetisers, 4 mains, 2 rices, 2 naans & 2 drinks only for \u00a349!\nTop Selling Items\n**OFFER** Neha's Curry Night for 4 Combo @ \u00a349\n**OFFER** Neha's Dinner Date for 2 Combo @ \u00a329\nNeha's Curry Meal Deal\nBooze Promos!\nVapes\nIndian Starters\nChinese Entrees\nChips\nKid's Meal\nTandoori Kebabs & Tikka\nNeha Fried Chicken\nStuffed Naans\nThai Noodles (Gluten Free)\nChinese Noodles\nRice Dishes & Biryani Dishes\nThai Curries (*NEW*)\nIndian Veg Curries\nIndian Chicken Curries (Boneless)\nIndian Chicken Curries (On-The-Bone)\nIndian Seafood Curries\nIndian Lamb Curries\nSauces & Chutneys\nDesserts (Indian Sweets)\nSoft Drinks\nSalitos / Breezers\nEnergy Drinks\nBeers & Ciders\nWines\nVodka\nGin\nRum\nWhiskey\nTop Selling Items\nA quick look at our top sellers chosen by you!\nChicken Tikka Dry 2.0\nCOOKED IN TANDOOR! Juicy boneless chicken breast chunks marinated in yogurt and spices and then cooked in the tandoor\n\u00a37.99\nChicken Korma\nTender chicken simmered in a rich, creamy sauce made with yogurt, coconut, and ground nuts, delicately spiced for a mild and slightly sweet flavor. A luxurious, comforting classic.\n\u00a38.40\nCreamy Butter Chicken\nTender pieces of chicken cooked in a rich, buttery tomato and cream-based sauce, lightly spiced with aromatic Indian herbs. Smooth, mildly sweet, and a beloved North Indian classic.\n\u00a38.40\nChicken Hakka Noodles\nStir-fried noodles tossed with tender chicken, fresh vegetab",
             "notices": []
           }
         ],
-        "item": "Coke",
+        "item": "Pepsi Can",
         "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
       }
     },
     {
-      "name": "Dominos",
-      "status": "venue_closed",
-      "notice": "We are currently closed but you can still pre-order.",
+      "name": "Thi Vietnamese Restaurant",
+      "status": "open",
+      "notice": "",
       "notice_transcript": [
         {
           "step": 0,
@@ -248,109 +282,102 @@
         {
           "step": 1,
           "notices": []
+        },
+        {
+          "step": 0,
+          "notices": [],
+          "phase": "after_add"
         }
       ],
       "unresolved_notice": false,
       "order_button_after_notices": true,
       "closure_notice_only": false,
       "stale_closure_notice": false,
-      "basket_probe": {}
-    },
-    {
-      "name": "Gills Indian & Italian Restaurant",
-      "status": "venue_closed",
-      "notice": "We are currently closed but you can still pre-order.",
-      "notice_transcript": [
-        {
-          "step": 0,
-          "notices": [
-            {
-              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
-              "buttons": [
-                "Accept all",
-                "Reject non-essential",
-                "Manage cookies",
-                ""
-              ],
-              "has_inputs": false
-            }
-          ],
-          "action": "Reject non-essential"
-        },
-        {
-          "step": 1,
-          "notices": []
-        }
-      ],
-      "unresolved_notice": false,
-      "order_button_after_notices": true,
-      "closure_notice_only": false,
-      "stale_closure_notice": false,
-      "basket_probe": {}
-    },
-    {
-      "name": "Koodle",
-      "status": "venue_closed",
-      "notice": "We are currently closed but you can still pre-order.",
-      "notice_transcript": [
-        {
-          "step": 0,
-          "notices": [
-            {
-              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
-              "buttons": [
-                "Accept all",
-                "Reject non-essential",
-                "Manage cookies",
-                ""
-              ],
-              "has_inputs": false
-            }
-          ],
-          "action": "Reject non-essential"
-        },
-        {
-          "step": 1,
-          "notices": []
-        }
-      ],
-      "unresolved_notice": false,
-      "order_button_after_notices": false,
-      "closure_notice_only": false,
-      "stale_closure_notice": false,
-      "basket_probe": {}
-    },
-    {
-      "name": "Papa Luigi",
-      "status": "venue_closed",
-      "notice": "We are currently closed but you can still pre-order.",
-      "notice_transcript": [
-        {
-          "step": 0,
-          "notices": [
-            {
-              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
-              "buttons": [
-                "Accept all",
-                "Reject non-essential",
-                "Manage cookies",
-                ""
-              ],
-              "has_inputs": false
-            }
-          ],
-          "action": "Reject non-essential"
-        },
-        {
-          "step": 1,
-          "notices": []
-        }
-      ],
-      "unresolved_notice": false,
-      "order_button_after_notices": true,
-      "closure_notice_only": false,
-      "stale_closure_notice": false,
-      "basket_probe": {}
+      "basket_probe": {
+        "passed": true,
+        "steps": [
+          {
+            "phase": "before_item",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nEnjoy our new Vegan dishes Vegan Duck with Plum Sauce & Vegan Duck Curry, unique dishes for \u00a313.95!\nEnjoy our Fried Noodles with Chicken, Beef & Prawns from \u00a39.95!\nTop Selling Items\nStarters\nPrawns\nBeef\nDuck\nB\u00fan\nChicken\nFish\nPho\nFried Noodles\nRice\nLamb Dishes\nCurry\nVegan Dishes\nVegan and Vegetarian\nDesserts\nDrinks\nWhite Wines\nBeer\nRed Wines\nRose Wines\nChampagne\nTop Selling Items\nA quick look at our top sellers chosen by you!\nCrispy Chilli Beef\nCrispy Chilli Beef with Tangy Sweet Chilli\n\u00a316.95\nChicken Fried Ho Fun or Noodles\n\u00a39.95\nSweet and Sour Chicken\n\u00a314.95\nBBQ Sticky Pork Ribs\n\u00a39.45\nBeef Fried Ho Fun or Noodles\n\u00a39.95\nStarters\nPrawn Crackers\n\u00a33.00\nSpring Rolls with Pork and Prawns\nMinced pork and prawns with garlic chilli dip.\n\u00a36.30\nDuck Rolls\n\u00a36.95\nVegetarian Spring Rolls\n\u00a35.95\nVegetarian\nSummer Roll with Prawns\nPrawns, coriander and mint with Hoi Sin sauce\n\u00a37.20\nVegetarian Summer Roll with Tofu\nTofu, vermicelli, coriander and mint.\n\u00a37.20\nVegetarian\nBanh cuon .\nSteamed rice roll with pork prawns and woody mushrooms.\nOut of stock\nChilli Pepper Squid\n\u00a39.45\nChilli Pepper Prawns\n\u00a39.45\nTempura Prawns\nWith sweet and sour dip\n\u00a39.45\nBBQ Sticky Pork Ribs\n\u00a39.45\nChilli Pepper Ribs\n\u00a39.45\nShredded Chilli Beef\nServed with fresh lettuce.\n\u00a310.95\nMango Salad\nPrawns, chilli, coriander and mint\n\u00a38.95\nChicken wings with chilli pepper\n\u00a36.95\nChkken wings in barbecue sauce\n\u00a36.95\nChilli pepper tofu\n\u00a37.95\nPrawns\nLemongrass Prawns\nLemongrass Prawns with Chilli, Coriander and Fish Sauce\n\u00a317.95\nT\u00f4m Rang\nTangy chilli garlic\n\u00a317.95\nSweet and Sour Prawns\n\u00a317.95\nKing Prawns in Black Pepper Sauce\n\u00a317.95\nBeef\nStir Fried Beef with Fresh Tomatoes\n\u00a316.95\nCrispy Chilli Beef\nCrispy Chilli Beef with Ta",
+            "notices": []
+          },
+          {
+            "phase": "item_dialog",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nEnjoy our new Vegan dishes Vegan Duck with Plum Sauce & Vegan Duck Curry, unique dishes for \u00a313.95!\nEnjoy our Fried Noodles with Chicken, Beef & Prawns from \u00a39.95!\nTop Selling Items\nStarters\nPrawns\nBeef\nDuck\nB\u00fan\nChicken\nFish\nPho\nFried Noodles\nRice\nLamb Dishes\nCurry\nVegan Dishes\nVegan and Vegetarian\nDesserts\nDrinks\nWhite Wines\nBeer\nRed Wines\nRose Wines\nChampagne\nTop Selling Items\nA quick look at our top sellers chosen by you!\nCrispy Chilli Beef\nCrispy Chilli Beef with Tangy Sweet Chilli\n\u00a316.95\nChicken Fried Ho Fun or Noodles\n\u00a39.95\nSweet and Sour Chicken\n\u00a314.95\nBBQ Sticky Pork Ribs\n\u00a39.45\nBeef Fried Ho Fun or Noodles\n\u00a39.95\nStarters\nPrawn Crackers\n\u00a33.00\nSpring Rolls with Pork and Prawns\nMinced pork and prawns with garlic chilli dip.\n\u00a36.30\nDuck Rolls\n\u00a36.95\nVegetarian Spring Rolls\n\u00a35.95\nVegetarian\nSummer Roll with Prawns\nPrawns, coriander and mint with Hoi Sin sauce\n\u00a37.20\nVegetarian Summer Roll with Tofu\nTofu, vermicelli, coriander and mint.\n\u00a37.20\nVegetarian\nBanh cuon .\nSteamed rice roll with pork prawns and woody mushrooms.\nOut of stock\nChilli Pepper Squid\n\u00a39.45\nChilli Pepper Prawns\n\u00a39.45\nTempura Prawns\nWith sweet and sour dip\n\u00a39.45\nBBQ Sticky Pork Ribs\n\u00a39.45\nChilli Pepper Ribs\n\u00a39.45\nShredded Chilli Beef\nServed with fresh lettuce.\n\u00a310.95\nMango Salad\nPrawns, chilli, coriander and mint\n\u00a38.95\nChicken wings with chilli pepper\n\u00a36.95\nChkken wings in barbecue sauce\n\u00a36.95\nChilli pepper tofu\n\u00a37.95\nPrawns\nLemongrass Prawns\nLemongrass Prawns with Chilli, Coriander and Fish Sauce\n\u00a317.95\nT\u00f4m Rang\nTangy chilli garlic\n\u00a317.95\nSweet and Sour Prawns\n\u00a317.95\nKing Prawns in Black Pepper Sauce\n\u00a317.95\nBeef\nStir Fried Beef with Fresh Tomatoes\n\u00a316.95\nCrispy Chilli Beef\nCrispy Chilli Beef with Ta",
+            "notices": [
+              {
+                "text": "Crispy Chilli Beef\n\nCrispy Chilli Beef with Tangy Sweet Chilli\n\nHow Spicy Would You Like?\nSelect 1 option\nNo Spicy\nMake it Spicy\nMake it Extra Spicy\n1\nAdd to order\n\u00a316.95",
+                "buttons": [
+                  "",
+                  "",
+                  "",
+                  "Add to order\n\u00a316.95"
+                ],
+                "has_inputs": false
+              }
+            ]
+          },
+          {
+            "phase": "skip_item",
+            "item": "Crispy Chilli Beef",
+            "reason": "pre-order or required choices or disabled add"
+          },
+          {
+            "phase": "before_item",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nEnjoy our new Vegan dishes Vegan Duck with Plum Sauce & Vegan Duck Curry, unique dishes for \u00a313.95!\nEnjoy our Fried Noodles with Chicken, Beef & Prawns from \u00a39.95!\nTop Selling Items\nStarters\nPrawns\nBeef\nDuck\nB\u00fan\nChicken\nFish\nPho\nFried Noodles\nRice\nLamb Dishes\nCurry\nVegan Dishes\nVegan and Vegetarian\nDesserts\nDrinks\nWhite Wines\nBeer\nRed Wines\nRose Wines\nChampagne\nTop Selling Items\nA quick look at our top sellers chosen by you!\nCrispy Chilli Beef\nCrispy Chilli Beef with Tangy Sweet Chilli\n\u00a316.95\nChicken Fried Ho Fun or Noodles\n\u00a39.95\nSweet and Sour Chicken\n\u00a314.95\nBBQ Sticky Pork Ribs\n\u00a39.45\nBeef Fried Ho Fun or Noodles\n\u00a39.95\nStarters\nPrawn Crackers\n\u00a33.00\nSpring Rolls with Pork and Prawns\nMinced pork and prawns with garlic chilli dip.\n\u00a36.30\nDuck Rolls\n\u00a36.95\nVegetarian Spring Rolls\n\u00a35.95\nVegetarian\nSummer Roll with Prawns\nPrawns, coriander and mint with Hoi Sin sauce\n\u00a37.20\nVegetarian Summer Roll with Tofu\nTofu, vermicelli, coriander and mint.\n\u00a37.20\nVegetarian\nBanh cuon .\nSteamed rice roll with pork prawns and woody mushrooms.\nOut of stock\nChilli Pepper Squid\n\u00a39.45\nChilli Pepper Prawns\n\u00a39.45\nTempura Prawns\nWith sweet and sour dip\n\u00a39.45\nBBQ Sticky Pork Ribs\n\u00a39.45\nChilli Pepper Ribs\n\u00a39.45\nShredded Chilli Beef\nServed with fresh lettuce.\n\u00a310.95\nMango Salad\nPrawns, chilli, coriander and mint\n\u00a38.95\nChicken wings with chilli pepper\n\u00a36.95\nChkken wings in barbecue sauce\n\u00a36.95\nChilli pepper tofu\n\u00a37.95\nPrawns\nLemongrass Prawns\nLemongrass Prawns with Chilli, Coriander and Fish Sauce\n\u00a317.95\nT\u00f4m Rang\nTangy chilli garlic\n\u00a317.95\nSweet and Sour Prawns\n\u00a317.95\nKing Prawns in Black Pepper Sauce\n\u00a317.95\nBeef\nStir Fried Beef with Fresh Tomatoes\n\u00a316.95\nCrispy Chilli Beef\nCrispy Chilli Beef with Ta",
+            "notices": []
+          },
+          {
+            "phase": "item_dialog",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nEnjoy our new Vegan dishes Vegan Duck with Plum Sauce & Vegan Duck Curry, unique dishes for \u00a313.95!\nEnjoy our Fried Noodles with Chicken, Beef & Prawns from \u00a39.95!\nTop Selling Items\nStarters\nPrawns\nBeef\nDuck\nB\u00fan\nChicken\nFish\nPho\nFried Noodles\nRice\nLamb Dishes\nCurry\nVegan Dishes\nVegan and Vegetarian\nDesserts\nDrinks\nWhite Wines\nBeer\nRed Wines\nRose Wines\nChampagne\nTop Selling Items\nA quick look at our top sellers chosen by you!\nCrispy Chilli Beef\nCrispy Chilli Beef with Tangy Sweet Chilli\n\u00a316.95\nChicken Fried Ho Fun or Noodles\n\u00a39.95\nSweet and Sour Chicken\n\u00a314.95\nBBQ Sticky Pork Ribs\n\u00a39.45\nBeef Fried Ho Fun or Noodles\n\u00a39.95\nStarters\nPrawn Crackers\n\u00a33.00\nSpring Rolls with Pork and Prawns\nMinced pork and prawns with garlic chilli dip.\n\u00a36.30\nDuck Rolls\n\u00a36.95\nVegetarian Spring Rolls\n\u00a35.95\nVegetarian\nSummer Roll with Prawns\nPrawns, coriander and mint with Hoi Sin sauce\n\u00a37.20\nVegetarian Summer Roll with Tofu\nTofu, vermicelli, coriander and mint.\n\u00a37.20\nVegetarian\nBanh cuon .\nSteamed rice roll with pork prawns and woody mushrooms.\nOut of stock\nChilli Pepper Squid\n\u00a39.45\nChilli Pepper Prawns\n\u00a39.45\nTempura Prawns\nWith sweet and sour dip\n\u00a39.45\nBBQ Sticky Pork Ribs\n\u00a39.45\nChilli Pepper Ribs\n\u00a39.45\nShredded Chilli Beef\nServed with fresh lettuce.\n\u00a310.95\nMango Salad\nPrawns, chilli, coriander and mint\n\u00a38.95\nChicken wings with chilli pepper\n\u00a36.95\nChkken wings in barbecue sauce\n\u00a36.95\nChilli pepper tofu\n\u00a37.95\nPrawns\nLemongrass Prawns\nLemongrass Prawns with Chilli, Coriander and Fish Sauce\n\u00a317.95\nT\u00f4m Rang\nTangy chilli garlic\n\u00a317.95\nSweet and Sour Prawns\n\u00a317.95\nKing Prawns in Black Pepper Sauce\n\u00a317.95\nBeef\nStir Fried Beef with Fresh Tomatoes\n\u00a316.95\nCrispy Chilli Beef\nCrispy Chilli Beef with Ta",
+            "notices": [
+              {
+                "text": "Chicken Fried Ho Fun or Noodles\nFried Ho Fun or Noodles?\nSelect 1 option\nFried Ho Fun\nNoodles\nWould You Like Vegetables?\nSelect 1 option\nNo Vegetables\nAdd Vegetables\n\u00a32.00\nWoud You Like Eggs?\nSelect 1 option\nNo Eggs\nAdd Eggs\n\u00a32.00\nHow Spicy Would You Like?\nSelect 1 option\nNo Spicy\nMake it Spicy\nMake it Extra Spicy\n1\nAdd to order\n\u00a39.95",
+                "buttons": [
+                  "",
+                  "",
+                  "",
+                  "Add to order\n\u00a39.95"
+                ],
+                "has_inputs": false
+              }
+            ]
+          },
+          {
+            "phase": "skip_item",
+            "item": "Chicken Fried Ho Fun or Noodles",
+            "reason": "pre-order or required choices or disabled add"
+          },
+          {
+            "phase": "before_item",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nEnjoy our new Vegan dishes Vegan Duck with Plum Sauce & Vegan Duck Curry, unique dishes for \u00a313.95!\nEnjoy our Fried Noodles with Chicken, Beef & Prawns from \u00a39.95!\nTop Selling Items\nStarters\nPrawns\nBeef\nDuck\nB\u00fan\nChicken\nFish\nPho\nFried Noodles\nRice\nLamb Dishes\nCurry\nVegan Dishes\nVegan and Vegetarian\nDesserts\nDrinks\nWhite Wines\nBeer\nRed Wines\nRose Wines\nChampagne\nTop Selling Items\nA quick look at our top sellers chosen by you!\nCrispy Chilli Beef\nCrispy Chilli Beef with Tangy Sweet Chilli\n\u00a316.95\nChicken Fried Ho Fun or Noodles\n\u00a39.95\nSweet and Sour Chicken\n\u00a314.95\nBBQ Sticky Pork Ribs\n\u00a39.45\nBeef Fried Ho Fun or Noodles\n\u00a39.95\nStarters\nPrawn Crackers\n\u00a33.00\nSpring Rolls with Pork and Prawns\nMinced pork and prawns with garlic chilli dip.\n\u00a36.30\nDuck Rolls\n\u00a36.95\nVegetarian Spring Rolls\n\u00a35.95\nVegetarian\nSummer Roll with Prawns\nPrawns, coriander and mint with Hoi Sin sauce\n\u00a37.20\nVegetarian Summer Roll with Tofu\nTofu, vermicelli, coriander and mint.\n\u00a37.20\nVegetarian\nBanh cuon .\nSteamed rice roll with pork prawns and woody mushrooms.\nOut of stock\nChilli Pepper Squid\n\u00a39.45\nChilli Pepper Prawns\n\u00a39.45\nTempura Prawns\nWith sweet and sour dip\n\u00a39.45\nBBQ Sticky Pork Ribs\n\u00a39.45\nChilli Pepper Ribs\n\u00a39.45\nShredded Chilli Beef\nServed with fresh lettuce.\n\u00a310.95\nMango Salad\nPrawns, chilli, coriander and mint\n\u00a38.95\nChicken wings with chilli pepper\n\u00a36.95\nChkken wings in barbecue sauce\n\u00a36.95\nChilli pepper tofu\n\u00a37.95\nPrawns\nLemongrass Prawns\nLemongrass Prawns with Chilli, Coriander and Fish Sauce\n\u00a317.95\nT\u00f4m Rang\nTangy chilli garlic\n\u00a317.95\nSweet and Sour Prawns\n\u00a317.95\nKing Prawns in Black Pepper Sauce\n\u00a317.95\nBeef\nStir Fried Beef with Fresh Tomatoes\n\u00a316.95\nCrispy Chilli Beef\nCrispy Chilli Beef with Ta",
+            "notices": []
+          },
+          {
+            "phase": "item_dialog",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nEnjoy our new Vegan dishes Vegan Duck with Plum Sauce & Vegan Duck Curry, unique dishes for \u00a313.95!\nEnjoy our Fried Noodles with Chicken, Beef & Prawns from \u00a39.95!\nTop Selling Items\nStarters\nPrawns\nBeef\nDuck\nB\u00fan\nChicken\nFish\nPho\nFried Noodles\nRice\nLamb Dishes\nCurry\nVegan Dishes\nVegan and Vegetarian\nDesserts\nDrinks\nWhite Wines\nBeer\nRed Wines\nRose Wines\nChampagne\nTop Selling Items\nA quick look at our top sellers chosen by you!\nCrispy Chilli Beef\nCrispy Chilli Beef with Tangy Sweet Chilli\n\u00a316.95\nChicken Fried Ho Fun or Noodles\n\u00a39.95\nSweet and Sour Chicken\n\u00a314.95\nBBQ Sticky Pork Ribs\n\u00a39.45\nBeef Fried Ho Fun or Noodles\n\u00a39.95\nStarters\nPrawn Crackers\n\u00a33.00\nSpring Rolls with Pork and Prawns\nMinced pork and prawns with garlic chilli dip.\n\u00a36.30\nDuck Rolls\n\u00a36.95\nVegetarian Spring Rolls\n\u00a35.95\nVegetarian\nSummer Roll with Prawns\nPrawns, coriander and mint with Hoi Sin sauce\n\u00a37.20\nVegetarian Summer Roll with Tofu\nTofu, vermicelli, coriander and mint.\n\u00a37.20\nVegetarian\nBanh cuon .\nSteamed rice roll with pork prawns and woody mushrooms.\nOut of stock\nChilli Pepper Squid\n\u00a39.45\nChilli Pepper Prawns\n\u00a39.45\nTempura Prawns\nWith sweet and sour dip\n\u00a39.45\nBBQ Sticky Pork Ribs\n\u00a39.45\nChilli Pepper Ribs\n\u00a39.45\nShredded Chilli Beef\nServed with fresh lettuce.\n\u00a310.95\nMango Salad\nPrawns, chilli, coriander and mint\n\u00a38.95\nChicken wings with chilli pepper\n\u00a36.95\nChkken wings in barbecue sauce\n\u00a36.95\nChilli pepper tofu\n\u00a37.95\nPrawns\nLemongrass Prawns\nLemongrass Prawns with Chilli, Coriander and Fish Sauce\n\u00a317.95\nT\u00f4m Rang\nTangy chilli garlic\n\u00a317.95\nSweet and Sour Prawns\n\u00a317.95\nKing Prawns in Black Pepper Sauce\n\u00a317.95\nBeef\nStir Fried Beef with Fresh Tomatoes\n\u00a316.95\nCrispy Chilli Beef\nCrispy Chilli Beef with Ta",
+            "notices": [
+              {
+                "text": "Sweet and Sour Chicken\n1\nAdd to order\n\u00a314.95",
+                "buttons": [
+                  "",
+                  "",
+                  "",
+                  "Add to order\n\u00a314.95"
+                ],
+                "has_inputs": false
+              }
+            ]
+          },
+          {
+            "phase": "basket_added",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nSweet and Sour Chicken\n\u00a314.95\n1\nSubtotal\n\u00a314.95\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a318.24\nAdd special instructions\nCheckout\nEnjoy our new Vegan dishes Vegan Duck with Plum Sauce & Vegan Duck Curry, unique dishes for \u00a313.95!\nEnjoy our Fried Noodles with Chicken, Beef & Prawns from \u00a39.95!\nTop Selling Items\nStarters\nPrawns\nBeef\nDuck\nB\u00fan\nChicken\nFish\nPho\nFried Noodles\nRice\nLamb Dishes\nCurry\nVegan Dishes\nVegan and Vegetarian\nDesserts\nDrinks\nWhite Wines\nBeer\nRed Wines\nRose Wines\nChampagne\nTop Selling Items\nA quick look at our top sellers chosen by you!\nCrispy Chilli Beef\nCrispy Chilli Beef with Tangy Sweet Chilli\n\u00a316.95\nChicken Fried Ho Fun or Noodles\n\u00a39.95\n1\nSweet and Sour Chicken\n\u00a314.95\nBBQ Sticky Pork Ribs\n\u00a39.45\nBeef Fried Ho Fun or Noodles\n\u00a39.95\nStarters\nPrawn Crackers\n\u00a33.00\nSpring Rolls with Pork and Prawns\nMinced pork and prawns with garlic chilli dip.\n\u00a36.30\nDuck Rolls\n\u00a36.95\nVegetarian Spring Rolls\n\u00a35.95\nVegetarian\nSummer Roll with Prawns\nPrawns, coriander and mint with Hoi Sin sauce\n\u00a37.20\nVegetarian Summer Roll with Tofu\nTofu, vermicelli, coriander and mint.\n\u00a37.20\nVegetarian\nBanh cuon .\nSteamed rice roll with pork prawns and woody mushrooms.\nOut of stock\nChilli Pepper Squid\n\u00a39.45\nChilli Pepper Prawns\n\u00a39.45\nTempura Prawns\nWith sweet and sour dip\n\u00a39.45\nBBQ Sticky Pork Ribs\n\u00a39.45\nChilli Pepper Ribs\n\u00a39.45\nShredded Chilli Beef\nServed with fresh lettuce.\n\u00a310.95\nMango Salad\nPrawns, chilli, coriander and mint\n\u00a38.95\nChicken wings with chilli pepper\n\u00a36.95\nChkken wings in barbecue sauce\n\u00a36.95\nChilli pepper tofu\n\u00a37.95\nPrawns\nLemongrass Prawns\nLemongrass Prawns with Chilli, Coriander and Fish Sauce\n\u00a317.95\nT\u00f4m Rang\nTangy chilli garlic\n\u00a317.95\nSweet and Sour Prawns\n\u00a317.95\nKing Prawns in ",
+            "notices": []
+          }
+        ],
+        "item": "Sweet and Sour Chicken",
+        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
+      }
     }
   ],
   "notification_receipts": [
@@ -857,9 +884,9 @@
   ],
   "recovery_streak": 0,
   "last_result": "open",
-  "last_confirmed_at": "2026-12-08T22:54:18.648369+01:00",
+  "last_confirmed_at": "2026-12-08T22:56:18.646608+01:00",
   "last_sample_check": {
-    "at": "2026-12-08T22:54:18.648369+01:00",
+    "at": "2026-12-08T22:56:18.646608+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
