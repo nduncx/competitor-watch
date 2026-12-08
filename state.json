@@ -382,11 +382,6 @@
   ],
   "notification_receipts": [
     {
-      "id": "2026-12-03T19:52:26.561958+01:00:closed",
-      "subject": "Hungry Monkey is STILL not taking orders (19:52)",
-      "delivered_at": "2026-12-03T19:53:04.067836+01:00"
-    },
-    {
       "id": "2026-12-03T19:54:26.562357+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (19:54)",
       "delivered_at": "2026-12-03T19:55:02.155647+01:00"
@@ -880,14 +875,46 @@
       "id": "monitor:2026-12-08T15:01:47.038028+01:00:restored",
       "subject": "Competitor Watch: monitoring restored",
       "delivered_at": "2026-12-08T15:02:35.598945+01:00"
+    },
+    {
+      "id": "monitor:2026-12-08T23:00:18.580003+01:00:no_samples",
+      "subject": "Competitor Watch: no suitable stores available to test",
+      "delivered_at": "2026-12-08T23:01:45.862883+01:00"
     }
   ],
   "recovery_streak": 0,
   "last_result": "open",
   "last_confirmed_at": "2026-12-08T22:58:18.647935+01:00",
   "last_sample_check": {
-    "at": "2026-12-08T22:58:18.647935+01:00",
-    "eligible": true
+    "at": "2026-12-08T23:00:18.649215+01:00",
+    "eligible": false,
+    "exclusions_confirmed": true,
+    "venues": [
+      {
+        "name": "Essaouira",
+        "status": "venue_closed"
+      },
+      {
+        "name": "3Bros Takeout",
+        "status": "venue_closed"
+      },
+      {
+        "name": "4 Stagioni",
+        "status": "venue_closed"
+      },
+      {
+        "name": "54 Dining & Caf\u00e9",
+        "status": "venue_closed"
+      },
+      {
+        "name": "Ace Burgers",
+        "status": "venue_closed"
+      },
+      {
+        "name": "AquaTerra",
+        "status": "venue_closed"
+      }
+    ]
   },
   "pending_ops_notifications": [],
   "ops_notification_receipts": [
