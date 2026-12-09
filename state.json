@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-09T15:43:36.059655+01:00",
+  "last_observed_at": "2026-12-09T15:45:36.060278+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -41,144 +41,6 @@
       "closure_notice_only": false,
       "stale_closure_notice": false,
       "basket_probe": {}
-    },
-    {
-      "name": "Hustle & Flow",
-      "status": "open",
-      "notice": "",
-      "notice_transcript": [
-        {
-          "step": 0,
-          "notices": [
-            {
-              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
-              "buttons": [
-                "Accept all",
-                "Reject non-essential",
-                "Manage cookies",
-                ""
-              ],
-              "has_inputs": false
-            }
-          ],
-          "action": "Reject non-essential"
-        },
-        {
-          "step": 1,
-          "notices": []
-        },
-        {
-          "step": 0,
-          "notices": [],
-          "phase": "after_add"
-        }
-      ],
-      "unresolved_notice": false,
-      "order_button_after_notices": true,
-      "closure_notice_only": false,
-      "stale_closure_notice": false,
-      "basket_probe": {
-        "passed": true,
-        "steps": [
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nSweet, fruity, and irresistible! French Kiss - the perfect brunch treat for only \u00a38.90!\nDesign Your Destiny only from \u00a39.90! Start with a fluffy 3 egg base and choose your toppings!\nTop Selling Items\nBrunch Therapy\nThe Egg Lab\nBig Bowl Energy\nToasts n Tings\nSides\nNew! Savory Croissant\nNew! Sweet Croissant\nNew! Omelettes\nNew! Pancakes\nWorth the Calories\nFrozen Lemonades\nSmoothies /Juices\nSoft Drinks\nTop Selling Items\nThe Game Changer Burger (GFO)\nBeyond Meat burger, caramelized onion, tomato sauce, vegan cheese, avocado, coleslaw, micro herbs, topped with sesame seeds.\n\u00a313.90\nVegan\nTijuana Chalupas\nCrispy corn chalupas topped with shredded free-range chicken, guacamole, saut\u00e9ed red peppers, feta cheese, black bean paste, coriander and pickled onions. Served with sour cream, a side of pico de gallo & lime.\n\u00a313.90\nGluten Free\nMorning Glory\nOur original fave! Homemade sweet potato r\u00f6sti with smashed avocado, two poached eggs, chilli flakes, and a refreshing cucumber garnish. Served with hollandaise that is puro arte\n\u00a311.90\nGluten FreeVegetarian\nSalmon & Rice & Everything Nice (DF) (GF)\nA long-distance relationship between Norway and Japan. Teriyaki & soya pan-fried salmon on a bed of fried wild rice. Packed with edamame, broccoli, cucumber, and microherbs. Served with a lemon wedge and ginger sesame sauce. Espectacular.\n\u00a313.90\nDairy FreeGluten Free\nSeoul'd Out Bowl (DF) (GF)\nThe bowl that works harder than us. Grass-fed beef on black fried rice with broccoli, saut\u00e9ed mushrooms, and a fried egg. Garnished with crispy onion and red chilies. Picante, powerful, and very 2026\n\u00a314.90\nDairy FreeGluten Free\nBrunch Therapy\nMorning Glory\nOur original fave! Homemade sweet potato r",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nSweet, fruity, and irresistible! French Kiss - the perfect brunch treat for only \u00a38.90!\nDesign Your Destiny only from \u00a39.90! Start with a fluffy 3 egg base and choose your toppings!\nTop Selling Items\nBrunch Therapy\nThe Egg Lab\nBig Bowl Energy\nToasts n Tings\nSides\nNew! Savory Croissant\nNew! Sweet Croissant\nNew! Omelettes\nNew! Pancakes\nWorth the Calories\nFrozen Lemonades\nSmoothies /Juices\nSoft Drinks\nTop Selling Items\nThe Game Changer Burger (GFO)\nBeyond Meat burger, caramelized onion, tomato sauce, vegan cheese, avocado, coleslaw, micro herbs, topped with sesame seeds.\n\u00a313.90\nVegan\nTijuana Chalupas\nCrispy corn chalupas topped with shredded free-range chicken, guacamole, saut\u00e9ed red peppers, feta cheese, black bean paste, coriander and pickled onions. Served with sour cream, a side of pico de gallo & lime.\n\u00a313.90\nGluten Free\nMorning Glory\nOur original fave! Homemade sweet potato r\u00f6sti with smashed avocado, two poached eggs, chilli flakes, and a refreshing cucumber garnish. Served with hollandaise that is puro arte\n\u00a311.90\nGluten FreeVegetarian\nSalmon & Rice & Everything Nice (DF) (GF)\nA long-distance relationship between Norway and Japan. Teriyaki & soya pan-fried salmon on a bed of fried wild rice. Packed with edamame, broccoli, cucumber, and microherbs. Served with a lemon wedge and ginger sesame sauce. Espectacular.\n\u00a313.90\nDairy FreeGluten Free\nSeoul'd Out Bowl (DF) (GF)\nThe bowl that works harder than us. Grass-fed beef on black fried rice with broccoli, saut\u00e9ed mushrooms, and a fried egg. Garnished with crispy onion and red chilies. Picante, powerful, and very 2026\n\u00a314.90\nDairy FreeGluten Free\nBrunch Therapy\nMorning Glory\nOur original fave! Homemade sweet potato r",
-            "notices": [
-              {
-                "text": "Coke\n1\nAdd to order\n\u00a32.50",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a32.50"
-                ],
-                "has_inputs": false
-              }
-            ]
-          },
-          {
-            "phase": "basket_added",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nCoke\n\u00a32.50\n1\nSubtotal\n\u00a32.50\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a35.79\nAdd special instructions\nCheckout\nSweet, fruity, and irresistible! French Kiss - the perfect brunch treat for only \u00a38.90!\nDesign Your Destiny only from \u00a39.90! Start with a fluffy 3 egg base and choose your toppings!\nTop Selling Items\nBrunch Therapy\nThe Egg Lab\nBig Bowl Energy\nToasts n Tings\nSides\nNew! Savory Croissant\nNew! Sweet Croissant\nNew! Omelettes\nNew! Pancakes\nWorth the Calories\nFrozen Lemonades\nSmoothies /Juices\nSoft Drinks\nTop Selling Items\nThe Game Changer Burger (GFO)\nBeyond Meat burger, caramelized onion, tomato sauce, vegan cheese, avocado, coleslaw, micro herbs, topped with sesame seeds.\n\u00a313.90\nVegan\nTijuana Chalupas\nCrispy corn chalupas topped with shredded free-range chicken, guacamole, saut\u00e9ed red peppers, feta cheese, black bean paste, coriander and pickled onions. Served with sour cream, a side of pico de gallo & lime.\n\u00a313.90\nGluten Free\nMorning Glory\nOur original fave! Homemade sweet potato r\u00f6sti with smashed avocado, two poached eggs, chilli flakes, and a refreshing cucumber garnish. Served with hollandaise that is puro arte\n\u00a311.90\nGluten FreeVegetarian\nSalmon & Rice & Everything Nice (DF) (GF)\nA long-distance relationship between Norway and Japan. Teriyaki & soya pan-fried salmon on a bed of fried wild rice. Packed with edamame, broccoli, cucumber, and microherbs. Served with a lemon wedge and ginger sesame sauce. Espectacular.\n\u00a313.90\nDairy FreeGluten Free\nSeoul'd Out Bowl (DF) (GF)\nThe bowl that works harder than us. Grass-fed beef on black fried rice with broccoli, saut\u00e9ed mushrooms, and a fried egg. Garnished with crispy onion and red chilies. Picante, powerful, and very 2026\n\u00a314.",
-            "notices": []
-          }
-        ],
-        "item": "Coke",
-        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
-      }
-    },
-    {
-      "name": "Munchies Cafe",
-      "status": "open",
-      "notice": "",
-      "notice_transcript": [
-        {
-          "step": 0,
-          "notices": [
-            {
-              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
-              "buttons": [
-                "Accept all",
-                "Reject non-essential",
-                "Manage cookies",
-                ""
-              ],
-              "has_inputs": false
-            }
-          ],
-          "action": "Reject non-essential"
-        },
-        {
-          "step": 1,
-          "notices": []
-        },
-        {
-          "step": 0,
-          "notices": [],
-          "phase": "after_add"
-        }
-      ],
-      "unresolved_notice": false,
-      "order_button_after_notices": true,
-      "closure_notice_only": false,
-      "stale_closure_notice": false,
-      "basket_probe": {
-        "passed": true,
-        "steps": [
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nEnjoy a tasty Panini for just \u00a36.40 - Choose fillings like Cheese & Ham or Chicken, Bacon & Cheese!\nEnjoy our delicious Wraps, from Chicken Tikka to Chicken Africano, all for just \u00a36.50!\nOpening Offer! Panini, Sandwich or Wrap + Chips & Drink only for \u00a37.50!\nTop Selling Items\nOpening Offer! Panini, Sandwich or Wrap + Chips & Drink for 7.5!\nWraps\nPaninis\nSalads\nSandwiches\nDesserts\nChocolates\nBrunch Therapy (Hustle n Flow)\nBig Bowl Energy (Hustle n Flow)\nToasts n Tings (Hustle n Flow)\nWorth the Calories (Hustle n Flow)\nThe Egg Lab (Hustle n Flow)\nSides (Hustle n Flow)\nOmelettes (Hustle n Flow)\nSweet Croissant (Hustle n Flow)\nSavory Croissant (Hustle n Flow)\nPancakes (Hustle n Flow)\nCrisps (Walker & Proper)\nSoft Drinks\nTop Selling Items\nA quick look at our top sellers chosen by you!\nMature Cheddar & Ham Sandwich\n\u00a35.50\nPanini Chicken Bacon & Cheese\n\u00a36.40\nChicken Africano Wrap\n\u00a36.50\nSalmon & Rice & Everything Nice (DF) (GF)\nA long-distance relationship between Norway and Japan. Teriyaki & soya pan-fried salmon on a bed of fried wild rice. Packed with edamame, broccoli, cucumber, and microherbs. Served with a lemon wedge and ginger sesame sauce. Espectacular.\n\u00a313.90\nDairy FreeGluten Free\nAvocado Era (VG) (GFO)\nSmashed avocado and roasted cherry tomatoes garnished with alfalfa, black sesame, and poppy seeds. Want a glow-up? Add a poached egg for \u00a31\n\u00a39.90\nVegan\nOpening Offer! Panini, Sandwich or Wrap + Chips & Drink for 7.5!\nPanini Cheese & Ham + Walkers Chips & Soft Drink for 7.50!\n\u00a37.50\nEgg & Bacon Sandwich + Walkers Chips & Soft Drink for 7.00!\n\u00a37.00\nChicken Africano Wrap + Walkers Chips & Soft Drink for 7.50!\n\u00a37.50\nWraps\nChicken Tikka, Tomato and salad Wrap\n\u00a36.50\nChicke",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nEnjoy a tasty Panini for just \u00a36.40 - Choose fillings like Cheese & Ham or Chicken, Bacon & Cheese!\nEnjoy our delicious Wraps, from Chicken Tikka to Chicken Africano, all for just \u00a36.50!\nOpening Offer! Panini, Sandwich or Wrap + Chips & Drink only for \u00a37.50!\nTop Selling Items\nOpening Offer! Panini, Sandwich or Wrap + Chips & Drink for 7.5!\nWraps\nPaninis\nSalads\nSandwiches\nDesserts\nChocolates\nBrunch Therapy (Hustle n Flow)\nBig Bowl Energy (Hustle n Flow)\nToasts n Tings (Hustle n Flow)\nWorth the Calories (Hustle n Flow)\nThe Egg Lab (Hustle n Flow)\nSides (Hustle n Flow)\nOmelettes (Hustle n Flow)\nSweet Croissant (Hustle n Flow)\nSavory Croissant (Hustle n Flow)\nPancakes (Hustle n Flow)\nCrisps (Walker & Proper)\nSoft Drinks\nTop Selling Items\nA quick look at our top sellers chosen by you!\nMature Cheddar & Ham Sandwich\n\u00a35.50\nPanini Chicken Bacon & Cheese\n\u00a36.40\nChicken Africano Wrap\n\u00a36.50\nSalmon & Rice & Everything Nice (DF) (GF)\nA long-distance relationship between Norway and Japan. Teriyaki & soya pan-fried salmon on a bed of fried wild rice. Packed with edamame, broccoli, cucumber, and microherbs. Served with a lemon wedge and ginger sesame sauce. Espectacular.\n\u00a313.90\nDairy FreeGluten Free\nAvocado Era (VG) (GFO)\nSmashed avocado and roasted cherry tomatoes garnished with alfalfa, black sesame, and poppy seeds. Want a glow-up? Add a poached egg for \u00a31\n\u00a39.90\nVegan\nOpening Offer! Panini, Sandwich or Wrap + Chips & Drink for 7.5!\nPanini Cheese & Ham + Walkers Chips & Soft Drink for 7.50!\n\u00a37.50\nEgg & Bacon Sandwich + Walkers Chips & Soft Drink for 7.00!\n\u00a37.00\nChicken Africano Wrap + Walkers Chips & Soft Drink for 7.50!\n\u00a37.50\nWraps\nChicken Tikka, Tomato and salad Wrap\n\u00a36.50\nChicke",
-            "notices": [
-              {
-                "text": "Coca Cola\n1\nAdd to order\n\u00a31.80",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a31.80"
-                ],
-                "has_inputs": false
-              }
-            ]
-          },
-          {
-            "phase": "basket_added",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nCoca Cola\n\u00a31.80\n1\nSubtotal\n\u00a31.80\nDelivery fee\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a35.09\nAdd special instructions\nCheckout\nEnjoy a tasty Panini for just \u00a36.40 - Choose fillings like Cheese & Ham or Chicken, Bacon & Cheese!\nEnjoy our delicious Wraps, from Chicken Tikka to Chicken Africano, all for just \u00a36.50!\nOpening Offer! Panini, Sandwich or Wrap + Chips & Drink only for \u00a37.50!\nTop Selling Items\nOpening Offer! Panini, Sandwich or Wrap + Chips & Drink for 7.5!\nWraps\nPaninis\nSalads\nSandwiches\nDesserts\nChocolates\nBrunch Therapy (Hustle n Flow)\nBig Bowl Energy (Hustle n Flow)\nToasts n Tings (Hustle n Flow)\nWorth the Calories (Hustle n Flow)\nThe Egg Lab (Hustle n Flow)\nSides (Hustle n Flow)\nOmelettes (Hustle n Flow)\nSweet Croissant (Hustle n Flow)\nSavory Croissant (Hustle n Flow)\nPancakes (Hustle n Flow)\nCrisps (Walker & Proper)\nSoft Drinks\nTop Selling Items\nA quick look at our top sellers chosen by you!\nMature Cheddar & Ham Sandwich\n\u00a35.50\nPanini Chicken Bacon & Cheese\n\u00a36.40\nChicken Africano Wrap\n\u00a36.50\nSalmon & Rice & Everything Nice (DF) (GF)\nA long-distance relationship between Norway and Japan. Teriyaki & soya pan-fried salmon on a bed of fried wild rice. Packed with edamame, broccoli, cucumber, and microherbs. Served with a lemon wedge and ginger sesame sauce. Espectacular.\n\u00a313.90\nDairy FreeGluten Free\nAvocado Era (VG) (GFO)\nSmashed avocado and roasted cherry tomatoes garnished with alfalfa, black sesame, and poppy seeds. Want a glow-up? Add a poached egg for \u00a31\n\u00a39.90\nVegan\nOpening Offer! Panini, Sandwich or Wrap + Chips & Drink for 7.5!\nPanini Cheese & Ham + Walkers Chips & Soft Drink for 7.50!\n\u00a37.50\nEgg & Bacon Sandwich + Walkers Chips & Soft Drink for 7.00!\n\u00a37.00\nChicken Africano ",
-            "notices": []
-          }
-        ],
-        "item": "Coca Cola",
-        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
-      }
     },
     {
       "name": "Eat Happy",
@@ -246,6 +108,144 @@
           }
         ],
         "item": "Small Chips",
+        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
+      }
+    },
+    {
+      "name": "Era",
+      "status": "open",
+      "notice": "",
+      "notice_transcript": [
+        {
+          "step": 0,
+          "notices": [
+            {
+              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
+              "buttons": [
+                "Accept all",
+                "Reject non-essential",
+                "Manage cookies",
+                ""
+              ],
+              "has_inputs": false
+            }
+          ],
+          "action": "Reject non-essential"
+        },
+        {
+          "step": 1,
+          "notices": []
+        },
+        {
+          "step": 0,
+          "notices": [],
+          "phase": "after_add"
+        }
+      ],
+      "unresolved_notice": false,
+      "order_button_after_notices": true,
+      "closure_notice_only": false,
+      "stale_closure_notice": false,
+      "basket_probe": {
+        "passed": true,
+        "steps": [
+          {
+            "phase": "before_item",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nEra\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nEnjoy our delicious, protein-packed Mains with your choice of two sides & house sauce from \u00a311.50!\nTreat yourself to a delicious slice of Banana Bread for \u00a36.30! Perfect with your favourite espresso!\nMains - Let's Eat\nStarters & Sharers\nSomething Sweet\nSauce Pots\nSmoothies\nDrinks & Hydration\nCoffee\nMains - Let's Eat\nOne protein, two sides and a house sauce. Straightforward choices, cooked with olive oil.\nChicken Breast\nChargrilled chicken breast finished with flaky sea salt, served with your choice of sauce and two complimentary sides. Image: Chicken Breast with Harissa\n\u00a312.20\nChicken Thigh\nChargrilled chicken thigh finished with flaky sea salt, served with your choice of sauce and two complimentary sides. Image: Chicken Thigh with Hot Honey Piri Piri sauce\nOut of stock\nSteak\nChargrilled lean steak, finished with flaked sea salt, served with your choice of sauce and two complimentary sides.\n\u00a316.60\nSecreto Iberico\nChargrilled secreto Ib\u00e9rico, sliced and finished with flaked sea salt, served with your choice of sauce and two complimentary sides.\n\u00a315.30\nHalloumi (V)\nGrilled halloumi, served with your choice of sauce and two complimentary sides. Image: Halloumi with Hot Honey Piri Piri sauce\n\u00a314.00\nVegetarian\nFalafel (Ve)\nCrispy falafel, freshly fried and finished with flaked sea salt, served with your choice of sauce and two complimentary sides. Image: Falafel with Tahini Sauce\n\u00a311.50\nVegan\nCrispy Tofu (Ve)\nCrispy tofu, golden seared and finished with flaked sea salt, served with your choice of sauce and two complimentary sides. Image: Harissa Tofu\n\u00a311.50\nVegan\nStarters & Sharers\nSignature Sweet Potato Fries\nOur crispy homemade sweet potato fries cooked in olive oi",
+            "notices": []
+          },
+          {
+            "phase": "item_dialog",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nEra\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nEnjoy our delicious, protein-packed Mains with your choice of two sides & house sauce from \u00a311.50!\nTreat yourself to a delicious slice of Banana Bread for \u00a36.30! Perfect with your favourite espresso!\nMains - Let's Eat\nStarters & Sharers\nSomething Sweet\nSauce Pots\nSmoothies\nDrinks & Hydration\nCoffee\nMains - Let's Eat\nOne protein, two sides and a house sauce. Straightforward choices, cooked with olive oil.\nChicken Breast\nChargrilled chicken breast finished with flaky sea salt, served with your choice of sauce and two complimentary sides. Image: Chicken Breast with Harissa\n\u00a312.20\nChicken Thigh\nChargrilled chicken thigh finished with flaky sea salt, served with your choice of sauce and two complimentary sides. Image: Chicken Thigh with Hot Honey Piri Piri sauce\nOut of stock\nSteak\nChargrilled lean steak, finished with flaked sea salt, served with your choice of sauce and two complimentary sides.\n\u00a316.60\nSecreto Iberico\nChargrilled secreto Ib\u00e9rico, sliced and finished with flaked sea salt, served with your choice of sauce and two complimentary sides.\n\u00a315.30\nHalloumi (V)\nGrilled halloumi, served with your choice of sauce and two complimentary sides. Image: Halloumi with Hot Honey Piri Piri sauce\n\u00a314.00\nVegetarian\nFalafel (Ve)\nCrispy falafel, freshly fried and finished with flaked sea salt, served with your choice of sauce and two complimentary sides. Image: Falafel with Tahini Sauce\n\u00a311.50\nVegan\nCrispy Tofu (Ve)\nCrispy tofu, golden seared and finished with flaked sea salt, served with your choice of sauce and two complimentary sides. Image: Harissa Tofu\n\u00a311.50\nVegan\nStarters & Sharers\nSignature Sweet Potato Fries\nOur crispy homemade sweet potato fries cooked in olive oi",
+            "notices": [
+              {
+                "text": "Pepsi Max\n\nAn ice-cold 330 ml can of Pepsi Max maximum cola taste, zero sugar. Contains caffeine.\n\n1\nAdd to order\n\u00a32.90",
+                "buttons": [
+                  "",
+                  "",
+                  "",
+                  "Add to order\n\u00a32.90"
+                ],
+                "has_inputs": false
+              }
+            ]
+          },
+          {
+            "phase": "basket_added",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nEra\nBasket\nCollection or Delivery\nYour order\nPepsi Max\n\u00a32.90\n1\nSubtotal\n\u00a32.90\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a36.19\nAdd special instructions\nCheckout\nEnjoy our delicious, protein-packed Mains with your choice of two sides & house sauce from \u00a311.50!\nTreat yourself to a delicious slice of Banana Bread for \u00a36.30! Perfect with your favourite espresso!\nMains - Let's Eat\nStarters & Sharers\nSomething Sweet\nSauce Pots\nSmoothies\nDrinks & Hydration\nCoffee\nMains - Let's Eat\nOne protein, two sides and a house sauce. Straightforward choices, cooked with olive oil.\nChicken Breast\nChargrilled chicken breast finished with flaky sea salt, served with your choice of sauce and two complimentary sides. Image: Chicken Breast with Harissa\n\u00a312.20\nChicken Thigh\nChargrilled chicken thigh finished with flaky sea salt, served with your choice of sauce and two complimentary sides. Image: Chicken Thigh with Hot Honey Piri Piri sauce\nOut of stock\nSteak\nChargrilled lean steak, finished with flaked sea salt, served with your choice of sauce and two complimentary sides.\n\u00a316.60\nSecreto Iberico\nChargrilled secreto Ib\u00e9rico, sliced and finished with flaked sea salt, served with your choice of sauce and two complimentary sides.\n\u00a315.30\nHalloumi (V)\nGrilled halloumi, served with your choice of sauce and two complimentary sides. Image: Halloumi with Hot Honey Piri Piri sauce\n\u00a314.00\nVegetarian\nFalafel (Ve)\nCrispy falafel, freshly fried and finished with flaked sea salt, served with your choice of sauce and two complimentary sides. Image: Falafel with Tahini Sauce\n\u00a311.50\nVegan\nCrispy Tofu (Ve)\nCrispy tofu, golden seared and finished with flaked sea salt, served with your choice of sauce and two complimentary sides. Image: Harissa Tofu\n\u00a311.50\nVegan\nStar",
+            "notices": []
+          }
+        ],
+        "item": "Pepsi Max",
+        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
+      }
+    },
+    {
+      "name": "Fresh Organic Juice Bar",
+      "status": "open",
+      "notice": "",
+      "notice_transcript": [
+        {
+          "step": 0,
+          "notices": [
+            {
+              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
+              "buttons": [
+                "Accept all",
+                "Reject non-essential",
+                "Manage cookies",
+                ""
+              ],
+              "has_inputs": false
+            }
+          ],
+          "action": "Reject non-essential"
+        },
+        {
+          "step": 1,
+          "notices": []
+        },
+        {
+          "step": 0,
+          "notices": [],
+          "phase": "after_add"
+        }
+      ],
+      "unresolved_notice": false,
+      "order_button_after_notices": true,
+      "closure_notice_only": false,
+      "stale_closure_notice": false,
+      "basket_probe": {
+        "passed": true,
+        "steps": [
+          {
+            "phase": "before_item",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nJuices\nWellness Shots\nCoffees\nIced Drinks\nSpeciality\nTeas\nSmoothies\nSnacks\nJuices\nFresh cold-pressed juices for daily hydration and natural energy. (500ml)\nDeep Green Clean\nCelery, cucumber and apple with ginger and lemon for a crisp, refreshing citrus lift.\n\u00a38.75\nPear & Quince\nSweet Quince & Pear, with fresh lemon and a hint of ginger\n\u00a38.75\nRuby Mediterranean\nPomegranate, Grapefruit, Mandarin\n\u00a38.75\nMandarin Sunrise\nMandarin, Carrot, Apple, Lemon\n\u00a38.75\nMandarin Juice\n100% Freshly pressed Mandarin juice, naturally sweet and refreshing.\n\u00a36.25\nWellness Shots\nOur wellness shots deliver concentrated boosts, designed to support specific needs. (100ml)\nDefence Green Shot 100ml\nMandarin and lemon with kiwi, cucumber and ginger, fresh, vibrant and naturally invigorating. A great place to start.\n\u00a33.75\nImmunity Fire Shot 100ml\nOur best seller, bold, warming citrus with ginger, turmeric and cayenne.\n\u00a33.75\nImmunity Gold Shot 100ml\nLemon and mandarin with turmeric, ginger and black pepper, warm, vibrant and naturally uplifting.\n\u00a33.75\nCoffees\nMocha\n\u00a33.50\nManchado\nA cup of smooth, velvety milk 'stained' with a touch of espresso.\n\u00a33.50\nCafe Con Leche\n\u00a33.00\nCortado\n\u00a32.50\nLatte\n\u00a33.50\nEspresso\n\u00a31.90\nFlat White\n\u00a33.00\nIced Drinks\nPremium drinks, iced.\nIced Coffee\nFreshly brewed and poured over ice for a clean, bold finish. Smooth, refreshing and made to keep you moving.\n\u00a34.00\nIced Matcha\nCeremonial-style matcha shaken over ice for a smooth, vibrant lift. Fresh, earthy and gently energizing.\n\u00a35.20\nIced Chocolate Cacao\nRaw cacao blended with vanilla and a pinch of sea salt, poured over ice. Deep, smooth and quietly energising our iced take on a classic hot chocolate.\n\u00a35.20\nIced Mocha\nRich ",
+            "notices": []
+          },
+          {
+            "phase": "item_dialog",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nJuices\nWellness Shots\nCoffees\nIced Drinks\nSpeciality\nTeas\nSmoothies\nSnacks\nJuices\nFresh cold-pressed juices for daily hydration and natural energy. (500ml)\nDeep Green Clean\nCelery, cucumber and apple with ginger and lemon for a crisp, refreshing citrus lift.\n\u00a38.75\nPear & Quince\nSweet Quince & Pear, with fresh lemon and a hint of ginger\n\u00a38.75\nRuby Mediterranean\nPomegranate, Grapefruit, Mandarin\n\u00a38.75\nMandarin Sunrise\nMandarin, Carrot, Apple, Lemon\n\u00a38.75\nMandarin Juice\n100% Freshly pressed Mandarin juice, naturally sweet and refreshing.\n\u00a36.25\nWellness Shots\nOur wellness shots deliver concentrated boosts, designed to support specific needs. (100ml)\nDefence Green Shot 100ml\nMandarin and lemon with kiwi, cucumber and ginger, fresh, vibrant and naturally invigorating. A great place to start.\n\u00a33.75\nImmunity Fire Shot 100ml\nOur best seller, bold, warming citrus with ginger, turmeric and cayenne.\n\u00a33.75\nImmunity Gold Shot 100ml\nLemon and mandarin with turmeric, ginger and black pepper, warm, vibrant and naturally uplifting.\n\u00a33.75\nCoffees\nMocha\n\u00a33.50\nManchado\nA cup of smooth, velvety milk 'stained' with a touch of espresso.\n\u00a33.50\nCafe Con Leche\n\u00a33.00\nCortado\n\u00a32.50\nLatte\n\u00a33.50\nEspresso\n\u00a31.90\nFlat White\n\u00a33.00\nIced Drinks\nPremium drinks, iced.\nIced Coffee\nFreshly brewed and poured over ice for a clean, bold finish. Smooth, refreshing and made to keep you moving.\n\u00a34.00\nIced Matcha\nCeremonial-style matcha shaken over ice for a smooth, vibrant lift. Fresh, earthy and gently energizing.\n\u00a35.20\nIced Chocolate Cacao\nRaw cacao blended with vanilla and a pinch of sea salt, poured over ice. Deep, smooth and quietly energising our iced take on a classic hot chocolate.\n\u00a35.20\nIced Mocha\nRich ",
+            "notices": [
+              {
+                "text": "Deep Green Clean\n\nCelery, cucumber and apple with ginger and lemon for a crisp, refreshing citrus lift.\n\n1\nAdd to order\n\u00a38.75",
+                "buttons": [
+                  "",
+                  "",
+                  "",
+                  "Add to order\n\u00a38.75"
+                ],
+                "has_inputs": false
+              }
+            ]
+          },
+          {
+            "phase": "basket_added",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nDeep Green Clean\n\u00a38.75\n1\nSubtotal\n\u00a38.75\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a312.04\nAdd special instructions\nCheckout\nJuices\nWellness Shots\nCoffees\nIced Drinks\nSpeciality\nTeas\nSmoothies\nSnacks\nJuices\nFresh cold-pressed juices for daily hydration and natural energy. (500ml)\n1\nDeep Green Clean\nCelery, cucumber and apple with ginger and lemon for a crisp, refreshing citrus lift.\n\u00a38.75\nPear & Quince\nSweet Quince & Pear, with fresh lemon and a hint of ginger\n\u00a38.75\nRuby Mediterranean\nPomegranate, Grapefruit, Mandarin\n\u00a38.75\nMandarin Sunrise\nMandarin, Carrot, Apple, Lemon\n\u00a38.75\nMandarin Juice\n100% Freshly pressed Mandarin juice, naturally sweet and refreshing.\n\u00a36.25\nWellness Shots\nOur wellness shots deliver concentrated boosts, designed to support specific needs. (100ml)\nDefence Green Shot 100ml\nMandarin and lemon with kiwi, cucumber and ginger, fresh, vibrant and naturally invigorating. A great place to start.\n\u00a33.75\nImmunity Fire Shot 100ml\nOur best seller, bold, warming citrus with ginger, turmeric and cayenne.\n\u00a33.75\nImmunity Gold Shot 100ml\nLemon and mandarin with turmeric, ginger and black pepper, warm, vibrant and naturally uplifting.\n\u00a33.75\nCoffees\nMocha\n\u00a33.50\nManchado\nA cup of smooth, velvety milk 'stained' with a touch of espresso.\n\u00a33.50\nCafe Con Leche\n\u00a33.00\nCortado\n\u00a32.50\nLatte\n\u00a33.50\nEspresso\n\u00a31.90\nFlat White\n\u00a33.00\nIced Drinks\nPremium drinks, iced.\nIced Coffee\nFreshly brewed and poured over ice for a clean, bold finish. Smooth, refreshing and made to keep you moving.\n\u00a34.00\nIced Matcha\nCeremonial-style matcha shaken over ice for a smooth, vibrant lift. Fresh, earthy and gently energizing.\n\u00a35.20\nIced Chocolate Cacao\nRaw cacao blended with vanilla and a pinch of sea salt, poured",
+            "notices": []
+          }
+        ],
+        "item": "Deep Green Clean",
         "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
       }
     }
@@ -754,9 +754,9 @@
   ],
   "recovery_streak": 0,
   "last_result": "open",
-  "last_confirmed_at": "2026-12-09T15:43:36.059655+01:00",
+  "last_confirmed_at": "2026-12-09T15:45:36.060278+01:00",
   "last_sample_check": {
-    "at": "2026-12-09T15:43:36.059655+01:00",
+    "at": "2026-12-09T15:45:36.060278+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
