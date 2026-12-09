@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-09T19:48:52.476638+01:00",
+  "last_observed_at": "2026-12-09T19:50:52.477433+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -156,75 +156,6 @@
       }
     },
     {
-      "name": "Candy Castle",
-      "status": "open",
-      "notice": "",
-      "notice_transcript": [
-        {
-          "step": 0,
-          "notices": [
-            {
-              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
-              "buttons": [
-                "Accept all",
-                "Reject non-essential",
-                "Manage cookies",
-                ""
-              ],
-              "has_inputs": false
-            }
-          ],
-          "action": "Reject non-essential"
-        },
-        {
-          "step": 1,
-          "notices": []
-        },
-        {
-          "step": 0,
-          "notices": [],
-          "phase": "after_add"
-        }
-      ],
-      "unresolved_notice": false,
-      "order_button_after_notices": true,
-      "closure_notice_only": false,
-      "stale_closure_notice": false,
-      "basket_probe": {
-        "passed": true,
-        "steps": [
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nOne scoop of smooth, creamy Gelato, the perfect sweet treat any time only from \u00a33.95!\nOur highest quality collection of Italian Gelato, 4 scoops of your choice for \u00a39.95!\nTop Selling Items\nWinter Selection\nDubai Chocolates\nFreeze-Dried Candy\nOne Sweet Wonders\nThe Castle Mix\nCastle Products\nEnchanted Elixirs\nTop Selling Items\nA quick look at our top sellers chosen by you!\nKingdom Favourites (300g)\nFive of our most loved gummies in one bag. Giant snakes, giant dolphins, giant fried eggs, giant grapes and friendship rings come together to create the ultimate fruity, chewy sweet mix. A true Candy Castle favourite. Contents may vary subject to stock availability.\n\u00a39.90\nHard liquorice Sticks\nHard liquorice sticks for a proper classic chew. Each pack includes 6 traditional black liquorice sticks.\n\u00a34.99\nVegetarian\nWinter Selection\nHot Chocolate\n\u00a33.90\nDubai Chocolates\nBol\u00e7i Dubai Dark Chocolate Bar\nEnjoy the Bol\u00e7i Dubai Dark Chocolate bar, imported from Turkey. This 100-gram bar blends rich dark chocolate with a pistachio and kadayif filling, giving a bold flavour with a crisp bite.\n\u00a38.99\nFreeze-Dried Candy\nCandy Castle Freeze Dried Watermelon Millions (100g)\nLimited edition! Freeze-dried Watermelon Millions, crunchy and bursting with flavour\n\u00a35.99\nGluten FreeVeganVegetarian\nFreeze Dried Milk Chocolate Strawberries\n\u00a34.49\nFreeze Dried Dark Chocolate Strawberries\n\u00a34.49\nFreeze Dried White Chocolate Strawberries\n\u00a34.49\nOne Sweet Wonders\nFor when one sweet is all you need. Choose your favourite and the amount that suits you\nAnglo Bubbly\nClassic pink chewing gum discs with a nostalgic sweet flavour. Smooth and long-lasting for a satisfying chew.\n\u00a34.75\nVampire Teeth\nStrawberry flavo",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nOne scoop of smooth, creamy Gelato, the perfect sweet treat any time only from \u00a33.95!\nOur highest quality collection of Italian Gelato, 4 scoops of your choice for \u00a39.95!\nTop Selling Items\nWinter Selection\nDubai Chocolates\nFreeze-Dried Candy\nOne Sweet Wonders\nThe Castle Mix\nCastle Products\nEnchanted Elixirs\nTop Selling Items\nA quick look at our top sellers chosen by you!\nKingdom Favourites (300g)\nFive of our most loved gummies in one bag. Giant snakes, giant dolphins, giant fried eggs, giant grapes and friendship rings come together to create the ultimate fruity, chewy sweet mix. A true Candy Castle favourite. Contents may vary subject to stock availability.\n\u00a39.90\nHard liquorice Sticks\nHard liquorice sticks for a proper classic chew. Each pack includes 6 traditional black liquorice sticks.\n\u00a34.99\nVegetarian\nWinter Selection\nHot Chocolate\n\u00a33.90\nDubai Chocolates\nBol\u00e7i Dubai Dark Chocolate Bar\nEnjoy the Bol\u00e7i Dubai Dark Chocolate bar, imported from Turkey. This 100-gram bar blends rich dark chocolate with a pistachio and kadayif filling, giving a bold flavour with a crisp bite.\n\u00a38.99\nFreeze-Dried Candy\nCandy Castle Freeze Dried Watermelon Millions (100g)\nLimited edition! Freeze-dried Watermelon Millions, crunchy and bursting with flavour\n\u00a35.99\nGluten FreeVeganVegetarian\nFreeze Dried Milk Chocolate Strawberries\n\u00a34.49\nFreeze Dried Dark Chocolate Strawberries\n\u00a34.49\nFreeze Dried White Chocolate Strawberries\n\u00a34.49\nOne Sweet Wonders\nFor when one sweet is all you need. Choose your favourite and the amount that suits you\nAnglo Bubbly\nClassic pink chewing gum discs with a nostalgic sweet flavour. Smooth and long-lasting for a satisfying chew.\n\u00a34.75\nVampire Teeth\nStrawberry flavo",
-            "notices": [
-              {
-                "text": "Kingdom Favourites (300g)\n\nFive of our most loved gummies in one bag. Giant snakes, giant dolphins, giant fried eggs, giant grapes and friendship rings come together to create the ultimate fruity, chewy sweet mix. A true Candy Castle favourite. Contents may vary subject to stock availability.\n\n1\nAdd to order\n\u00a39.90",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a39.90"
-                ],
-                "has_inputs": false
-              }
-            ]
-          },
-          {
-            "phase": "basket_added",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nKingdom Favourites (300g)\n\u00a39.90\n1\nSubtotal\n\u00a39.90\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a313.19\nAdd special instructions\nCheckout\nOne scoop of smooth, creamy Gelato, the perfect sweet treat any time only from \u00a33.95!\nOur highest quality collection of Italian Gelato, 4 scoops of your choice for \u00a39.95!\nTop Selling Items\nWinter Selection\nDubai Chocolates\nFreeze-Dried Candy\nOne Sweet Wonders\nThe Castle Mix\nCastle Products\nEnchanted Elixirs\nTop Selling Items\nA quick look at our top sellers chosen by you!\n1\nKingdom Favourites (300g)\nFive of our most loved gummies in one bag. Giant snakes, giant dolphins, giant fried eggs, giant grapes and friendship rings come together to create the ultimate fruity, chewy sweet mix. A true Candy Castle favourite. Contents may vary subject to stock availability.\n\u00a39.90\nHard liquorice Sticks\nHard liquorice sticks for a proper classic chew. Each pack includes 6 traditional black liquorice sticks.\n\u00a34.99\nVegetarian\nWinter Selection\nHot Chocolate\n\u00a33.90\nDubai Chocolates\nBol\u00e7i Dubai Dark Chocolate Bar\nEnjoy the Bol\u00e7i Dubai Dark Chocolate bar, imported from Turkey. This 100-gram bar blends rich dark chocolate with a pistachio and kadayif filling, giving a bold flavour with a crisp bite.\n\u00a38.99\nFreeze-Dried Candy\nCandy Castle Freeze Dried Watermelon Millions (100g)\nLimited edition! Freeze-dried Watermelon Millions, crunchy and bursting with flavour\n\u00a35.99\nGluten FreeVeganVegetarian\nFreeze Dried Milk Chocolate Strawberries\n\u00a34.49\nFreeze Dried Dark Chocolate Strawberries\n\u00a34.49\nFreeze Dried White Chocolate Strawberries\n\u00a34.49\nOne Sweet Wonders\nFor when one sweet is all you need. Choose your favourite and the amount that suits you\nAnglo Bubbly\nClassic pink chewing gum d",
-            "notices": []
-          }
-        ],
-        "item": "Kingdom Favourites (300g)",
-        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
-      }
-    },
-    {
       "name": "Royal Calpe",
       "status": "open",
       "notice": "",
@@ -290,6 +221,153 @@
           }
         ],
         "item": "Pepsi",
+        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
+      }
+    },
+    {
+      "name": "Starbucks",
+      "status": "open",
+      "notice": "",
+      "notice_transcript": [
+        {
+          "step": 0,
+          "notices": [
+            {
+              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
+              "buttons": [
+                "Accept all",
+                "Reject non-essential",
+                "Manage cookies",
+                ""
+              ],
+              "has_inputs": false
+            }
+          ],
+          "action": "Reject non-essential"
+        },
+        {
+          "step": 1,
+          "notices": []
+        },
+        {
+          "step": 0,
+          "notices": [],
+          "phase": "after_add"
+        }
+      ],
+      "unresolved_notice": false,
+      "order_button_after_notices": true,
+      "closure_notice_only": false,
+      "stale_closure_notice": false,
+      "basket_probe": {
+        "passed": true,
+        "steps": [
+          {
+            "phase": "before_item",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\nCelebrate the holiday season with limited-edition Toffee Nut Coffee Capsules\nSip into Our new Christmas Flavours! Gringerbread Matcha Latte - Smooth, sweet & spiced!\nChristmas Drinks Offer! 10% Discount and FREE DELIVERY unlocked! *Min Order \u00a310\nTop Selling Items\nChristmas Beverages 10% Off\nThere's Joy in the Making\nHot Coffee\nIced Coffee\nHot/Iced Tea\nHot/Iced Chocolate\nCoffee Frappuccinos\nCream Frappuccinos\nProtein Beverages\nRefreshers\nBakery Breakfast\nBakery Cookies\nBakery Muffins\nCakes\nDonuts & Slices\nSandwiches & Bagels\nChilled Sandwiches & Wraps\nReady to Drink\nWholebean Coffee Core\nCapsules\nDo you have a food allergy?\nTop Selling Items\nA quick look at our top sellers chosen by you!\nWhite Mocha Latte\nEspresso with white chocolate flavoured sauce and steamed milk & topped with Whipped Cream. Please check the label for allergens. We cannot guarantee any of our delivered products are free of a particular allergen. For full allergen and nutritional info, please visit https://www.starbucks.co.uk/nutrition\n\u00a35.90\nCaramel Macchiato\n\u00a35.90\nCaramel Protein Latte\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\u00a35.40\nFive Cheese Toastie\n\u00a36.40\nJamon Iberico & Manchego Cheese Sandwich\nBocadillo jam\u00f3n ib\u00e9rico y queso manchego\n\u00a37.40\nRED VELVET MUFFIN\nA soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\n\u00a34.20\nChristmas Beverages 10% Off\n*Min Order \u00a310, Discount Automatically applies at checkout.\nGINGERBREAD LATTE 10% OFF\nDiscount Automatically applies at checkout. Espresso with Gingerbread syrup and steamed milk, topped with Gingerbread whipped cream",
+            "notices": []
+          },
+          {
+            "phase": "item_dialog",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\nCelebrate the holiday season with limited-edition Toffee Nut Coffee Capsules\nSip into Our new Christmas Flavours! Gringerbread Matcha Latte - Smooth, sweet & spiced!\nChristmas Drinks Offer! 10% Discount and FREE DELIVERY unlocked! *Min Order \u00a310\nTop Selling Items\nChristmas Beverages 10% Off\nThere's Joy in the Making\nHot Coffee\nIced Coffee\nHot/Iced Tea\nHot/Iced Chocolate\nCoffee Frappuccinos\nCream Frappuccinos\nProtein Beverages\nRefreshers\nBakery Breakfast\nBakery Cookies\nBakery Muffins\nCakes\nDonuts & Slices\nSandwiches & Bagels\nChilled Sandwiches & Wraps\nReady to Drink\nWholebean Coffee Core\nCapsules\nDo you have a food allergy?\nTop Selling Items\nA quick look at our top sellers chosen by you!\nWhite Mocha Latte\nEspresso with white chocolate flavoured sauce and steamed milk & topped with Whipped Cream. Please check the label for allergens. We cannot guarantee any of our delivered products are free of a particular allergen. For full allergen and nutritional info, please visit https://www.starbucks.co.uk/nutrition\n\u00a35.90\nCaramel Macchiato\n\u00a35.90\nCaramel Protein Latte\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\u00a35.40\nFive Cheese Toastie\n\u00a36.40\nJamon Iberico & Manchego Cheese Sandwich\nBocadillo jam\u00f3n ib\u00e9rico y queso manchego\n\u00a37.40\nRED VELVET MUFFIN\nA soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\n\u00a34.20\nChristmas Beverages 10% Off\n*Min Order \u00a310, Discount Automatically applies at checkout.\nGINGERBREAD LATTE 10% OFF\nDiscount Automatically applies at checkout. Espresso with Gingerbread syrup and steamed milk, topped with Gingerbread whipped cream",
+            "notices": [
+              {
+                "text": "White Mocha Latte\n\nEspresso with white chocolate flavoured sauce and steamed milk & topped with Whipped Cream. Please check the label for allergens. We cannot guarantee any of our delivered products are free of a particular allergen. For full allergen and nutritional info, please visit https://www.starbucks.co.uk/nutrition\n\nChoose a size\nSelect 1 option\nTall\n\u00a35.90\nGrande\n\u00a36.70\nVenti\n\u00a37.40\nWould you like to customise this drink?\nYes, customize\n1\nAdd to order\n\u00a36.70",
+                "buttons": [
+                  "",
+                  "",
+                  "",
+                  "Add to order\n\u00a36.70"
+                ],
+                "has_inputs": false
+              }
+            ]
+          },
+          {
+            "phase": "skip_item",
+            "item": "White Mocha Latte",
+            "reason": "pre-order or required choices or disabled add"
+          },
+          {
+            "phase": "before_item",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\nCelebrate the holiday season with limited-edition Toffee Nut Coffee Capsules\nSip into Our new Christmas Flavours! Gringerbread Matcha Latte - Smooth, sweet & spiced!\nChristmas Drinks Offer! 10% Discount and FREE DELIVERY unlocked! *Min Order \u00a310\nTop Selling Items\nChristmas Beverages 10% Off\nThere's Joy in the Making\nHot Coffee\nIced Coffee\nHot/Iced Tea\nHot/Iced Chocolate\nCoffee Frappuccinos\nCream Frappuccinos\nProtein Beverages\nRefreshers\nBakery Breakfast\nBakery Cookies\nBakery Muffins\nCakes\nDonuts & Slices\nSandwiches & Bagels\nChilled Sandwiches & Wraps\nReady to Drink\nWholebean Coffee Core\nCapsules\nDo you have a food allergy?\nTop Selling Items\nA quick look at our top sellers chosen by you!\nWhite Mocha Latte\nEspresso with white chocolate flavoured sauce and steamed milk & topped with Whipped Cream. Please check the label for allergens. We cannot guarantee any of our delivered products are free of a particular allergen. For full allergen and nutritional info, please visit https://www.starbucks.co.uk/nutrition\n\u00a35.90\nCaramel Macchiato\n\u00a35.90\nCaramel Protein Latte\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\u00a35.40\nFive Cheese Toastie\n\u00a36.40\nJamon Iberico & Manchego Cheese Sandwich\nBocadillo jam\u00f3n ib\u00e9rico y queso manchego\n\u00a37.40\nRED VELVET MUFFIN\nA soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\n\u00a34.20\nChristmas Beverages 10% Off\n*Min Order \u00a310, Discount Automatically applies at checkout.\nGINGERBREAD LATTE 10% OFF\nDiscount Automatically applies at checkout. Espresso with Gingerbread syrup and steamed milk, topped with Gingerbread whipped cream",
+            "notices": []
+          },
+          {
+            "phase": "item_dialog",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\nCelebrate the holiday season with limited-edition Toffee Nut Coffee Capsules\nSip into Our new Christmas Flavours! Gringerbread Matcha Latte - Smooth, sweet & spiced!\nChristmas Drinks Offer! 10% Discount and FREE DELIVERY unlocked! *Min Order \u00a310\nTop Selling Items\nChristmas Beverages 10% Off\nThere's Joy in the Making\nHot Coffee\nIced Coffee\nHot/Iced Tea\nHot/Iced Chocolate\nCoffee Frappuccinos\nCream Frappuccinos\nProtein Beverages\nRefreshers\nBakery Breakfast\nBakery Cookies\nBakery Muffins\nCakes\nDonuts & Slices\nSandwiches & Bagels\nChilled Sandwiches & Wraps\nReady to Drink\nWholebean Coffee Core\nCapsules\nDo you have a food allergy?\nTop Selling Items\nA quick look at our top sellers chosen by you!\nWhite Mocha Latte\nEspresso with white chocolate flavoured sauce and steamed milk & topped with Whipped Cream. Please check the label for allergens. We cannot guarantee any of our delivered products are free of a particular allergen. For full allergen and nutritional info, please visit https://www.starbucks.co.uk/nutrition\n\u00a35.90\nCaramel Macchiato\n\u00a35.90\nCaramel Protein Latte\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\u00a35.40\nFive Cheese Toastie\n\u00a36.40\nJamon Iberico & Manchego Cheese Sandwich\nBocadillo jam\u00f3n ib\u00e9rico y queso manchego\n\u00a37.40\nRED VELVET MUFFIN\nA soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\n\u00a34.20\nChristmas Beverages 10% Off\n*Min Order \u00a310, Discount Automatically applies at checkout.\nGINGERBREAD LATTE 10% OFF\nDiscount Automatically applies at checkout. Espresso with Gingerbread syrup and steamed milk, topped with Gingerbread whipped cream",
+            "notices": [
+              {
+                "text": "Caramel Macchiato\nChoose a size\nSelect 1 option\nTall\n\u00a35.90\nGrande\n\u00a36.70\nVenti\n\u00a37.40\nWould you like to customise this drink?\nYes, customize\n1\nAdd to order\n\u00a36.70",
+                "buttons": [
+                  "",
+                  "",
+                  "",
+                  "Add to order\n\u00a36.70"
+                ],
+                "has_inputs": false
+              }
+            ]
+          },
+          {
+            "phase": "skip_item",
+            "item": "Caramel Macchiato",
+            "reason": "pre-order or required choices or disabled add"
+          },
+          {
+            "phase": "before_item",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\nCelebrate the holiday season with limited-edition Toffee Nut Coffee Capsules\nSip into Our new Christmas Flavours! Gringerbread Matcha Latte - Smooth, sweet & spiced!\nChristmas Drinks Offer! 10% Discount and FREE DELIVERY unlocked! *Min Order \u00a310\nTop Selling Items\nChristmas Beverages 10% Off\nThere's Joy in the Making\nHot Coffee\nIced Coffee\nHot/Iced Tea\nHot/Iced Chocolate\nCoffee Frappuccinos\nCream Frappuccinos\nProtein Beverages\nRefreshers\nBakery Breakfast\nBakery Cookies\nBakery Muffins\nCakes\nDonuts & Slices\nSandwiches & Bagels\nChilled Sandwiches & Wraps\nReady to Drink\nWholebean Coffee Core\nCapsules\nDo you have a food allergy?\nTop Selling Items\nA quick look at our top sellers chosen by you!\nWhite Mocha Latte\nEspresso with white chocolate flavoured sauce and steamed milk & topped with Whipped Cream. Please check the label for allergens. We cannot guarantee any of our delivered products are free of a particular allergen. For full allergen and nutritional info, please visit https://www.starbucks.co.uk/nutrition\n\u00a35.90\nCaramel Macchiato\n\u00a35.90\nCaramel Protein Latte\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\u00a35.40\nFive Cheese Toastie\n\u00a36.40\nJamon Iberico & Manchego Cheese Sandwich\nBocadillo jam\u00f3n ib\u00e9rico y queso manchego\n\u00a37.40\nRED VELVET MUFFIN\nA soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\n\u00a34.20\nChristmas Beverages 10% Off\n*Min Order \u00a310, Discount Automatically applies at checkout.\nGINGERBREAD LATTE 10% OFF\nDiscount Automatically applies at checkout. Espresso with Gingerbread syrup and steamed milk, topped with Gingerbread whipped cream",
+            "notices": []
+          },
+          {
+            "phase": "item_dialog",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\nCelebrate the holiday season with limited-edition Toffee Nut Coffee Capsules\nSip into Our new Christmas Flavours! Gringerbread Matcha Latte - Smooth, sweet & spiced!\nChristmas Drinks Offer! 10% Discount and FREE DELIVERY unlocked! *Min Order \u00a310\nTop Selling Items\nChristmas Beverages 10% Off\nThere's Joy in the Making\nHot Coffee\nIced Coffee\nHot/Iced Tea\nHot/Iced Chocolate\nCoffee Frappuccinos\nCream Frappuccinos\nProtein Beverages\nRefreshers\nBakery Breakfast\nBakery Cookies\nBakery Muffins\nCakes\nDonuts & Slices\nSandwiches & Bagels\nChilled Sandwiches & Wraps\nReady to Drink\nWholebean Coffee Core\nCapsules\nDo you have a food allergy?\nTop Selling Items\nA quick look at our top sellers chosen by you!\nWhite Mocha Latte\nEspresso with white chocolate flavoured sauce and steamed milk & topped with Whipped Cream. Please check the label for allergens. We cannot guarantee any of our delivered products are free of a particular allergen. For full allergen and nutritional info, please visit https://www.starbucks.co.uk/nutrition\n\u00a35.90\nCaramel Macchiato\n\u00a35.90\nCaramel Protein Latte\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\u00a35.40\nFive Cheese Toastie\n\u00a36.40\nJamon Iberico & Manchego Cheese Sandwich\nBocadillo jam\u00f3n ib\u00e9rico y queso manchego\n\u00a37.40\nRED VELVET MUFFIN\nA soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\n\u00a34.20\nChristmas Beverages 10% Off\n*Min Order \u00a310, Discount Automatically applies at checkout.\nGINGERBREAD LATTE 10% OFF\nDiscount Automatically applies at checkout. Espresso with Gingerbread syrup and steamed milk, topped with Gingerbread whipped cream",
+            "notices": [
+              {
+                "text": "Caramel Protein Latte\n\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\nChoose a size\nSelect 1 option\nTall\n\u00a35.40\nGrande\n\u00a36.40\nVenti\n\u00a36.90\nWould you like to customise this drink?\nYes, customize\n1\nAdd to order\n\u00a36.40",
+                "buttons": [
+                  "",
+                  "",
+                  "",
+                  "Add to order\n\u00a36.40"
+                ],
+                "has_inputs": false
+              }
+            ]
+          },
+          {
+            "phase": "skip_item",
+            "item": "Caramel Protein Latte",
+            "reason": "pre-order or required choices or disabled add"
+          },
+          {
+            "phase": "before_item",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\nCelebrate the holiday season with limited-edition Toffee Nut Coffee Capsules\nSip into Our new Christmas Flavours! Gringerbread Matcha Latte - Smooth, sweet & spiced!\nChristmas Drinks Offer! 10% Discount and FREE DELIVERY unlocked! *Min Order \u00a310\nTop Selling Items\nChristmas Beverages 10% Off\nThere's Joy in the Making\nHot Coffee\nIced Coffee\nHot/Iced Tea\nHot/Iced Chocolate\nCoffee Frappuccinos\nCream Frappuccinos\nProtein Beverages\nRefreshers\nBakery Breakfast\nBakery Cookies\nBakery Muffins\nCakes\nDonuts & Slices\nSandwiches & Bagels\nChilled Sandwiches & Wraps\nReady to Drink\nWholebean Coffee Core\nCapsules\nDo you have a food allergy?\nTop Selling Items\nA quick look at our top sellers chosen by you!\nWhite Mocha Latte\nEspresso with white chocolate flavoured sauce and steamed milk & topped with Whipped Cream. Please check the label for allergens. We cannot guarantee any of our delivered products are free of a particular allergen. For full allergen and nutritional info, please visit https://www.starbucks.co.uk/nutrition\n\u00a35.90\nCaramel Macchiato\n\u00a35.90\nCaramel Protein Latte\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\u00a35.40\nFive Cheese Toastie\n\u00a36.40\nJamon Iberico & Manchego Cheese Sandwich\nBocadillo jam\u00f3n ib\u00e9rico y queso manchego\n\u00a37.40\nRED VELVET MUFFIN\nA soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\n\u00a34.20\nChristmas Beverages 10% Off\n*Min Order \u00a310, Discount Automatically applies at checkout.\nGINGERBREAD LATTE 10% OFF\nDiscount Automatically applies at checkout. Espresso with Gingerbread syrup and steamed milk, topped with Gingerbread whipped cream",
+            "notices": []
+          },
+          {
+            "phase": "item_dialog",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\nCelebrate the holiday season with limited-edition Toffee Nut Coffee Capsules\nSip into Our new Christmas Flavours! Gringerbread Matcha Latte - Smooth, sweet & spiced!\nChristmas Drinks Offer! 10% Discount and FREE DELIVERY unlocked! *Min Order \u00a310\nTop Selling Items\nChristmas Beverages 10% Off\nThere's Joy in the Making\nHot Coffee\nIced Coffee\nHot/Iced Tea\nHot/Iced Chocolate\nCoffee Frappuccinos\nCream Frappuccinos\nProtein Beverages\nRefreshers\nBakery Breakfast\nBakery Cookies\nBakery Muffins\nCakes\nDonuts & Slices\nSandwiches & Bagels\nChilled Sandwiches & Wraps\nReady to Drink\nWholebean Coffee Core\nCapsules\nDo you have a food allergy?\nTop Selling Items\nA quick look at our top sellers chosen by you!\nWhite Mocha Latte\nEspresso with white chocolate flavoured sauce and steamed milk & topped with Whipped Cream. Please check the label for allergens. We cannot guarantee any of our delivered products are free of a particular allergen. For full allergen and nutritional info, please visit https://www.starbucks.co.uk/nutrition\n\u00a35.90\nCaramel Macchiato\n\u00a35.90\nCaramel Protein Latte\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\u00a35.40\nFive Cheese Toastie\n\u00a36.40\nJamon Iberico & Manchego Cheese Sandwich\nBocadillo jam\u00f3n ib\u00e9rico y queso manchego\n\u00a37.40\nRED VELVET MUFFIN\nA soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\n\u00a34.20\nChristmas Beverages 10% Off\n*Min Order \u00a310, Discount Automatically applies at checkout.\nGINGERBREAD LATTE 10% OFF\nDiscount Automatically applies at checkout. Espresso with Gingerbread syrup and steamed milk, topped with Gingerbread whipped cream",
+            "notices": [
+              {
+                "text": "Five Cheese Toastie\n1\nAdd to order\n\u00a36.40",
+                "buttons": [
+                  "",
+                  "",
+                  "",
+                  "Add to order\n\u00a36.40"
+                ],
+                "has_inputs": false
+              }
+            ]
+          },
+          {
+            "phase": "basket_added",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nFive Cheese Toastie\n\u00a36.40\n1\nSubtotal\n\u00a36.40\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a36.40\nAdd special instructions\nCheckout\nTry our soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\nCelebrate the holiday season with limited-edition Toffee Nut Coffee Capsules\nSip into Our new Christmas Flavours! Gringerbread Matcha Latte - Smooth, sweet & spiced!\nChristmas Drinks Offer! 10% Discount and FREE DELIVERY unlocked! *Min Order \u00a310\nTop Selling Items\nChristmas Beverages 10% Off\nThere's Joy in the Making\nHot Coffee\nIced Coffee\nHot/Iced Tea\nHot/Iced Chocolate\nCoffee Frappuccinos\nCream Frappuccinos\nProtein Beverages\nRefreshers\nBakery Breakfast\nBakery Cookies\nBakery Muffins\nCakes\nDonuts & Slices\nSandwiches & Bagels\nChilled Sandwiches & Wraps\nReady to Drink\nWholebean Coffee Core\nCapsules\nDo you have a food allergy?\nTop Selling Items\nA quick look at our top sellers chosen by you!\nWhite Mocha Latte\nEspresso with white chocolate flavoured sauce and steamed milk & topped with Whipped Cream. Please check the label for allergens. We cannot guarantee any of our delivered products are free of a particular allergen. For full allergen and nutritional info, please visit https://www.starbucks.co.uk/nutrition\n\u00a35.90\nCaramel Macchiato\n\u00a35.90\nCaramel Protein Latte\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\u00a35.40\n1\nFive Cheese Toastie\n\u00a36.40\nJamon Iberico & Manchego Cheese Sandwich\nBocadillo jam\u00f3n ib\u00e9rico y queso manchego\n\u00a37.40\nRED VELVET MUFFIN\nA soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\n\u00a34.20\nChristmas Beverages 10% Off\n*Min Order \u00a310, Discount Automatically applies at checkout.\nGINGERBREAD LATTE 10% OFF\nDiscount Automatically applies at",
+            "notices": []
+          }
+        ],
+        "item": "Five Cheese Toastie",
         "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
       }
     }
@@ -798,9 +876,9 @@
   ],
   "recovery_streak": 0,
   "last_result": "open",
-  "last_confirmed_at": "2026-12-09T19:48:52.476638+01:00",
+  "last_confirmed_at": "2026-12-09T19:50:52.477433+01:00",
   "last_sample_check": {
-    "at": "2026-12-09T19:48:52.476638+01:00",
+    "at": "2026-12-09T19:50:52.477433+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
