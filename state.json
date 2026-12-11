@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-11T21:29:24.461739+01:00",
+  "last_observed_at": "2026-12-11T21:31:24.463414+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -156,75 +156,6 @@
       }
     },
     {
-      "name": "Charlies Steakhouse",
-      "status": "open",
-      "notice": "",
-      "notice_transcript": [
-        {
-          "step": 0,
-          "notices": [
-            {
-              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
-              "buttons": [
-                "Accept all",
-                "Reject non-essential",
-                "Manage cookies",
-                ""
-              ],
-              "has_inputs": false
-            }
-          ],
-          "action": "Reject non-essential"
-        },
-        {
-          "step": 1,
-          "notices": []
-        },
-        {
-          "step": 0,
-          "notices": [],
-          "phase": "after_add"
-        }
-      ],
-      "unresolved_notice": false,
-      "order_button_after_notices": true,
-      "closure_notice_only": false,
-      "stale_closure_notice": false,
-      "basket_probe": {
-        "passed": true,
-        "steps": [
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nHand-crafted burgers, starting at just \u00a310.75, served with crispy chips for the perfect meal!\nTreat yourself to the Chef's Specials like Balti & King Prawn Puri starting at just \u00a313.45!\nTop Selling Items\nStarters\nSalads\nGarlic Breads\nClassic & Comfort\nSeafood\nSide Orders\nHand-crafted Burgers\nPastas & Stir Fry\nFrom the Grill\nPassage to India - Starters\nPassage to India - Chef's Specials\nPassage to India - Main Course\nPassage to India - Naan Breads\nPassage to India - Side Orders\nKids Meals\nDesserts\nSoft Drinks\nBeers & Ciders\nWines\nTop Selling Items\nA quick look at our top sellers chosen by you!\nTikka Masala\nA world famous dish. This smooth and creamy dish is a must try!\n\u00a313.45\nKorma\nA very creamy and mild dish topped with coconut\n\u00a313.45\nSpare Ribs\nA full rack of ribs, served with steakhouse chips, coleslaw, corn on the cob & Jack Daniels BBQ sauce\n\u00a317.95\nButter Chicken\nChicken cooked in butter & Indian spices sauce\n\u00a313.45\nChicken Pepper Brandy\nTender pieces of chicken breast cooked in a creamy crushed black pepper and brandy sauce.\n\u00a316.50\nCheesy Chicken Tikka\n\u00a39.95\nStarters\nLoaded Potato Skins\nstuffed with bacon and melted cheddar\n\u00a36.95\nPrawns Au Gratin\nA delicious starter of King Prawns cooked with fresh chilies, lime, garlic and red onion, gratinated with a mixture of Cheddar and Parmigiano cheese\n\u00a39.65\nPrawn Cocktail\n\u00a38.95\nGarlic Mushrooms\nBreaded mushrooms served with Ali Oli\n\u00a37.05\nVegetarian\nCharlie Hot & Spicy Buffalo Wings\n\u00a39.25\nHot\nMexican Nachos\nNachos topped with jalapeno peppers &amp; cheese, served with spicy tomato relish, sour cream, and guacamole on the side.\n\u00a39.15\nVegetarian\nThai Fishcakes\nTwo homemade fish cakes served with a sweet chilli sauce\n\u00a39.25\n",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nHand-crafted burgers, starting at just \u00a310.75, served with crispy chips for the perfect meal!\nTreat yourself to the Chef's Specials like Balti & King Prawn Puri starting at just \u00a313.45!\nTop Selling Items\nStarters\nSalads\nGarlic Breads\nClassic & Comfort\nSeafood\nSide Orders\nHand-crafted Burgers\nPastas & Stir Fry\nFrom the Grill\nPassage to India - Starters\nPassage to India - Chef's Specials\nPassage to India - Main Course\nPassage to India - Naan Breads\nPassage to India - Side Orders\nKids Meals\nDesserts\nSoft Drinks\nBeers & Ciders\nWines\nTop Selling Items\nA quick look at our top sellers chosen by you!\nTikka Masala\nA world famous dish. This smooth and creamy dish is a must try!\n\u00a313.45\nKorma\nA very creamy and mild dish topped with coconut\n\u00a313.45\nSpare Ribs\nA full rack of ribs, served with steakhouse chips, coleslaw, corn on the cob & Jack Daniels BBQ sauce\n\u00a317.95\nButter Chicken\nChicken cooked in butter & Indian spices sauce\n\u00a313.45\nChicken Pepper Brandy\nTender pieces of chicken breast cooked in a creamy crushed black pepper and brandy sauce.\n\u00a316.50\nCheesy Chicken Tikka\n\u00a39.95\nStarters\nLoaded Potato Skins\nstuffed with bacon and melted cheddar\n\u00a36.95\nPrawns Au Gratin\nA delicious starter of King Prawns cooked with fresh chilies, lime, garlic and red onion, gratinated with a mixture of Cheddar and Parmigiano cheese\n\u00a39.65\nPrawn Cocktail\n\u00a38.95\nGarlic Mushrooms\nBreaded mushrooms served with Ali Oli\n\u00a37.05\nVegetarian\nCharlie Hot & Spicy Buffalo Wings\n\u00a39.25\nHot\nMexican Nachos\nNachos topped with jalapeno peppers &amp; cheese, served with spicy tomato relish, sour cream, and guacamole on the side.\n\u00a39.15\nVegetarian\nThai Fishcakes\nTwo homemade fish cakes served with a sweet chilli sauce\n\u00a39.25\n",
-            "notices": [
-              {
-                "text": "Pepsi Max\n1\nAdd to order\n\u00a32.15",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a32.15"
-                ],
-                "has_inputs": false
-              }
-            ]
-          },
-          {
-            "phase": "basket_added",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nPepsi Max\n\u00a32.15\n1\nSubtotal\n\u00a32.15\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a35.44\nAdd special instructions\nCheckout\nHand-crafted burgers, starting at just \u00a310.75, served with crispy chips for the perfect meal!\nTreat yourself to the Chef's Specials like Balti & King Prawn Puri starting at just \u00a313.45!\nTop Selling Items\nStarters\nSalads\nGarlic Breads\nClassic & Comfort\nSeafood\nSide Orders\nHand-crafted Burgers\nPastas & Stir Fry\nFrom the Grill\nPassage to India - Starters\nPassage to India - Chef's Specials\nPassage to India - Main Course\nPassage to India - Naan Breads\nPassage to India - Side Orders\nKids Meals\nDesserts\nSoft Drinks\nBeers & Ciders\nWines\nTop Selling Items\nA quick look at our top sellers chosen by you!\nTikka Masala\nA world famous dish. This smooth and creamy dish is a must try!\n\u00a313.45\nKorma\nA very creamy and mild dish topped with coconut\n\u00a313.45\nSpare Ribs\nA full rack of ribs, served with steakhouse chips, coleslaw, corn on the cob & Jack Daniels BBQ sauce\n\u00a317.95\nButter Chicken\nChicken cooked in butter & Indian spices sauce\n\u00a313.45\nChicken Pepper Brandy\nTender pieces of chicken breast cooked in a creamy crushed black pepper and brandy sauce.\n\u00a316.50\nCheesy Chicken Tikka\n\u00a39.95\nStarters\nLoaded Potato Skins\nstuffed with bacon and melted cheddar\n\u00a36.95\nPrawns Au Gratin\nA delicious starter of King Prawns cooked with fresh chilies, lime, garlic and red onion, gratinated with a mixture of Cheddar and Parmigiano cheese\n\u00a39.65\nPrawn Cocktail\n\u00a38.95\nGarlic Mushrooms\nBreaded mushrooms served with Ali Oli\n\u00a37.05\nVegetarian\nCharlie Hot & Spicy Buffalo Wings\n\u00a39.25\nHot\nMexican Nachos\nNachos topped with jalapeno peppers &amp; cheese, served with spicy tomato relish, sour cream, and guacamole on the ",
-            "notices": []
-          }
-        ],
-        "item": "Pepsi Max",
-        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
-      }
-    },
-    {
       "name": "El Kasbah",
       "status": "open",
       "notice": "",
@@ -290,6 +221,75 @@
           }
         ],
         "item": "Coca Cola",
+        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
+      }
+    },
+    {
+      "name": "Candy Castle",
+      "status": "open",
+      "notice": "",
+      "notice_transcript": [
+        {
+          "step": 0,
+          "notices": [
+            {
+              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
+              "buttons": [
+                "Accept all",
+                "Reject non-essential",
+                "Manage cookies",
+                ""
+              ],
+              "has_inputs": false
+            }
+          ],
+          "action": "Reject non-essential"
+        },
+        {
+          "step": 1,
+          "notices": []
+        },
+        {
+          "step": 0,
+          "notices": [],
+          "phase": "after_add"
+        }
+      ],
+      "unresolved_notice": false,
+      "order_button_after_notices": true,
+      "closure_notice_only": false,
+      "stale_closure_notice": false,
+      "basket_probe": {
+        "passed": true,
+        "steps": [
+          {
+            "phase": "before_item",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nOne scoop of smooth, creamy Gelato, the perfect sweet treat any time only from \u00a33.95!\nOur highest quality collection of Italian Gelato, 4 scoops of your choice for \u00a39.95!\nTop Selling Items\nWinter Selection\nDubai Chocolates\nFreeze-Dried Candy\nOne Sweet Wonders\nThe Castle Mix\nCastle Products\nEnchanted Elixirs\nTop Selling Items\nA quick look at our top sellers chosen by you!\nKingdom Favourites (300g)\nFive of our most loved gummies in one bag. Giant snakes, giant dolphins, giant fried eggs, giant grapes and friendship rings come together to create the ultimate fruity, chewy sweet mix. A true Candy Castle favourite. Contents may vary subject to stock availability.\n\u00a39.90\nHard liquorice Sticks\nHard liquorice sticks for a proper classic chew. Each pack includes 6 traditional black liquorice sticks.\n\u00a34.99\nVegetarian\nWinter Selection\nHot Chocolate\n\u00a33.90\nDubai Chocolates\nBol\u00e7i Dubai Dark Chocolate Bar\nEnjoy the Bol\u00e7i Dubai Dark Chocolate bar, imported from Turkey. This 100-gram bar blends rich dark chocolate with a pistachio and kadayif filling, giving a bold flavour with a crisp bite.\n\u00a38.99\nFreeze-Dried Candy\nCandy Castle Freeze Dried Watermelon Millions (100g)\nLimited edition! Freeze-dried Watermelon Millions, crunchy and bursting with flavour\n\u00a35.99\nGluten FreeVeganVegetarian\nFreeze Dried Milk Chocolate Strawberries\n\u00a34.49\nFreeze Dried Dark Chocolate Strawberries\n\u00a34.49\nFreeze Dried White Chocolate Strawberries\n\u00a34.49\nOne Sweet Wonders\nFor when one sweet is all you need. Choose your favourite and the amount that suits you\nAnglo Bubbly\nClassic pink chewing gum discs with a nostalgic sweet flavour. Smooth and long-lasting for a satisfying chew.\n\u00a34.75\nVampire Teeth\nStrawberry flavo",
+            "notices": []
+          },
+          {
+            "phase": "item_dialog",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nOne scoop of smooth, creamy Gelato, the perfect sweet treat any time only from \u00a33.95!\nOur highest quality collection of Italian Gelato, 4 scoops of your choice for \u00a39.95!\nTop Selling Items\nWinter Selection\nDubai Chocolates\nFreeze-Dried Candy\nOne Sweet Wonders\nThe Castle Mix\nCastle Products\nEnchanted Elixirs\nTop Selling Items\nA quick look at our top sellers chosen by you!\nKingdom Favourites (300g)\nFive of our most loved gummies in one bag. Giant snakes, giant dolphins, giant fried eggs, giant grapes and friendship rings come together to create the ultimate fruity, chewy sweet mix. A true Candy Castle favourite. Contents may vary subject to stock availability.\n\u00a39.90\nHard liquorice Sticks\nHard liquorice sticks for a proper classic chew. Each pack includes 6 traditional black liquorice sticks.\n\u00a34.99\nVegetarian\nWinter Selection\nHot Chocolate\n\u00a33.90\nDubai Chocolates\nBol\u00e7i Dubai Dark Chocolate Bar\nEnjoy the Bol\u00e7i Dubai Dark Chocolate bar, imported from Turkey. This 100-gram bar blends rich dark chocolate with a pistachio and kadayif filling, giving a bold flavour with a crisp bite.\n\u00a38.99\nFreeze-Dried Candy\nCandy Castle Freeze Dried Watermelon Millions (100g)\nLimited edition! Freeze-dried Watermelon Millions, crunchy and bursting with flavour\n\u00a35.99\nGluten FreeVeganVegetarian\nFreeze Dried Milk Chocolate Strawberries\n\u00a34.49\nFreeze Dried Dark Chocolate Strawberries\n\u00a34.49\nFreeze Dried White Chocolate Strawberries\n\u00a34.49\nOne Sweet Wonders\nFor when one sweet is all you need. Choose your favourite and the amount that suits you\nAnglo Bubbly\nClassic pink chewing gum discs with a nostalgic sweet flavour. Smooth and long-lasting for a satisfying chew.\n\u00a34.75\nVampire Teeth\nStrawberry flavo",
+            "notices": [
+              {
+                "text": "Kingdom Favourites (300g)\n\nFive of our most loved gummies in one bag. Giant snakes, giant dolphins, giant fried eggs, giant grapes and friendship rings come together to create the ultimate fruity, chewy sweet mix. A true Candy Castle favourite. Contents may vary subject to stock availability.\n\n1\nAdd to order\n\u00a39.90",
+                "buttons": [
+                  "",
+                  "",
+                  "",
+                  "Add to order\n\u00a39.90"
+                ],
+                "has_inputs": false
+              }
+            ]
+          },
+          {
+            "phase": "basket_added",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nKingdom Favourites (300g)\n\u00a39.90\n1\nSubtotal\n\u00a39.90\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a313.19\nAdd special instructions\nCheckout\nOne scoop of smooth, creamy Gelato, the perfect sweet treat any time only from \u00a33.95!\nOur highest quality collection of Italian Gelato, 4 scoops of your choice for \u00a39.95!\nTop Selling Items\nWinter Selection\nDubai Chocolates\nFreeze-Dried Candy\nOne Sweet Wonders\nThe Castle Mix\nCastle Products\nEnchanted Elixirs\nTop Selling Items\nA quick look at our top sellers chosen by you!\n1\nKingdom Favourites (300g)\nFive of our most loved gummies in one bag. Giant snakes, giant dolphins, giant fried eggs, giant grapes and friendship rings come together to create the ultimate fruity, chewy sweet mix. A true Candy Castle favourite. Contents may vary subject to stock availability.\n\u00a39.90\nHard liquorice Sticks\nHard liquorice sticks for a proper classic chew. Each pack includes 6 traditional black liquorice sticks.\n\u00a34.99\nVegetarian\nWinter Selection\nHot Chocolate\n\u00a33.90\nDubai Chocolates\nBol\u00e7i Dubai Dark Chocolate Bar\nEnjoy the Bol\u00e7i Dubai Dark Chocolate bar, imported from Turkey. This 100-gram bar blends rich dark chocolate with a pistachio and kadayif filling, giving a bold flavour with a crisp bite.\n\u00a38.99\nFreeze-Dried Candy\nCandy Castle Freeze Dried Watermelon Millions (100g)\nLimited edition! Freeze-dried Watermelon Millions, crunchy and bursting with flavour\n\u00a35.99\nGluten FreeVeganVegetarian\nFreeze Dried Milk Chocolate Strawberries\n\u00a34.49\nFreeze Dried Dark Chocolate Strawberries\n\u00a34.49\nFreeze Dried White Chocolate Strawberries\n\u00a34.49\nOne Sweet Wonders\nFor when one sweet is all you need. Choose your favourite and the amount that suits you\nAnglo Bubbly\nClassic pink chewing gum d",
+            "notices": []
+          }
+        ],
+        "item": "Kingdom Favourites (300g)",
         "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
       }
     }
@@ -798,9 +798,9 @@
   ],
   "recovery_streak": 0,
   "last_result": "open",
-  "last_confirmed_at": "2026-12-11T21:29:24.461739+01:00",
+  "last_confirmed_at": "2026-12-11T21:31:24.463414+01:00",
   "last_sample_check": {
-    "at": "2026-12-11T21:29:24.461739+01:00",
+    "at": "2026-12-11T21:31:24.463414+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
