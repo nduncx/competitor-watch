@@ -126,11 +126,6 @@
   ],
   "notification_receipts": [
     {
-      "id": "2026-12-07T19:40:59.689093+01:00:closed",
-      "subject": "Hungry Monkey is STILL not taking orders (19:40)",
-      "delivered_at": "2026-12-07T19:41:35.762110+01:00"
-    },
-    {
       "id": "2026-12-07T19:42:59.689519+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (19:42)",
       "delivered_at": "2026-12-07T19:43:36.473652+01:00"
@@ -624,14 +619,38 @@
       "id": "2026-12-11T20:25:24.459121+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (20:25)",
       "delivered_at": "2026-12-11T20:26:00.173039+01:00"
+    },
+    {
+      "id": "monitor:2026-12-11T20:27:24.413921+01:00:failed",
+      "subject": "Competitor Watch: monitoring problem",
+      "delivered_at": "2026-12-11T20:28:16.918518+01:00"
     }
   ],
   "recovery_streak": 0,
   "last_result": "closed",
   "last_confirmed_at": "2026-12-11T20:25:24.459121+01:00",
   "last_sample_check": {
-    "at": "2026-12-11T20:25:24.459121+01:00",
-    "eligible": true
+    "at": "2026-12-11T20:27:24.468056+01:00",
+    "eligible": false,
+    "exclusions_confirmed": false,
+    "venues": [
+      {
+        "name": "Essaouira",
+        "status": "closed"
+      },
+      {
+        "name": "OAKBERRY",
+        "status": "closed"
+      },
+      {
+        "name": "The Star Bar",
+        "status": "unknown"
+      },
+      {
+        "name": "Ramsons Watergardens",
+        "status": "open"
+      }
+    ]
   },
   "pending_ops_notifications": [],
   "ops_notification_receipts": [
