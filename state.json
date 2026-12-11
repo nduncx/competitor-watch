@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-11T15:22:48.387523+01:00",
+  "last_observed_at": "2026-12-11T15:24:48.387867+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -157,7 +157,7 @@
     },
     {
       "name": "Jumpers Wheel",
-      "status": "open",
+      "status": "unknown",
       "notice": "",
       "notice_transcript": [
         {
@@ -179,50 +179,13 @@
         {
           "step": 1,
           "notices": []
-        },
-        {
-          "step": 0,
-          "notices": [],
-          "phase": "after_add"
         }
       ],
       "unresolved_notice": false,
       "order_button_after_notices": true,
       "closure_notice_only": false,
       "stale_closure_notice": false,
-      "basket_probe": {
-        "passed": true,
-        "steps": [
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTreat yourself for less - Specials of the Week from only \u00a35! Tasty meals, tiny prices!\nSavor the oceans finest - Ling, Grilled Tuna & King Prawns only from \u00a37!\nTop Selling Items\nSpecial of the Week\nCroquet\nSalads\nSeafood\nMains\nSauce\nSide Dishes\nDessert\nDrinks\nBeers & Ciders\nTop Selling Items\nA quick look at our top sellers chosen by you!\nPeppered Steak with Chips\nTernera a la Pimienta con Patatas Fritas\n\u00a36.50\nSquid\nCalamares\n\u00a39.00\nMini Bread Roll with Pork Loin\nMontadito de Lomo\n\u00a31.80\nLing\nRosada\n\u00a37.00\nSerranito\nSerranito\n\u00a33.20\nSpecial of the Week\nGuiso de jibia con Patatas\n\u00a35.00\nStews of the Week\nGuisos de la Semana\n\u00a36.00\nPargo a la espada\n\u00a39.00\nCroquet\nCroquetas Cochinillo\n\u00a34.00\nCroquetas Rabo De Torro\n\u00a34.00\nCroquetas de Jam\u00f3n\n\u00a34.00\nCroquetas Setas\n\u00a34.00\nSalads\nBread Rolls with Butter\nPan y Mantequilla\n\u00a30.80\nOlives\nAceitunas\n\u00a33.50\nMixed Salad\nEnsalada Mixta\n\u00a34.50\nTomato Salad\nTomate Alinado\n\u00a33.00\nFried Green Peppers\nPimientos Fritos\n\u00a33.00\nRussian Salad\nEnsaladilla Rusa\n\u00a34.50\nOctopus Salad\nEnsaladilla de Pulpo\n\u00a37.50\nGrilled Asparagus\nEsparragos a la Plancha\nOut of stock\nGrilled Vegetables\nVerduras a la Plancha\n\u00a33.50\nSeafood\nDeep Fried Anchovies\nBoquerones\n\u00a36.50\nAnchovies in Vinegar\nBoquerones en Vinagre\n\u00a36.50\nStuffed Anchovies\nBoquerones Rellenos\n\u00a36.50\nAnchovies in Lemon\nBoquerones al Limon\n\u00a36.50\nGrilled Sardines\nSardinas a la Plancha\n\u00a36.50\nLing\nRosada\n\u00a37.00\nSwordfish\nPez Espada\n\u00a37.00\nGrilled Tuna\nAtun a la Plancha\n\u00a37.00\nRed Mullet\nSalmonete\n\u00a37.00\nBaby Squid\nPuntillitas\n\u00a39.00\nFish Fillet in Brandy Sauce\nPescado al Co\u00f1ac\n\u00a37.00\nBattered Fish\nPescado Rebozado\n\u00a37.00\nSquid\nCalamares\n\u00a39.00\nBaby Cuttlefish\nChocos (Plancha o frito)\n\u00a37.00\nClams\nAlmejas\n\u00a37.00\nVenus Clams\nCon",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTreat yourself for less - Specials of the Week from only \u00a35! Tasty meals, tiny prices!\nSavor the oceans finest - Ling, Grilled Tuna & King Prawns only from \u00a37!\nTop Selling Items\nSpecial of the Week\nCroquet\nSalads\nSeafood\nMains\nSauce\nSide Dishes\nDessert\nDrinks\nBeers & Ciders\nTop Selling Items\nA quick look at our top sellers chosen by you!\nPeppered Steak with Chips\nTernera a la Pimienta con Patatas Fritas\n\u00a36.50\nSquid\nCalamares\n\u00a39.00\nMini Bread Roll with Pork Loin\nMontadito de Lomo\n\u00a31.80\nLing\nRosada\n\u00a37.00\nSerranito\nSerranito\n\u00a33.20\nSpecial of the Week\nGuiso de jibia con Patatas\n\u00a35.00\nStews of the Week\nGuisos de la Semana\n\u00a36.00\nPargo a la espada\n\u00a39.00\nCroquet\nCroquetas Cochinillo\n\u00a34.00\nCroquetas Rabo De Torro\n\u00a34.00\nCroquetas de Jam\u00f3n\n\u00a34.00\nCroquetas Setas\n\u00a34.00\nSalads\nBread Rolls with Butter\nPan y Mantequilla\n\u00a30.80\nOlives\nAceitunas\n\u00a33.50\nMixed Salad\nEnsalada Mixta\n\u00a34.50\nTomato Salad\nTomate Alinado\n\u00a33.00\nFried Green Peppers\nPimientos Fritos\n\u00a33.00\nRussian Salad\nEnsaladilla Rusa\n\u00a34.50\nOctopus Salad\nEnsaladilla de Pulpo\n\u00a37.50\nGrilled Asparagus\nEsparragos a la Plancha\nOut of stock\nGrilled Vegetables\nVerduras a la Plancha\n\u00a33.50\nSeafood\nDeep Fried Anchovies\nBoquerones\n\u00a36.50\nAnchovies in Vinegar\nBoquerones en Vinagre\n\u00a36.50\nStuffed Anchovies\nBoquerones Rellenos\n\u00a36.50\nAnchovies in Lemon\nBoquerones al Limon\n\u00a36.50\nGrilled Sardines\nSardinas a la Plancha\n\u00a36.50\nLing\nRosada\n\u00a37.00\nSwordfish\nPez Espada\n\u00a37.00\nGrilled Tuna\nAtun a la Plancha\n\u00a37.00\nRed Mullet\nSalmonete\n\u00a37.00\nBaby Squid\nPuntillitas\n\u00a39.00\nFish Fillet in Brandy Sauce\nPescado al Co\u00f1ac\n\u00a37.00\nBattered Fish\nPescado Rebozado\n\u00a37.00\nSquid\nCalamares\n\u00a39.00\nBaby Cuttlefish\nChocos (Plancha o frito)\n\u00a37.00\nClams\nAlmejas\n\u00a37.00\nVenus Clams\nCon",
-            "notices": [
-              {
-                "text": "Coke\n\nSmall Bottle\n\n1\nAdd to order\n\u00a32.00",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a32.00"
-                ],
-                "has_inputs": false
-              }
-            ]
-          },
-          {
-            "phase": "basket_added",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nCoke\n\u00a32.00\n1\nSubtotal\n\u00a32.00\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a35.29\nAdd special instructions\nCheckout\nTreat yourself for less - Specials of the Week from only \u00a35! Tasty meals, tiny prices!\nSavor the oceans finest - Ling, Grilled Tuna & King Prawns only from \u00a37!\nTop Selling Items\nSpecial of the Week\nCroquet\nSalads\nSeafood\nMains\nSauce\nSide Dishes\nDessert\nDrinks\nBeers & Ciders\nTop Selling Items\nA quick look at our top sellers chosen by you!\nPeppered Steak with Chips\nTernera a la Pimienta con Patatas Fritas\n\u00a36.50\nSquid\nCalamares\n\u00a39.00\nMini Bread Roll with Pork Loin\nMontadito de Lomo\n\u00a31.80\nLing\nRosada\n\u00a37.00\nSerranito\nSerranito\n\u00a33.20\nSpecial of the Week\nGuiso de jibia con Patatas\n\u00a35.00\nStews of the Week\nGuisos de la Semana\n\u00a36.00\nPargo a la espada\n\u00a39.00\nCroquet\nCroquetas Cochinillo\n\u00a34.00\nCroquetas Rabo De Torro\n\u00a34.00\nCroquetas de Jam\u00f3n\n\u00a34.00\nCroquetas Setas\n\u00a34.00\nSalads\nBread Rolls with Butter\nPan y Mantequilla\n\u00a30.80\nOlives\nAceitunas\n\u00a33.50\nMixed Salad\nEnsalada Mixta\n\u00a34.50\nTomato Salad\nTomate Alinado\n\u00a33.00\nFried Green Peppers\nPimientos Fritos\n\u00a33.00\nRussian Salad\nEnsaladilla Rusa\n\u00a34.50\nOctopus Salad\nEnsaladilla de Pulpo\n\u00a37.50\nGrilled Asparagus\nEsparragos a la Plancha\nOut of stock\nGrilled Vegetables\nVerduras a la Plancha\n\u00a33.50\nSeafood\nDeep Fried Anchovies\nBoquerones\n\u00a36.50\nAnchovies in Vinegar\nBoquerones en Vinagre\n\u00a36.50\nStuffed Anchovies\nBoquerones Rellenos\n\u00a36.50\nAnchovies in Lemon\nBoquerones al Limon\n\u00a36.50\nGrilled Sardines\nSardinas a la Plancha\n\u00a36.50\nLing\nRosada\n\u00a37.00\nSwordfish\nPez Espada\n\u00a37.00\nGrilled Tuna\nAtun a la Plancha\n\u00a37.00\nRed Mullet\nSalmonete\n\u00a37.00\nBaby Squid\nPuntillitas\n\u00a39.00\nFish Fillet in Brandy Sauce\nPescado al Co\u00f1ac\n\u00a37.00\nBattered Fish\nPescado Rebozado\n\u00a37.00\nSquid\nCa",
-            "notices": []
-          }
-        ],
-        "item": "Coke",
-        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
-      }
+      "basket_probe": {}
     },
     {
       "name": "Poptata Chicken",
@@ -290,6 +253,75 @@
           }
         ],
         "item": "Coke",
+        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
+      }
+    },
+    {
+      "name": "Rock Piri Piri Chicken",
+      "status": "open",
+      "notice": "",
+      "notice_transcript": [
+        {
+          "step": 0,
+          "notices": [
+            {
+              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
+              "buttons": [
+                "Accept all",
+                "Reject non-essential",
+                "Manage cookies",
+                ""
+              ],
+              "has_inputs": false
+            }
+          ],
+          "action": "Reject non-essential"
+        },
+        {
+          "step": 1,
+          "notices": []
+        },
+        {
+          "step": 0,
+          "notices": [],
+          "phase": "after_add"
+        }
+      ],
+      "unresolved_notice": false,
+      "order_button_after_notices": true,
+      "closure_notice_only": false,
+      "stale_closure_notice": false,
+      "basket_probe": {
+        "passed": true,
+        "steps": [
+          {
+            "phase": "before_item",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nRock Piri Piri Chicken\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nEnjoy our Solo Piri Piri Meal for just \u00a312.50! Half juicy Piri Piri chicken + side & drink!\nFeast with the family! 2 Piri Piri chicken, large chips, rice, salad & 4 drink only for \u00a349.95!\nTop Selling Items\nMeal Deals!\nWednesday Specials!\nOur Famous Portuguese Piri Piri Chicken\nPiri Piri Roll\nSides\nSauces\nSalads\nHot Drinks\nMilkshakes\nJuices\nSoft Drinks\nWines\nBeers\nTop Selling Items\nA quick look at our top sellers chosen by you!\nRussian Salad (Medium)\n\u00a34.50\nPepper & Onion Salad (Medium)\n\u00a34.50\nLarge Chips\n\u00a35.40\nMedium Salad\n\u00a33.70\nLarge Tub Piri Piri Sauce\n\u00a31.50\nMeal Deals!\nAvailable on Monday-Tuesday & Thursday-Friday\nSolo Piri Piri Meal\n1/2 Chicken Piri Piri + Chips, Rice or Mixed Salad + 1 Drink (Can)\n\u00a312.50\nPiri Piri Feast for 2\nWhole Chicken Piri Piri + Large Chips + Large Mixed Salad + 2 Drinks (Cans)\n\u00a327.95\nFamily Piri Piri Feast\n2 Whole Chicken Piri Piri + Large Chips + Large Rice + Large Mixed Salad + 4 Drinks (Cans)\n\u00a349.95\nWednesday Specials!\nWe also serve our Paella de Secreto every Wednesday. Order from The Little Trucker on the app.\nPaella de Secreto\nSecreto Pork Paella - cooked with vegetables and mushrooms. The recipe? Well thats a secret! Choose your Size\n\u00a35.50\nOur Famous Portuguese Piri Piri Chicken\nAvailable after 12.00pm. Available to Pre-Order. Available on Monday-Tuesday & Thursday-Friday\nPiri Piri Whole Chicken + Side\nAvailable after 12pm Portuguese Style BBQ Piri Piri Rotisserie Chicken Pollo a la Brasa\n\u00a318.50\nPiri Piri Half Chicken + Side\nAvailable after 12pm Portuguese Style BBQ Piri Piri Rotisserie Chicken Pollo a la Brasa\n\u00a310.80\nPiri Piri Whole Chicken\nAvailable after 12pm Portuguese Style BBQ Piri Piri Rotisserie Chicke",
+            "notices": []
+          },
+          {
+            "phase": "item_dialog",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nRock Piri Piri Chicken\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nEnjoy our Solo Piri Piri Meal for just \u00a312.50! Half juicy Piri Piri chicken + side & drink!\nFeast with the family! 2 Piri Piri chicken, large chips, rice, salad & 4 drink only for \u00a349.95!\nTop Selling Items\nMeal Deals!\nWednesday Specials!\nOur Famous Portuguese Piri Piri Chicken\nPiri Piri Roll\nSides\nSauces\nSalads\nHot Drinks\nMilkshakes\nJuices\nSoft Drinks\nWines\nBeers\nTop Selling Items\nA quick look at our top sellers chosen by you!\nRussian Salad (Medium)\n\u00a34.50\nPepper & Onion Salad (Medium)\n\u00a34.50\nLarge Chips\n\u00a35.40\nMedium Salad\n\u00a33.70\nLarge Tub Piri Piri Sauce\n\u00a31.50\nMeal Deals!\nAvailable on Monday-Tuesday & Thursday-Friday\nSolo Piri Piri Meal\n1/2 Chicken Piri Piri + Chips, Rice or Mixed Salad + 1 Drink (Can)\n\u00a312.50\nPiri Piri Feast for 2\nWhole Chicken Piri Piri + Large Chips + Large Mixed Salad + 2 Drinks (Cans)\n\u00a327.95\nFamily Piri Piri Feast\n2 Whole Chicken Piri Piri + Large Chips + Large Rice + Large Mixed Salad + 4 Drinks (Cans)\n\u00a349.95\nWednesday Specials!\nWe also serve our Paella de Secreto every Wednesday. Order from The Little Trucker on the app.\nPaella de Secreto\nSecreto Pork Paella - cooked with vegetables and mushrooms. The recipe? Well thats a secret! Choose your Size\n\u00a35.50\nOur Famous Portuguese Piri Piri Chicken\nAvailable after 12.00pm. Available to Pre-Order. Available on Monday-Tuesday & Thursday-Friday\nPiri Piri Whole Chicken + Side\nAvailable after 12pm Portuguese Style BBQ Piri Piri Rotisserie Chicken Pollo a la Brasa\n\u00a318.50\nPiri Piri Half Chicken + Side\nAvailable after 12pm Portuguese Style BBQ Piri Piri Rotisserie Chicken Pollo a la Brasa\n\u00a310.80\nPiri Piri Whole Chicken\nAvailable after 12pm Portuguese Style BBQ Piri Piri Rotisserie Chicke",
+            "notices": [
+              {
+                "text": "Small Chips\n1\nAdd to order\n\u00a33.75",
+                "buttons": [
+                  "",
+                  "",
+                  "",
+                  "Add to order\n\u00a33.75"
+                ],
+                "has_inputs": false
+              }
+            ]
+          },
+          {
+            "phase": "basket_added",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nRock Piri Piri Chicken\nBasket\nCollection or Delivery\nYour order\nSmall Chips\n\u00a33.75\n1\nSubtotal\n\u00a33.75\nDelivery\n\u00a33.29\nTotal\n\u00a37.04\nAdd special instructions\nCheckout\nEnjoy our Solo Piri Piri Meal for just \u00a312.50! Half juicy Piri Piri chicken + side & drink!\nFeast with the family! 2 Piri Piri chicken, large chips, rice, salad & 4 drink only for \u00a349.95!\nTop Selling Items\nMeal Deals!\nWednesday Specials!\nOur Famous Portuguese Piri Piri Chicken\nPiri Piri Roll\nSides\nSauces\nSalads\nHot Drinks\nMilkshakes\nJuices\nSoft Drinks\nWines\nBeers\nTop Selling Items\nA quick look at our top sellers chosen by you!\nRussian Salad (Medium)\n\u00a34.50\nPepper & Onion Salad (Medium)\n\u00a34.50\nLarge Chips\n\u00a35.40\nMedium Salad\n\u00a33.70\nLarge Tub Piri Piri Sauce\n\u00a31.50\nMeal Deals!\nAvailable on Monday-Tuesday & Thursday-Friday\nSolo Piri Piri Meal\n1/2 Chicken Piri Piri + Chips, Rice or Mixed Salad + 1 Drink (Can)\n\u00a312.50\nPiri Piri Feast for 2\nWhole Chicken Piri Piri + Large Chips + Large Mixed Salad + 2 Drinks (Cans)\n\u00a327.95\nFamily Piri Piri Feast\n2 Whole Chicken Piri Piri + Large Chips + Large Rice + Large Mixed Salad + 4 Drinks (Cans)\n\u00a349.95\nWednesday Specials!\nWe also serve our Paella de Secreto every Wednesday. Order from The Little Trucker on the app.\nPaella de Secreto\nSecreto Pork Paella - cooked with vegetables and mushrooms. The recipe? Well thats a secret! Choose your Size\n\u00a35.50\nOur Famous Portuguese Piri Piri Chicken\nAvailable after 12.00pm. Available to Pre-Order. Available on Monday-Tuesday & Thursday-Friday\nPiri Piri Whole Chicken + Side\nAvailable after 12pm Portuguese Style BBQ Piri Piri Rotisserie Chicken Pollo a la Brasa\n\u00a318.50\nPiri Piri Half Chicken + Side\nAvailable after 12pm Portuguese Style BBQ Piri Piri Rotisserie Chicken Pollo a la Brasa\n\u00a310.80\nPiri Piri Whole Chicke",
+            "notices": []
+          }
+        ],
+        "item": "Small Chips",
         "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
       }
     }
@@ -798,9 +830,9 @@
   ],
   "recovery_streak": 0,
   "last_result": "open",
-  "last_confirmed_at": "2026-12-11T15:22:48.387523+01:00",
+  "last_confirmed_at": "2026-12-11T15:24:48.387867+01:00",
   "last_sample_check": {
-    "at": "2026-12-11T15:22:48.387523+01:00",
+    "at": "2026-12-11T15:24:48.387867+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
