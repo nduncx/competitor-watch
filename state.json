@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-12T16:54:41.965569+01:00",
+  "last_observed_at": "2026-12-12T16:56:41.967531+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -182,6 +182,40 @@
     },
     {
       "name": "Hotel Chocolat",
+      "status": "unknown",
+      "notice": "",
+      "notice_transcript": [
+        {
+          "step": 0,
+          "notices": [
+            {
+              "text": "Christmas Stocking Filler Offer! FREE DELIVERY until 24th December\nOK",
+              "buttons": [
+                "OK"
+              ],
+              "has_inputs": false
+            },
+            {
+              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
+              "buttons": [
+                "Accept all",
+                "Reject non-essential",
+                "Manage cookies",
+                ""
+              ],
+              "has_inputs": false
+            }
+          ]
+        }
+      ],
+      "unresolved_notice": true,
+      "order_button_after_notices": false,
+      "closure_notice_only": false,
+      "stale_closure_notice": false,
+      "basket_probe": {}
+    },
+    {
+      "name": "Gela Ti Amo",
       "status": "open",
       "notice": "",
       "notice_transcript": [
@@ -220,20 +254,20 @@
         "steps": [
           {
             "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nDiscover our New Chocolate Boxes! Patisserie Dreamer Chocolate Box 27-Piece & more for \u00a334!\nCan you get a more classic pairing? Strawberry & Cream Puddles for \u00a37.95!\nCelebrate the sweet side of Halloween with our frighteningly flavoursome chocolates from \u00a35.45!\nChristmas Stocking Filler Offer! FREE DELIVERY until 24th December\nCHRISTMAS\nNEW CHOCOLATE BOXES\nNEW VELVETISER!!!\nSPECIALITIES - GIFTS\nGIFT BAGS\nSELECTORS\nBATONS\nALCOHOL\nENROBED FRUIT\nSPECIALS FOR KIDS\nRIBBON BAGS\nGIFT CARDS\nDRINKING CHOCOLATE\nCHRISTMAS\nCHRISTMAS\nMilk Santa Lick\nHow many sleeps? As excitement builds, treat them to a milk chocolate Santa lolly. The perfect treat for those who love the moreishness of milk chocolate. Dont worry if you dont think youve made it onto Santas nice list this year - we wont tell if you let yourself have a little nibble on our Milk Santa! He may be on the smaller side, but our Milk Santa Lick is big in cocoa flavour. Mainstream milk chocolate can contain as little as 20% cocoa. We double that starting point in our house grade so that we can keep the cocoa content high, allowing you (or them) to enjoy the nuanced notes of the cocoa bean. Anything lower and you risk losing the more delicate levels of cocoa flavour.\n\u00a32.95\nSanta Tiddly Pot\nDinky drops of milk chocolate in a resealable pot.\n\u00a32.95\nPenguin Tiddly Pot\n\u00a32.95\nPosse of Penguins | Milk Chocolate\nFour snug little penguins all wrapped up in 40% milk chocolate.\n\u00a313.95\nJolly Penguin\n\u00a39.95\nChristmas Cookies Luxe\n\u00a313.95\nChristmas Classic Chocolate Box 6-Piece\nA little way to say Merry Christmas. Presented ready to gift and made with authentic ingredients, this selection of our best-loved festive chocolates will raise a ",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nEnjoy our Italian gelato, made fresh daily with the finest locally sourced ingredients only for \u00a35!\nSip on pure indulgence! Try our creamy milkshakes in Cookie, Kinder Bueno and more only for \u00a36!\nTop Selling Items\nSummer Beach Box\nMix & Match\nPanetonne\nFresh Authentic Italian Gelato\nMilkshakes\nExtras\nIced Coffee\nGranitas\nDrinks\nTop Selling Items\nA quick look at our top sellers chosen by you!\nAero Mint\nAuthentic Italian Gelato made fresh daily using the best locally sourced natural ingredients.\nOut of stock\nMedium Tub (200ml)\nChoose up to 2 Flavours from our entire range.\n\u00a35.00\nKinder Bueno\nAuthentic Italian Gelato made fresh daily using the best locally sourced natural ingredients.\nOut of stock\nPistachio\nAuthentic Italian Gelato made fresh daily using the best locally sourced natural ingredients.\n\u00a35.00\n1/2 Litre Tub (500ml)\nChoose up to 2 Flavours from our entire range.\n\u00a311.00\nSummer Beach Box\nExtra Large Tub (1L) + 4 Gelato Cones\nChoose up to 2 flavours from our entire range.\n\u00a322.00\nMix & Match\nMedium Tub (200ml)\nChoose up to 2 Flavours from our entire range.\n\u00a35.00\nLarge Tub (300ml)\nChoose up to 2 Flavours from our entire range.\n\u00a36.00\n1/2 Litre Tub (500ml)\nChoose up to 2 Flavours from our entire range.\n\u00a311.00\n3/4 Litre Tub (750ml)\nChoose up to 2 Flavours from our entire range.\nOut of stock\n1 Litre Tub (1000ml)\nChoose up to 2 Flavours from our entire range.\n\u00a319.00\nPanetonne\nPanettone Bergamotto\n\u00a330.00\nPanettone Nocciola (Hazlenut)\n\u00a330.00\nPanettone Pistachio\n\u00a330.00\nFresh Authentic Italian Gelato\nAmarena (Cherry)\nAuthentic Italian Gelato made fresh daily using the best locally sourced natural ingredients.\nOut of stock\nCookie\nAuthentic Italian Gelato made fresh daily u",
             "notices": []
           },
           {
             "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nDiscover our New Chocolate Boxes! Patisserie Dreamer Chocolate Box 27-Piece & more for \u00a334!\nCan you get a more classic pairing? Strawberry & Cream Puddles for \u00a37.95!\nCelebrate the sweet side of Halloween with our frighteningly flavoursome chocolates from \u00a35.45!\nChristmas Stocking Filler Offer! FREE DELIVERY until 24th December\nCHRISTMAS\nNEW CHOCOLATE BOXES\nNEW VELVETISER!!!\nSPECIALITIES - GIFTS\nGIFT BAGS\nSELECTORS\nBATONS\nALCOHOL\nENROBED FRUIT\nSPECIALS FOR KIDS\nRIBBON BAGS\nGIFT CARDS\nDRINKING CHOCOLATE\nCHRISTMAS\nCHRISTMAS\nMilk Santa Lick\nHow many sleeps? As excitement builds, treat them to a milk chocolate Santa lolly. The perfect treat for those who love the moreishness of milk chocolate. Dont worry if you dont think youve made it onto Santas nice list this year - we wont tell if you let yourself have a little nibble on our Milk Santa! He may be on the smaller side, but our Milk Santa Lick is big in cocoa flavour. Mainstream milk chocolate can contain as little as 20% cocoa. We double that starting point in our house grade so that we can keep the cocoa content high, allowing you (or them) to enjoy the nuanced notes of the cocoa bean. Anything lower and you risk losing the more delicate levels of cocoa flavour.\n\u00a32.95\nSanta Tiddly Pot\nDinky drops of milk chocolate in a resealable pot.\n\u00a32.95\nPenguin Tiddly Pot\n\u00a32.95\nPosse of Penguins | Milk Chocolate\nFour snug little penguins all wrapped up in 40% milk chocolate.\n\u00a313.95\nJolly Penguin\n\u00a39.95\nChristmas Cookies Luxe\n\u00a313.95\nChristmas Classic Chocolate Box 6-Piece\nA little way to say Merry Christmas. Presented ready to gift and made with authentic ingredients, this selection of our best-loved festive chocolates will raise a ",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nEnjoy our Italian gelato, made fresh daily with the finest locally sourced ingredients only for \u00a35!\nSip on pure indulgence! Try our creamy milkshakes in Cookie, Kinder Bueno and more only for \u00a36!\nTop Selling Items\nSummer Beach Box\nMix & Match\nPanetonne\nFresh Authentic Italian Gelato\nMilkshakes\nExtras\nIced Coffee\nGranitas\nDrinks\nTop Selling Items\nA quick look at our top sellers chosen by you!\nAero Mint\nAuthentic Italian Gelato made fresh daily using the best locally sourced natural ingredients.\nOut of stock\nMedium Tub (200ml)\nChoose up to 2 Flavours from our entire range.\n\u00a35.00\nKinder Bueno\nAuthentic Italian Gelato made fresh daily using the best locally sourced natural ingredients.\nOut of stock\nPistachio\nAuthentic Italian Gelato made fresh daily using the best locally sourced natural ingredients.\n\u00a35.00\n1/2 Litre Tub (500ml)\nChoose up to 2 Flavours from our entire range.\n\u00a311.00\nSummer Beach Box\nExtra Large Tub (1L) + 4 Gelato Cones\nChoose up to 2 flavours from our entire range.\n\u00a322.00\nMix & Match\nMedium Tub (200ml)\nChoose up to 2 Flavours from our entire range.\n\u00a35.00\nLarge Tub (300ml)\nChoose up to 2 Flavours from our entire range.\n\u00a36.00\n1/2 Litre Tub (500ml)\nChoose up to 2 Flavours from our entire range.\n\u00a311.00\n3/4 Litre Tub (750ml)\nChoose up to 2 Flavours from our entire range.\nOut of stock\n1 Litre Tub (1000ml)\nChoose up to 2 Flavours from our entire range.\n\u00a319.00\nPanetonne\nPanettone Bergamotto\n\u00a330.00\nPanettone Nocciola (Hazlenut)\n\u00a330.00\nPanettone Pistachio\n\u00a330.00\nFresh Authentic Italian Gelato\nAmarena (Cherry)\nAuthentic Italian Gelato made fresh daily using the best locally sourced natural ingredients.\nOut of stock\nCookie\nAuthentic Italian Gelato made fresh daily u",
             "notices": [
               {
-                "text": "Milk Santa Lick\n\nHow many sleeps? As excitement builds, treat them to a milk chocolate Santa lolly. The perfect treat for those who love the moreishness of milk chocolate. Dont worry if you dont think youve made it onto Santas nice list this year - we wont tell if you let yourself have a little nibble on our Milk Santa! He may be on the smaller side, but our Milk Santa Lick is big in cocoa flavour. Mainstream milk chocolate can contain as little as 20% cocoa. We double that starting point in our house grade so that we can keep the cocoa content high, allowing you (or them) to enjoy the nuanced notes of the cocoa bean. Anything lower and you risk losing the more delicate levels of cocoa flavour.\n\n1\nAdd to order\n\u00a32.95",
+                "text": "Coca Cola\n\nCan 330ml\n\n1\nAdd to order\n\u00a31.50",
                 "buttons": [
                   "",
                   "",
                   "",
-                  "Add to order\n\u00a32.95"
+                  "Add to order\n\u00a31.50"
                 ],
                 "has_inputs": false
               }
@@ -241,11 +275,11 @@
           },
           {
             "phase": "basket_added",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nMilk Santa Lick\n\u00a32.95\n1\nSubtotal\n\u00a32.95\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a32.95\nAdd special instructions\nCheckout\nDiscover our New Chocolate Boxes! Patisserie Dreamer Chocolate Box 27-Piece & more for \u00a334!\nCan you get a more classic pairing? Strawberry & Cream Puddles for \u00a37.95!\nCelebrate the sweet side of Halloween with our frighteningly flavoursome chocolates from \u00a35.45!\nChristmas Stocking Filler Offer! FREE DELIVERY until 24th December\nCHRISTMAS\nNEW CHOCOLATE BOXES\nNEW VELVETISER!!!\nSPECIALITIES - GIFTS\nGIFT BAGS\nSELECTORS\nBATONS\nALCOHOL\nENROBED FRUIT\nSPECIALS FOR KIDS\nRIBBON BAGS\nGIFT CARDS\nDRINKING CHOCOLATE\nCHRISTMAS\nCHRISTMAS\n1\nMilk Santa Lick\nHow many sleeps? As excitement builds, treat them to a milk chocolate Santa lolly. The perfect treat for those who love the moreishness of milk chocolate. Dont worry if you dont think youve made it onto Santas nice list this year - we wont tell if you let yourself have a little nibble on our Milk Santa! He may be on the smaller side, but our Milk Santa Lick is big in cocoa flavour. Mainstream milk chocolate can contain as little as 20% cocoa. We double that starting point in our house grade so that we can keep the cocoa content high, allowing you (or them) to enjoy the nuanced notes of the cocoa bean. Anything lower and you risk losing the more delicate levels of cocoa flavour.\n\u00a32.95\nSanta Tiddly Pot\nDinky drops of milk chocolate in a resealable pot.\n\u00a32.95\nPenguin Tiddly Pot\n\u00a32.95\nPosse of Penguins | Milk Chocolate\nFour snug little penguins all wrapped up in 40% milk chocolate.\n\u00a313.95\nJolly Penguin\n\u00a39.95\nChristmas Cookies Luxe\n\u00a313.95\nChristmas Classic Chocolate Box 6-Piece\nA little way to say Merry Christmas. Presented ready to gift and made",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nCoca Cola\n\u00a31.50\n1\nSubtotal\n\u00a31.50\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a34.79\nAdd special instructions\nCheckout\nEnjoy our Italian gelato, made fresh daily with the finest locally sourced ingredients only for \u00a35!\nSip on pure indulgence! Try our creamy milkshakes in Cookie, Kinder Bueno and more only for \u00a36!\nTop Selling Items\nSummer Beach Box\nMix & Match\nPanetonne\nFresh Authentic Italian Gelato\nMilkshakes\nExtras\nIced Coffee\nGranitas\nDrinks\nTop Selling Items\nA quick look at our top sellers chosen by you!\nAero Mint\nAuthentic Italian Gelato made fresh daily using the best locally sourced natural ingredients.\nOut of stock\nMedium Tub (200ml)\nChoose up to 2 Flavours from our entire range.\n\u00a35.00\nKinder Bueno\nAuthentic Italian Gelato made fresh daily using the best locally sourced natural ingredients.\nOut of stock\nPistachio\nAuthentic Italian Gelato made fresh daily using the best locally sourced natural ingredients.\n\u00a35.00\n1/2 Litre Tub (500ml)\nChoose up to 2 Flavours from our entire range.\n\u00a311.00\nSummer Beach Box\nExtra Large Tub (1L) + 4 Gelato Cones\nChoose up to 2 flavours from our entire range.\n\u00a322.00\nMix & Match\nMedium Tub (200ml)\nChoose up to 2 Flavours from our entire range.\n\u00a35.00\nLarge Tub (300ml)\nChoose up to 2 Flavours from our entire range.\n\u00a36.00\n1/2 Litre Tub (500ml)\nChoose up to 2 Flavours from our entire range.\n\u00a311.00\n3/4 Litre Tub (750ml)\nChoose up to 2 Flavours from our entire range.\nOut of stock\n1 Litre Tub (1000ml)\nChoose up to 2 Flavours from our entire range.\n\u00a319.00\nPanetonne\nPanettone Bergamotto\n\u00a330.00\nPanettone Nocciola (Hazlenut)\n\u00a330.00\nPanettone Pistachio\n\u00a330.00\nFresh Authentic Italian Gelato\nAmarena (Cherry)\nAuthentic Italian Gelato made fresh daily using the best",
             "notices": []
           }
         ],
-        "item": "Milk Santa Lick",
+        "item": "Coca Cola",
         "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
       }
     }
@@ -754,9 +788,9 @@
   ],
   "recovery_streak": 0,
   "last_result": "open",
-  "last_confirmed_at": "2026-12-12T16:54:41.965569+01:00",
+  "last_confirmed_at": "2026-12-12T16:56:41.967531+01:00",
   "last_sample_check": {
-    "at": "2026-12-12T16:54:41.965569+01:00",
+    "at": "2026-12-12T16:56:41.967531+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
