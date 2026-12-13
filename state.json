@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-13T21:52:54.788574+01:00",
+  "last_observed_at": "2026-12-13T21:54:54.788410+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -157,8 +157,8 @@
     },
     {
       "name": "Burger King",
-      "status": "open",
-      "notice": "",
+      "status": "venue_closed",
+      "notice": "We are currently closed but you can still pre-order.",
       "notice_transcript": [
         {
           "step": 0,
@@ -179,50 +179,13 @@
         {
           "step": 1,
           "notices": []
-        },
-        {
-          "step": 0,
-          "notices": [],
-          "phase": "after_add"
         }
       ],
       "unresolved_notice": false,
       "order_button_after_notices": true,
       "closure_notice_only": false,
       "stale_closure_notice": false,
-      "basket_probe": {
-        "passed": true,
-        "steps": [
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nGreat news for little foodies! Kid Meals are \u00a35.30 - tasty bites at a tastier price!\nTreat yourself to our NEW Bacon Pop burgers from \u00a311.46!\nTop Selling Items\nSpecial Offers! Medium Meal Deals from \u00a35.40!\nSpecial Offers! 2x Meals + Kids meal for \u00a315!!\nNEW!\nLast Units\nVeggie and Plant Based\nFlame Grilled Burger Meals\nFlame Grilled Burgers (BURGER ONLY)\nCrispy & Tender Chicken Meals\nCrispy & Tender Chicken Burgers (BURGER ONLY)\nKing Junior Meals\nSalads\nSides & Snacks\nDips & Sauces\nDrinks\nBeers\nTop Selling Items\nA quick look at our top sellers chosen by you!\nBacon Pop Burger\nWhopper patty, Butter bacon sauce, Bacon slices, Cheese slices, in a Bacon topped bun. + a small bag of popcorn.\n\u00a311.46\nDouble BACON POP Served with Chips and Drink\nLarge Meal! 2x whopper patties, butter bacon sauce, Bacon slices, Cheese slices, in a Bacon topped bun. + a small bag of popcorn.\n\u00a316.75\nCHICKEN KRISPPER WHITE BBQ BACON Served with Chips and Drink\nLarge Meal, cheese, bacon, white bbq sauce and bbq sauce\n\u00a313.15\nWHOPPER Served with Chips and Drink\nLarger Meal, Mayonnaise, Lettuce, Tomato, Onion, Pickle and ketchup.\n\u00a312.44\nDOUBLE CHEESE BACON XXL Served with Chips and Drink\nLarger Meal, Ketchup, Mustard, Pickle, cheese and bacon.\n\u00a315.55\nSpecial Offers! Medium Meal Deals from \u00a35.40!\nCHICKEN BURGER MEDIUM MEAL Served with Chips and Drink\nThe chicken burger is a mighty tasty chicken patty on a toasted sesame bun, topped with fresh lettuce and creamy mayonnaise.\n\u00a35.40\nCHICKEN KRISPPER SPICY MEDIUM MEAL & 1 COMPLIMENT for \u00a312.60!\nSpicy Chicken krispper medium meal, lettuce, cheese and Krissper sauce. Served with Chips and Drink. + Choice of 1 Compliment: 10 Onion rings or 5 Veggie nuggets, or",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nGreat news for little foodies! Kid Meals are \u00a35.30 - tasty bites at a tastier price!\nTreat yourself to our NEW Bacon Pop burgers from \u00a311.46!\nTop Selling Items\nSpecial Offers! Medium Meal Deals from \u00a35.40!\nSpecial Offers! 2x Meals + Kids meal for \u00a315!!\nNEW!\nLast Units\nVeggie and Plant Based\nFlame Grilled Burger Meals\nFlame Grilled Burgers (BURGER ONLY)\nCrispy & Tender Chicken Meals\nCrispy & Tender Chicken Burgers (BURGER ONLY)\nKing Junior Meals\nSalads\nSides & Snacks\nDips & Sauces\nDrinks\nBeers\nTop Selling Items\nA quick look at our top sellers chosen by you!\nBacon Pop Burger\nWhopper patty, Butter bacon sauce, Bacon slices, Cheese slices, in a Bacon topped bun. + a small bag of popcorn.\n\u00a311.46\nDouble BACON POP Served with Chips and Drink\nLarge Meal! 2x whopper patties, butter bacon sauce, Bacon slices, Cheese slices, in a Bacon topped bun. + a small bag of popcorn.\n\u00a316.75\nCHICKEN KRISPPER WHITE BBQ BACON Served with Chips and Drink\nLarge Meal, cheese, bacon, white bbq sauce and bbq sauce\n\u00a313.15\nWHOPPER Served with Chips and Drink\nLarger Meal, Mayonnaise, Lettuce, Tomato, Onion, Pickle and ketchup.\n\u00a312.44\nDOUBLE CHEESE BACON XXL Served with Chips and Drink\nLarger Meal, Ketchup, Mustard, Pickle, cheese and bacon.\n\u00a315.55\nSpecial Offers! Medium Meal Deals from \u00a35.40!\nCHICKEN BURGER MEDIUM MEAL Served with Chips and Drink\nThe chicken burger is a mighty tasty chicken patty on a toasted sesame bun, topped with fresh lettuce and creamy mayonnaise.\n\u00a35.40\nCHICKEN KRISPPER SPICY MEDIUM MEAL & 1 COMPLIMENT for \u00a312.60!\nSpicy Chicken krispper medium meal, lettuce, cheese and Krissper sauce. Served with Chips and Drink. + Choice of 1 Compliment: 10 Onion rings or 5 Veggie nuggets, or",
-            "notices": [
-              {
-                "text": "Coke\n1\nAdd to order\n\u00a33.30",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a33.30"
-                ],
-                "has_inputs": false
-              }
-            ]
-          },
-          {
-            "phase": "basket_added",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nCoke\n\u00a33.30\n1\nSubtotal\n\u00a33.30\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a36.59\nAdd special instructions\nCheckout\nGreat news for little foodies! Kid Meals are \u00a35.30 - tasty bites at a tastier price!\nTreat yourself to our NEW Bacon Pop burgers from \u00a311.46!\nTop Selling Items\nSpecial Offers! Medium Meal Deals from \u00a35.40!\nSpecial Offers! 2x Meals + Kids meal for \u00a315!!\nNEW!\nLast Units\nVeggie and Plant Based\nFlame Grilled Burger Meals\nFlame Grilled Burgers (BURGER ONLY)\nCrispy & Tender Chicken Meals\nCrispy & Tender Chicken Burgers (BURGER ONLY)\nKing Junior Meals\nSalads\nSides & Snacks\nDips & Sauces\nDrinks\nBeers\nTop Selling Items\nA quick look at our top sellers chosen by you!\nBacon Pop Burger\nWhopper patty, Butter bacon sauce, Bacon slices, Cheese slices, in a Bacon topped bun. + a small bag of popcorn.\n\u00a311.46\nDouble BACON POP Served with Chips and Drink\nLarge Meal! 2x whopper patties, butter bacon sauce, Bacon slices, Cheese slices, in a Bacon topped bun. + a small bag of popcorn.\n\u00a316.75\nCHICKEN KRISPPER WHITE BBQ BACON Served with Chips and Drink\nLarge Meal, cheese, bacon, white bbq sauce and bbq sauce\n\u00a313.15\nWHOPPER Served with Chips and Drink\nLarger Meal, Mayonnaise, Lettuce, Tomato, Onion, Pickle and ketchup.\n\u00a312.44\nDOUBLE CHEESE BACON XXL Served with Chips and Drink\nLarger Meal, Ketchup, Mustard, Pickle, cheese and bacon.\n\u00a315.55\nSpecial Offers! Medium Meal Deals from \u00a35.40!\nCHICKEN BURGER MEDIUM MEAL Served with Chips and Drink\nThe chicken burger is a mighty tasty chicken patty on a toasted sesame bun, topped with fresh lettuce and creamy mayonnaise.\n\u00a35.40\nCHICKEN KRISPPER SPICY MEDIUM MEAL & 1 COMPLIMENT for \u00a312.60!\nSpicy Chicken krispper medium meal, lettuce, cheese and Krissper sauc",
-            "notices": []
-          }
-        ],
-        "item": "Coke",
-        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
-      }
+      "basket_probe": {}
     },
     {
       "name": "Freska E1 - Devils Tower",
@@ -286,6 +249,75 @@
           {
             "phase": "basket_added",
             "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nCoke\n\u00a32.50\n1\nSubtotal\n\u00a32.50\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a35.79\nAdd special instructions\nCheckout\nBig flavours, juicy bites, discover your favourite Burgers - served from 12pm only from \u00a314.45!\nSatisfy your cravings with our delicious Mains from \u00a314.00! Served from 12pm.\nTop Selling Items\nAll Day English Breakfast\nSunday Roast - Served from 12.30pm till 3pm\nVegan Breakfasts - Served until 12pm\nBreakfast Baps - Served until 12pm\nBreakfast Egg Muffin - Served until 12pm\nBreakfast Granola Sundae - Served until 12pm\nBreakfast Omelette - Served until 12pm\nFresKa Fit Breakfast Combo - Served until 12pm\nBreakfast Toast / Bread - Served until 12pm\nTraditional Breakfast Pancakes - Served until 12pm\nBreakfast Waffles - Served until 12pm\nStarters - Served from 12pm\nWraps - Served from 12pm\nPaninis - Served from 12pm\nJacket Potato - Served from 12pm\nSalads - Served from 12pm\nMains - Served from 12pm\nBurgers - Served from 12pm\nKids Menu - Served from 12pm\nSide Order - Served from 12pm\nDesserts\nHot Drinks\nHot Specials\nSmoothies/Milkshakes (Available from 8.15am until 5.30pm)\nFrappes\nTeas & infusion\nSoft Drinks\nBeers /Cider\nRed Wines\nWhite Wines\nRose Wines\nSparkling Wine\nTop Selling Items\nA quick look at our top sellers chosen by you!\nFull English Breakfast\n2 slices of bacon, 2 pork sausage, 2 fried eggs, mushrooms, grilled tomato, 1 hash brown, baked beans & toast .\n\u00a310.95\nDairyEggsGlutenLupinSulphites\nCheesecake of the day\nServed with Cream\n\u00a36.50\nDairyGluten\nBrownie with Walnuts\nServed with Cream\n\u00a36.50\nGlutenNuts\nTiramisu\nServed with Cream or Ice Cream\n\u00a36.50\nDairyGluten\nGluten Free Carrot Cake\nServed with Cream or Ice Cream\n\u00a37.30\nAll Day English Breakfast\nFull English Breakfast\n2 ",
+            "notices": []
+          }
+        ],
+        "item": "Coke",
+        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
+      }
+    },
+    {
+      "name": "Jury`s",
+      "status": "open",
+      "notice": "",
+      "notice_transcript": [
+        {
+          "step": 0,
+          "notices": [
+            {
+              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
+              "buttons": [
+                "Accept all",
+                "Reject non-essential",
+                "Manage cookies",
+                ""
+              ],
+              "has_inputs": false
+            }
+          ],
+          "action": "Reject non-essential"
+        },
+        {
+          "step": 1,
+          "notices": []
+        },
+        {
+          "step": 0,
+          "notices": [],
+          "phase": "after_add"
+        }
+      ],
+      "unresolved_notice": false,
+      "order_button_after_notices": true,
+      "closure_notice_only": false,
+      "stale_closure_notice": false,
+      "basket_probe": {
+        "passed": true,
+        "steps": [
+          {
+            "phase": "before_item",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nEnjoy a delicious Full English Breakfast for just \u00a311.95! A hearty start to your day!\nBuild your perfect classic sandwich with 1, 2 or 3 fillings, from just \u00a32.95!\nTop Selling Items\nClassic Breakfast\nBreads & Light Bites\nClassic Sandwiches\nEgg Dishes\nEggs Benedict\nSweet Indulgences\nSalads\nStarters\nWraps & Burgers\nMain Courses\nPasta\nChildren's Menu\nSides\nDesserts\nSoft Drinks\nCoffee & Hot Drinks\nBottled Beer\nBottled Cider\nWhite Wines\nRose Wines\nRed Wines\nChampagne\nSparkling Wine\nCava\nTop Selling Items\nA quick look at our top sellers chosen by you!\nDeluxe Crispy Chicken Burger\nCrispy Southern fried chicken in a toasted brioche bun, fresh lettuce, tomato & pickle with sriracha mayo. Served with fries. Best with Blackthorn cider.\n\u00a314.95\nCrispy Duck Wrap\nConfit duck with cucumber, spinach, red onion and hoisin sauce with hand-cut fries.\n\u00a315.95\nChicken Caesar Wrap\nGrilled chicken, crisp gem lettuce, Parmesan, bacon bits, and classic Caesar dressing with hand-cut fries\n\u00a314.95\nJurys Beef Burger\n200g Angus beef patty topped with melted cheese, tomato, fried egg, red onion, and gherkins. Served with fries. Perfect with a cold pint of Guinness.\n\u00a314.95\nJury's Rustic Avocado Bread\nRustic bread topped with mashed avocado, poached eggs and chilli flakes. Add smoked salmon +\u00a32.00.\n\u00a37.50\nClassic Breakfast\nAvailable until 12pm\nFull English Breakfast\nTwo eggs (fried, poached or scrambled), Danish bacon, two Cumberland sausages, grilled tomato, mushrooms, Heinz baked beans, hash browns, black pudding and farmhouse toast with butter. Vegetarian option available.\n\u00a311.95\nHalf English Breakfast\nA lighter serving of our signature breakfast. Vegetarian option available.\n\u00a38.00\nFreshly Squeezed",
+            "notices": []
+          },
+          {
+            "phase": "item_dialog",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nEnjoy a delicious Full English Breakfast for just \u00a311.95! A hearty start to your day!\nBuild your perfect classic sandwich with 1, 2 or 3 fillings, from just \u00a32.95!\nTop Selling Items\nClassic Breakfast\nBreads & Light Bites\nClassic Sandwiches\nEgg Dishes\nEggs Benedict\nSweet Indulgences\nSalads\nStarters\nWraps & Burgers\nMain Courses\nPasta\nChildren's Menu\nSides\nDesserts\nSoft Drinks\nCoffee & Hot Drinks\nBottled Beer\nBottled Cider\nWhite Wines\nRose Wines\nRed Wines\nChampagne\nSparkling Wine\nCava\nTop Selling Items\nA quick look at our top sellers chosen by you!\nDeluxe Crispy Chicken Burger\nCrispy Southern fried chicken in a toasted brioche bun, fresh lettuce, tomato & pickle with sriracha mayo. Served with fries. Best with Blackthorn cider.\n\u00a314.95\nCrispy Duck Wrap\nConfit duck with cucumber, spinach, red onion and hoisin sauce with hand-cut fries.\n\u00a315.95\nChicken Caesar Wrap\nGrilled chicken, crisp gem lettuce, Parmesan, bacon bits, and classic Caesar dressing with hand-cut fries\n\u00a314.95\nJurys Beef Burger\n200g Angus beef patty topped with melted cheese, tomato, fried egg, red onion, and gherkins. Served with fries. Perfect with a cold pint of Guinness.\n\u00a314.95\nJury's Rustic Avocado Bread\nRustic bread topped with mashed avocado, poached eggs and chilli flakes. Add smoked salmon +\u00a32.00.\n\u00a37.50\nClassic Breakfast\nAvailable until 12pm\nFull English Breakfast\nTwo eggs (fried, poached or scrambled), Danish bacon, two Cumberland sausages, grilled tomato, mushrooms, Heinz baked beans, hash browns, black pudding and farmhouse toast with butter. Vegetarian option available.\n\u00a311.95\nHalf English Breakfast\nA lighter serving of our signature breakfast. Vegetarian option available.\n\u00a38.00\nFreshly Squeezed",
+            "notices": [
+              {
+                "text": "Coke\n\n33cl\n\n1\nAdd to order\n\u00a33.10",
+                "buttons": [
+                  "",
+                  "",
+                  "",
+                  "Add to order\n\u00a33.10"
+                ],
+                "has_inputs": false
+              }
+            ]
+          },
+          {
+            "phase": "basket_added",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nCoke\n\u00a33.10\n1\nSubtotal\n\u00a33.10\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a36.39\nAdd special instructions\nCheckout\nEnjoy a delicious Full English Breakfast for just \u00a311.95! A hearty start to your day!\nBuild your perfect classic sandwich with 1, 2 or 3 fillings, from just \u00a32.95!\nTop Selling Items\nClassic Breakfast\nBreads & Light Bites\nClassic Sandwiches\nEgg Dishes\nEggs Benedict\nSweet Indulgences\nSalads\nStarters\nWraps & Burgers\nMain Courses\nPasta\nChildren's Menu\nSides\nDesserts\nSoft Drinks\nCoffee & Hot Drinks\nBottled Beer\nBottled Cider\nWhite Wines\nRose Wines\nRed Wines\nChampagne\nSparkling Wine\nCava\nTop Selling Items\nA quick look at our top sellers chosen by you!\nDeluxe Crispy Chicken Burger\nCrispy Southern fried chicken in a toasted brioche bun, fresh lettuce, tomato & pickle with sriracha mayo. Served with fries. Best with Blackthorn cider.\n\u00a314.95\nCrispy Duck Wrap\nConfit duck with cucumber, spinach, red onion and hoisin sauce with hand-cut fries.\n\u00a315.95\nChicken Caesar Wrap\nGrilled chicken, crisp gem lettuce, Parmesan, bacon bits, and classic Caesar dressing with hand-cut fries\n\u00a314.95\nJurys Beef Burger\n200g Angus beef patty topped with melted cheese, tomato, fried egg, red onion, and gherkins. Served with fries. Perfect with a cold pint of Guinness.\n\u00a314.95\nJury's Rustic Avocado Bread\nRustic bread topped with mashed avocado, poached eggs and chilli flakes. Add smoked salmon +\u00a32.00.\n\u00a37.50\nClassic Breakfast\nAvailable until 12pm\nFull English Breakfast\nTwo eggs (fried, poached or scrambled), Danish bacon, two Cumberland sausages, grilled tomato, mushrooms, Heinz baked beans, hash browns, black pudding and farmhouse toast with butter. Vegetarian option available.\n\u00a311.95\nHalf English Breakfast\nA",
             "notices": []
           }
         ],
@@ -798,9 +830,9 @@
   ],
   "recovery_streak": 0,
   "last_result": "open",
-  "last_confirmed_at": "2026-12-13T21:52:54.788574+01:00",
+  "last_confirmed_at": "2026-12-13T21:54:54.788410+01:00",
   "last_sample_check": {
-    "at": "2026-12-13T21:52:54.788574+01:00",
+    "at": "2026-12-13T21:54:54.788410+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
