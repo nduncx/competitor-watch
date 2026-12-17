@@ -328,11 +328,6 @@
   ],
   "notification_receipts": [
     {
-      "id": "2026-12-10T21:15:16.353115+01:00:closed",
-      "subject": "Hungry Monkey is STILL not taking orders (21:15)",
-      "delivered_at": "2026-12-10T21:16:24.323775+01:00"
-    },
-    {
       "id": "2026-12-10T21:17:16.360819+01:00:closed",
       "subject": "Hungry Monkey: 21:17 check unconfirmed - last confirmed not taking orders at 21:15",
       "delivered_at": "2026-12-10T21:18:05.642655+01:00"
@@ -826,6 +821,11 @@
       "id": "2026-12-17T17:18:44.795692+01:00:open",
       "subject": "Hungry Monkey is taking orders again (17:18) - basket test passed",
       "delivered_at": "2026-12-17T17:19:44.434898+01:00"
+    },
+    {
+      "id": "monitor:2026-12-17T18:36:44.756203+01:00:failed",
+      "subject": "Competitor Watch: monitoring problem",
+      "delivered_at": "2026-12-17T18:37:21.207052+01:00"
     }
   ],
   "recovery_streak": 0,
