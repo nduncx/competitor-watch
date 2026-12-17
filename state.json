@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-17T16:30:44.792102+01:00",
+  "last_observed_at": "2026-12-17T16:32:44.791216+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -157,12 +157,19 @@
     },
     {
       "name": "Bivoo",
-      "status": "open",
-      "notice": "",
+      "status": "closed",
+      "notice": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.",
       "notice_transcript": [
         {
           "step": 0,
           "notices": [
+            {
+              "text": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.\nGOT IT",
+              "buttons": [
+                "GOT IT"
+              ],
+              "has_inputs": false
+            },
             {
               "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
               "buttons": [
@@ -174,64 +181,32 @@
               "has_inputs": false
             }
           ],
-          "action": "Reject non-essential"
-        },
-        {
-          "step": 1,
-          "notices": []
-        },
-        {
-          "step": 0,
-          "notices": [],
-          "phase": "after_add"
+          "covered_buttons": [
+            "Reject non-essential"
+          ]
         }
       ],
-      "unresolved_notice": false,
-      "order_button_after_notices": true,
+      "unresolved_notice": true,
+      "order_button_after_notices": false,
       "closure_notice_only": false,
       "stale_closure_notice": false,
-      "basket_probe": {
-        "passed": true,
-        "steps": [
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBivoo\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nCooking Products\nSnacks\nCleaning Products\nDrink Products\nSweet Loose\nItems\nVapes\nCooking Products\nNoodle Buldak Cheese Flavour\n\u00a32.95\nNoodle Buldak Hot Chicken Flavour Ramen\n\u00a32.95\nPenne Pasta 400g\n\u00a31.50\nLentejas 500g (Dominguez)\n\u00a31.60\nLentejas 500g (Rombo)\n\u00a31.60\nFideo Cabellin 500g\n\u00a31.50\nRice 1kg (Eliges)\nArroz Largo\n\u00a32.10\nSpaghetti 500g (Eliges)\n\u00a30.99\nSalt Thin 250g (Eliges)\n\u00a31.00\nSalt Marina 350g (La Barraca)\n\u00a33.30\nLa Pedriza Chickpeas 400g\n\u00a31.50\nPiment\u00f3n picante\n\u00a31.20\nPerejil 13g (Eliges)\n\u00a31.20\nBlack Pepper 45g (Eliges)\n\u00a31.40\nAlsur Maradonia Vegetable 660g\n\u00a32.15\nColorante Alimentario 50g (La Barraca)\n\u00a31.30\nOregano 11g (Eliges)\n\u00a31.20\nSopa de Pollo 72g (Gallina Blanca)\n\u00a31.00\nSopa de Cocido 72g (Gallina Blanca)\n\u00a31.00\nCanned Mushroom 355g (Eliges)\n\u00a31.30\nCanned Sweet Corn 70g (Diamir)\nOut of stock\nHeinz Beanz 417g\n\u00a32.10\nCanned Tuna Calvo 195g\n\u00a33.80\nOlive Oil 750g (Coosur)\n\u00a38.50\nSunflower Oil 1L (Dal y Sol)\n\u00a32.85\nHellmann's Mayonnaise 450ml\n\u00a33.99\nHellmann's Brava Sauce 250ml\n\u00a32.60\nHeinz Ketchup 300ml\n\u00a32.75\nHeinz Classic Barbecue\n\u00a32.85\nAluminium\n\u00a32.10\nCling film\n\u00a31.75\nPancake Mix 215g (Maizena)\nOut of stock\nSemi-Skimmed Milk 1L (Covap)\n\u00a31.40\nWhole Milk 1L (Covap)\nOut of stock\nHoney 500g (Aljara Flor)\n\u00a34.30\nMint Tea 37.5g (Eliges)\nMenta poleo\n\u00a31.50\nOriginal P.G. Tips 116g\n\u00a33.45\nNescafe Coffee 50g\n\u00a33.50\nInes Rosales 120g\n\u00a32.19\nCola-Cao Powder 385g\n\u00a33.83\nSausages Frankfurt Canned 410g (Crismona)\n\u00a32.75\nStock Avecrem 150g\n\u00a32.25\nKellogg's Corn Flakes 375g\n\u00a32.99\nTrigo Inflado con Miel 500g (Eliges)\n\u00a32.99\nCarrs Table Water Crackers 125g\n\u00a32.00\nTallarines al Formaggio (Gallina Blanca)\nOut of stock\nCoquinas 250g (Proxa)\nOut of stock\nCorned Beef 340g (Hereford)\n\u00a36.99\nJamon Coc",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBivoo\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nCooking Products\nSnacks\nCleaning Products\nDrink Products\nSweet Loose\nItems\nVapes\nCooking Products\nNoodle Buldak Cheese Flavour\n\u00a32.95\nNoodle Buldak Hot Chicken Flavour Ramen\n\u00a32.95\nPenne Pasta 400g\n\u00a31.50\nLentejas 500g (Dominguez)\n\u00a31.60\nLentejas 500g (Rombo)\n\u00a31.60\nFideo Cabellin 500g\n\u00a31.50\nRice 1kg (Eliges)\nArroz Largo\n\u00a32.10\nSpaghetti 500g (Eliges)\n\u00a30.99\nSalt Thin 250g (Eliges)\n\u00a31.00\nSalt Marina 350g (La Barraca)\n\u00a33.30\nLa Pedriza Chickpeas 400g\n\u00a31.50\nPiment\u00f3n picante\n\u00a31.20\nPerejil 13g (Eliges)\n\u00a31.20\nBlack Pepper 45g (Eliges)\n\u00a31.40\nAlsur Maradonia Vegetable 660g\n\u00a32.15\nColorante Alimentario 50g (La Barraca)\n\u00a31.30\nOregano 11g (Eliges)\n\u00a31.20\nSopa de Pollo 72g (Gallina Blanca)\n\u00a31.00\nSopa de Cocido 72g (Gallina Blanca)\n\u00a31.00\nCanned Mushroom 355g (Eliges)\n\u00a31.30\nCanned Sweet Corn 70g (Diamir)\nOut of stock\nHeinz Beanz 417g\n\u00a32.10\nCanned Tuna Calvo 195g\n\u00a33.80\nOlive Oil 750g (Coosur)\n\u00a38.50\nSunflower Oil 1L (Dal y Sol)\n\u00a32.85\nHellmann's Mayonnaise 450ml\n\u00a33.99\nHellmann's Brava Sauce 250ml\n\u00a32.60\nHeinz Ketchup 300ml\n\u00a32.75\nHeinz Classic Barbecue\n\u00a32.85\nAluminium\n\u00a32.10\nCling film\n\u00a31.75\nPancake Mix 215g (Maizena)\nOut of stock\nSemi-Skimmed Milk 1L (Covap)\n\u00a31.40\nWhole Milk 1L (Covap)\nOut of stock\nHoney 500g (Aljara Flor)\n\u00a34.30\nMint Tea 37.5g (Eliges)\nMenta poleo\n\u00a31.50\nOriginal P.G. Tips 116g\n\u00a33.45\nNescafe Coffee 50g\n\u00a33.50\nInes Rosales 120g\n\u00a32.19\nCola-Cao Powder 385g\n\u00a33.83\nSausages Frankfurt Canned 410g (Crismona)\n\u00a32.75\nStock Avecrem 150g\n\u00a32.25\nKellogg's Corn Flakes 375g\n\u00a32.99\nTrigo Inflado con Miel 500g (Eliges)\n\u00a32.99\nCarrs Table Water Crackers 125g\n\u00a32.00\nTallarines al Formaggio (Gallina Blanca)\nOut of stock\nCoquinas 250g (Proxa)\nOut of stock\nCorned Beef 340g (Hereford)\n\u00a36.99\nJamon Coc",
-            "notices": [
-              {
-                "text": "Coke Classic Large 2L\n1\nAdd to order\n\u00a32.30",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a32.30"
-                ],
-                "has_inputs": false
-              }
-            ]
-          },
-          {
-            "phase": "basket_added",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBivoo\nBasket\nCollection or Delivery\nYour order\nCoke Classic Large 2L\n\u00a32.30\n1\nSubtotal\n\u00a32.30\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a35.59\nAdd special instructions\nCheckout\nCooking Products\nSnacks\nCleaning Products\nDrink Products\nSweet Loose\nItems\nVapes\nCooking Products\nNoodle Buldak Cheese Flavour\n\u00a32.95\nNoodle Buldak Hot Chicken Flavour Ramen\n\u00a32.95\nPenne Pasta 400g\n\u00a31.50\nLentejas 500g (Dominguez)\n\u00a31.60\nLentejas 500g (Rombo)\n\u00a31.60\nFideo Cabellin 500g\n\u00a31.50\nRice 1kg (Eliges)\nArroz Largo\n\u00a32.10\nSpaghetti 500g (Eliges)\n\u00a30.99\nSalt Thin 250g (Eliges)\n\u00a31.00\nSalt Marina 350g (La Barraca)\n\u00a33.30\nLa Pedriza Chickpeas 400g\n\u00a31.50\nPiment\u00f3n picante\n\u00a31.20\nPerejil 13g (Eliges)\n\u00a31.20\nBlack Pepper 45g (Eliges)\n\u00a31.40\nAlsur Maradonia Vegetable 660g\n\u00a32.15\nColorante Alimentario 50g (La Barraca)\n\u00a31.30\nOregano 11g (Eliges)\n\u00a31.20\nSopa de Pollo 72g (Gallina Blanca)\n\u00a31.00\nSopa de Cocido 72g (Gallina Blanca)\n\u00a31.00\nCanned Mushroom 355g (Eliges)\n\u00a31.30\nCanned Sweet Corn 70g (Diamir)\nOut of stock\nHeinz Beanz 417g\n\u00a32.10\nCanned Tuna Calvo 195g\n\u00a33.80\nOlive Oil 750g (Coosur)\n\u00a38.50\nSunflower Oil 1L (Dal y Sol)\n\u00a32.85\nHellmann's Mayonnaise 450ml\n\u00a33.99\nHellmann's Brava Sauce 250ml\n\u00a32.60\nHeinz Ketchup 300ml\n\u00a32.75\nHeinz Classic Barbecue\n\u00a32.85\nAluminium\n\u00a32.10\nCling film\n\u00a31.75\nPancake Mix 215g (Maizena)\nOut of stock\nSemi-Skimmed Milk 1L (Covap)\n\u00a31.40\nWhole Milk 1L (Covap)\nOut of stock\nHoney 500g (Aljara Flor)\n\u00a34.30\nMint Tea 37.5g (Eliges)\nMenta poleo\n\u00a31.50\nOriginal P.G. Tips 116g\n\u00a33.45\nNescafe Coffee 50g\n\u00a33.50\nInes Rosales 120g\n\u00a32.19\nCola-Cao Powder 385g\n\u00a33.83\nSausages Frankfurt Canned 410g (Crismona)\n\u00a32.75\nStock Avecrem 150g\n\u00a32.25\nKellogg's Corn Flakes 375g\n\u00a32.99\nTrigo Inflado con Miel 500g (Eliges)\n\u00a32.99\nCarrs Table Water Crackers 125g\n\u00a32.00\nTallarines al Forma",
-            "notices": []
-          }
-        ],
-        "item": "Coke Classic Large 2L",
-        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
-      }
+      "basket_probe": {}
     },
     {
       "name": "Cafe Louis",
-      "status": "open",
-      "notice": "",
+      "status": "closed",
+      "notice": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.",
       "notice_transcript": [
         {
           "step": 0,
           "notices": [
+            {
+              "text": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.\nGOT IT",
+              "buttons": [
+                "GOT IT"
+              ],
+              "has_inputs": false
+            },
             {
               "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
               "buttons": [
@@ -243,55 +218,16 @@
               "has_inputs": false
             }
           ],
-          "action": "Reject non-essential"
-        },
-        {
-          "step": 1,
-          "notices": []
-        },
-        {
-          "step": 0,
-          "notices": [],
-          "phase": "after_add"
+          "covered_buttons": [
+            "Reject non-essential"
+          ]
         }
       ],
-      "unresolved_notice": false,
-      "order_button_after_notices": true,
+      "unresolved_notice": true,
+      "order_button_after_notices": false,
       "closure_notice_only": false,
       "stale_closure_notice": false,
-      "basket_probe": {
-        "passed": true,
-        "steps": [
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nDon't miss out our End of the Day Mystery Boxes from just \u00a35 - surprise yourself with a great deal!\nCraving something sweet? Treat yourself to our Waffles, doughnuts & more only from \u00a32.50!\nTop Selling Items\nBreads\nSalads\nEnd of the Day Mystery Boxes\nCoffee & Tea\nBreakfast Menu\nLunch Sandwiches\nTea\nWater\nJuices\nViennoiserie & Danish Pastry\nCakes & Desserts\nSoft Drinks\nCoffee & Tea (Delta Go-Chill)\nWines\nBeers & Ciders\nSparkling Wine\nWaffles & Other Sweets\nTop Selling Items\nA quick look at our top sellers chosen by you!\nPlain Croissant\n\u00a32.95\nCiabatta\nOut of stock\nClub Sandwich\nChicken breast, bacon, lettuce, tomato slice, mayonnaise\n\u00a36.30\nPlain Sourdough 1kg\n\u00a36.75\nCinnamon Rolls\n\u00a33.95\nBreads\nPan de Campagne Bread\n\u00a33.50\nLarge Baguette\nOut of stock\nFocaccia\n\u00a33.00\nPlain Sourdough 1kg\n\u00a36.75\nPlain Sourdough 500gr\nOut of stock\nCiabatta\nOut of stock\nSourdough 800gr\nOut of stock\nMulti-Seeds Campagne\n\u00a33.50\nMultiseed bread\nbread loaf with pumpkin seed, chia seed, oats, sesame seed, sunflower seed, flax seed.\n\u00a34.70\nWholemeal Sourdough\n\u00a34.00\nRye Bread\n80% Rye flour bread\nOut of stock\nSalads\nCaesar salad\nlettuce, chicken, bacon, parmesan cheese, crutons & caesar dressing\nOut of stock\nGreek Yogurt & Granola\nOut of stock\nChia Pudding\n\u00a34.35\nTuna salad\nlettuce, tuna, boiled egg, cucumber, onion, cherry tomatoes & olive oil dressing\n\u00a37.10\nEnd of the Day Mystery Boxes\nAvailable from 5PM till 6PM\nMystery Box - Guaranteed 1 x bread and 1 x sandwich\n\u00a315.00\nMystery Box - Guaranteed One Bread\n\u00a310.00\nPackages End of day mystery box\nA mystery box in every sense of the word. Complete pot luck with the potential to be massively suprised!\n\u00a35.00\nCoffee & Tea\nEspresso\nSmall Size\n\u00a32.40\nDouble Espre",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nDon't miss out our End of the Day Mystery Boxes from just \u00a35 - surprise yourself with a great deal!\nCraving something sweet? Treat yourself to our Waffles, doughnuts & more only from \u00a32.50!\nTop Selling Items\nBreads\nSalads\nEnd of the Day Mystery Boxes\nCoffee & Tea\nBreakfast Menu\nLunch Sandwiches\nTea\nWater\nJuices\nViennoiserie & Danish Pastry\nCakes & Desserts\nSoft Drinks\nCoffee & Tea (Delta Go-Chill)\nWines\nBeers & Ciders\nSparkling Wine\nWaffles & Other Sweets\nTop Selling Items\nA quick look at our top sellers chosen by you!\nPlain Croissant\n\u00a32.95\nCiabatta\nOut of stock\nClub Sandwich\nChicken breast, bacon, lettuce, tomato slice, mayonnaise\n\u00a36.30\nPlain Sourdough 1kg\n\u00a36.75\nCinnamon Rolls\n\u00a33.95\nBreads\nPan de Campagne Bread\n\u00a33.50\nLarge Baguette\nOut of stock\nFocaccia\n\u00a33.00\nPlain Sourdough 1kg\n\u00a36.75\nPlain Sourdough 500gr\nOut of stock\nCiabatta\nOut of stock\nSourdough 800gr\nOut of stock\nMulti-Seeds Campagne\n\u00a33.50\nMultiseed bread\nbread loaf with pumpkin seed, chia seed, oats, sesame seed, sunflower seed, flax seed.\n\u00a34.70\nWholemeal Sourdough\n\u00a34.00\nRye Bread\n80% Rye flour bread\nOut of stock\nSalads\nCaesar salad\nlettuce, chicken, bacon, parmesan cheese, crutons & caesar dressing\nOut of stock\nGreek Yogurt & Granola\nOut of stock\nChia Pudding\n\u00a34.35\nTuna salad\nlettuce, tuna, boiled egg, cucumber, onion, cherry tomatoes & olive oil dressing\n\u00a37.10\nEnd of the Day Mystery Boxes\nAvailable from 5PM till 6PM\nMystery Box - Guaranteed 1 x bread and 1 x sandwich\n\u00a315.00\nMystery Box - Guaranteed One Bread\n\u00a310.00\nPackages End of day mystery box\nA mystery box in every sense of the word. Complete pot luck with the potential to be massively suprised!\n\u00a35.00\nCoffee & Tea\nEspresso\nSmall Size\n\u00a32.40\nDouble Espre",
-            "notices": [
-              {
-                "text": "Coke\n\nCan\n\n1\nAdd to order\n\u00a32.30",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a32.30"
-                ],
-                "has_inputs": false
-              }
-            ]
-          },
-          {
-            "phase": "basket_added",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nCoke\n\u00a32.30\n1\nSubtotal\n\u00a32.30\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a35.59\nAdd special instructions\nCheckout\nDon't miss out our End of the Day Mystery Boxes from just \u00a35 - surprise yourself with a great deal!\nCraving something sweet? Treat yourself to our Waffles, doughnuts & more only from \u00a32.50!\nTop Selling Items\nBreads\nSalads\nEnd of the Day Mystery Boxes\nCoffee & Tea\nBreakfast Menu\nLunch Sandwiches\nTea\nWater\nJuices\nViennoiserie & Danish Pastry\nCakes & Desserts\nSoft Drinks\nCoffee & Tea (Delta Go-Chill)\nWines\nBeers & Ciders\nSparkling Wine\nWaffles & Other Sweets\nTop Selling Items\nA quick look at our top sellers chosen by you!\nPlain Croissant\n\u00a32.95\nCiabatta\nOut of stock\nClub Sandwich\nChicken breast, bacon, lettuce, tomato slice, mayonnaise\n\u00a36.30\nPlain Sourdough 1kg\n\u00a36.75\nCinnamon Rolls\n\u00a33.95\nBreads\nPan de Campagne Bread\n\u00a33.50\nLarge Baguette\nOut of stock\nFocaccia\n\u00a33.00\nPlain Sourdough 1kg\n\u00a36.75\nPlain Sourdough 500gr\nOut of stock\nCiabatta\nOut of stock\nSourdough 800gr\nOut of stock\nMulti-Seeds Campagne\n\u00a33.50\nMultiseed bread\nbread loaf with pumpkin seed, chia seed, oats, sesame seed, sunflower seed, flax seed.\n\u00a34.70\nWholemeal Sourdough\n\u00a34.00\nRye Bread\n80% Rye flour bread\nOut of stock\nSalads\nCaesar salad\nlettuce, chicken, bacon, parmesan cheese, crutons & caesar dressing\nOut of stock\nGreek Yogurt & Granola\nOut of stock\nChia Pudding\n\u00a34.35\nTuna salad\nlettuce, tuna, boiled egg, cucumber, onion, cherry tomatoes & olive oil dressing\n\u00a37.10\nEnd of the Day Mystery Boxes\nAvailable from 5PM till 6PM\nMystery Box - Guaranteed 1 x bread and 1 x sandwich\n\u00a315.00\nMystery Box - Guaranteed One Bread\n\u00a310.00\nPackages End of day mystery box\nA mystery box in every sense of the word. Complete pot luck with t",
-            "notices": []
-          }
-        ],
-        "item": "Coke",
-        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
-      }
+      "basket_probe": {}
     }
   ],
   "notification_receipts": [
@@ -798,9 +734,9 @@
   ],
   "recovery_streak": 0,
   "last_result": "open",
-  "last_confirmed_at": "2026-12-17T16:30:44.792102+01:00",
+  "last_confirmed_at": "2026-12-17T16:32:44.791216+01:00",
   "last_sample_check": {
-    "at": "2026-12-17T16:30:44.792102+01:00",
+    "at": "2026-12-17T16:32:44.791216+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
