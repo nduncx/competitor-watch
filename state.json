@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-17T22:49:15.979583+01:00",
+  "last_observed_at": "2026-12-17T22:51:15.980187+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -156,75 +156,6 @@
       }
     },
     {
-      "name": "Smash & Stack",
-      "status": "open",
-      "notice": "",
-      "notice_transcript": [
-        {
-          "step": 0,
-          "notices": [
-            {
-              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
-              "buttons": [
-                "Accept all",
-                "Reject non-essential",
-                "Manage cookies",
-                ""
-              ],
-              "has_inputs": false
-            }
-          ],
-          "action": "Reject non-essential"
-        },
-        {
-          "step": 1,
-          "notices": []
-        },
-        {
-          "step": 0,
-          "notices": [],
-          "phase": "after_add"
-        }
-      ],
-      "unresolved_notice": false,
-      "order_button_after_notices": true,
-      "closure_notice_only": false,
-      "stale_closure_notice": false,
-      "basket_probe": {
-        "passed": true,
-        "steps": [
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nChristmas flavours, smashed into one irresistible burger! Christmas Smash Burger for \u00a314.95!\nEnjoy our new Starters! Corn dog, Pork Belly Chunks & more for \u00a39.95!\n**New Christmas Smash Burger**\nTop Selling Items\nStarters\nSmash Burgers\nChicken Burgers\nVegan & Vegetarian\nKids Menu\nSauces\nDesserts\nShakes\nDrinks\n**New Christmas Smash Burger**\nLimited Edition Christmas Smash Burger\nPrime smashed beef patty, sausage, sage & onion stuffing patty, melted cheese, crispy bacon and cranberry sauce, finished with a pig in a blanket, served with fries\n\u00a314.95\nTop Selling Items\nA quick look at our top sellers chosen by you!\nClassic Cheese & Bacon Burger\nTopped with melted American cheddar, crispy bacon, fresh lettuce, pickles, mayo, and ketchup.\n\u00a313.95\nCheeseburger & Fries\n\u00a37.50\nStack House Burger\nTriple-stacked with melted American cheddar, crispy bacon, crunchy onion rings, and signature Smash sauce.\n\u00a317.50\nNEW! Corn Dogs (4 pcs)\nFour golden-fried corn dogs with a crispy cornmeal coating, topped with ketchup, mustard sauce, and crispy onions.\n\u00a39.95\nNEW! Pork Belly Chunks\nCrispy pork belly chunks, slow-cooked for maximum flavour and served with BBQ sauce and sriracha dip.\n\u00a39.95\nStarters\nNEW! Mini Duck Spring Rolls\nServed With Hoin Sin Sauce\n\u00a39.95\nNEW! Corn Dogs (4 pcs)\nFour golden-fried corn dogs with a crispy cornmeal coating, topped with ketchup, mustard sauce, and crispy onions.\n\u00a39.95\nNEW! Pork Belly Chunks\nCrispy pork belly chunks, slow-cooked for maximum flavour and served with BBQ sauce and sriracha dip.\n\u00a39.95\nBBQ American Buffalo Wings\nSmokey BBQ\n\u00a38.95\nHot & Spicy American Buffalo Wings\nHot & Spicy\n\u00a38.95\nAmerican Chicken Tenders\nCrispy golden and bursting with flavour, ser",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nChristmas flavours, smashed into one irresistible burger! Christmas Smash Burger for \u00a314.95!\nEnjoy our new Starters! Corn dog, Pork Belly Chunks & more for \u00a39.95!\n**New Christmas Smash Burger**\nTop Selling Items\nStarters\nSmash Burgers\nChicken Burgers\nVegan & Vegetarian\nKids Menu\nSauces\nDesserts\nShakes\nDrinks\n**New Christmas Smash Burger**\nLimited Edition Christmas Smash Burger\nPrime smashed beef patty, sausage, sage & onion stuffing patty, melted cheese, crispy bacon and cranberry sauce, finished with a pig in a blanket, served with fries\n\u00a314.95\nTop Selling Items\nA quick look at our top sellers chosen by you!\nClassic Cheese & Bacon Burger\nTopped with melted American cheddar, crispy bacon, fresh lettuce, pickles, mayo, and ketchup.\n\u00a313.95\nCheeseburger & Fries\n\u00a37.50\nStack House Burger\nTriple-stacked with melted American cheddar, crispy bacon, crunchy onion rings, and signature Smash sauce.\n\u00a317.50\nNEW! Corn Dogs (4 pcs)\nFour golden-fried corn dogs with a crispy cornmeal coating, topped with ketchup, mustard sauce, and crispy onions.\n\u00a39.95\nNEW! Pork Belly Chunks\nCrispy pork belly chunks, slow-cooked for maximum flavour and served with BBQ sauce and sriracha dip.\n\u00a39.95\nStarters\nNEW! Mini Duck Spring Rolls\nServed With Hoin Sin Sauce\n\u00a39.95\nNEW! Corn Dogs (4 pcs)\nFour golden-fried corn dogs with a crispy cornmeal coating, topped with ketchup, mustard sauce, and crispy onions.\n\u00a39.95\nNEW! Pork Belly Chunks\nCrispy pork belly chunks, slow-cooked for maximum flavour and served with BBQ sauce and sriracha dip.\n\u00a39.95\nBBQ American Buffalo Wings\nSmokey BBQ\n\u00a38.95\nHot & Spicy American Buffalo Wings\nHot & Spicy\n\u00a38.95\nAmerican Chicken Tenders\nCrispy golden and bursting with flavour, ser",
-            "notices": [
-              {
-                "text": "Coke Can\n1\nAdd to order\n\u00a32.50",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a32.50"
-                ],
-                "has_inputs": false
-              }
-            ]
-          },
-          {
-            "phase": "basket_added",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nCoke Can\n\u00a32.50\n1\nSubtotal\n\u00a32.50\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a35.79\nAdd special instructions\nCheckout\nChristmas flavours, smashed into one irresistible burger! Christmas Smash Burger for \u00a314.95!\nEnjoy our new Starters! Corn dog, Pork Belly Chunks & more for \u00a39.95!\n**New Christmas Smash Burger**\nTop Selling Items\nStarters\nSmash Burgers\nChicken Burgers\nVegan & Vegetarian\nKids Menu\nSauces\nDesserts\nShakes\nDrinks\n**New Christmas Smash Burger**\nLimited Edition Christmas Smash Burger\nPrime smashed beef patty, sausage, sage & onion stuffing patty, melted cheese, crispy bacon and cranberry sauce, finished with a pig in a blanket, served with fries\n\u00a314.95\nTop Selling Items\nA quick look at our top sellers chosen by you!\nClassic Cheese & Bacon Burger\nTopped with melted American cheddar, crispy bacon, fresh lettuce, pickles, mayo, and ketchup.\n\u00a313.95\nCheeseburger & Fries\n\u00a37.50\nStack House Burger\nTriple-stacked with melted American cheddar, crispy bacon, crunchy onion rings, and signature Smash sauce.\n\u00a317.50\nNEW! Corn Dogs (4 pcs)\nFour golden-fried corn dogs with a crispy cornmeal coating, topped with ketchup, mustard sauce, and crispy onions.\n\u00a39.95\nNEW! Pork Belly Chunks\nCrispy pork belly chunks, slow-cooked for maximum flavour and served with BBQ sauce and sriracha dip.\n\u00a39.95\nStarters\nNEW! Mini Duck Spring Rolls\nServed With Hoin Sin Sauce\n\u00a39.95\nNEW! Corn Dogs (4 pcs)\nFour golden-fried corn dogs with a crispy cornmeal coating, topped with ketchup, mustard sauce, and crispy onions.\n\u00a39.95\nNEW! Pork Belly Chunks\nCrispy pork belly chunks, slow-cooked for maximum flavour and served with BBQ sauce and sriracha dip.\n\u00a39.95\nBBQ American Buffalo Wings\nSmokey BBQ\n\u00a38.95\nHot & Spicy American B",
-            "notices": []
-          }
-        ],
-        "item": "Coke Can",
-        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
-      }
-    },
-    {
       "name": "Chinese Kitchen",
       "status": "open",
       "notice": "",
@@ -290,6 +221,75 @@
           }
         ],
         "item": "Coke",
+        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
+      }
+    },
+    {
+      "name": "Dominos",
+      "status": "open",
+      "notice": "",
+      "notice_transcript": [
+        {
+          "step": 0,
+          "notices": [
+            {
+              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
+              "buttons": [
+                "Accept all",
+                "Reject non-essential",
+                "Manage cookies",
+                ""
+              ],
+              "has_inputs": false
+            }
+          ],
+          "action": "Reject non-essential"
+        },
+        {
+          "step": 1,
+          "notices": []
+        },
+        {
+          "step": 0,
+          "notices": [],
+          "phase": "after_add"
+        }
+      ],
+      "unresolved_notice": false,
+      "order_button_after_notices": true,
+      "closure_notice_only": false,
+      "stale_closure_notice": false,
+      "basket_probe": {
+        "passed": true,
+        "steps": [
+          {
+            "phase": "before_item",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry out our Delivery Only Deal: Get 2 medium pizzas for just \u00a323! Perfect for sharing\nDiscover our NEW Melon Diesel Pizza! \u00a31 of every pizza is donated to Cancer Relief!\nCraving something Sweet? Ben & Jerry's Buy 1 Get 1 Half Price 100ml only \u00a35.09!\nTop Selling Items\nDelivery Only Deal 2 Medium Pizzas For \u00a323\nSpecial Offers!\nHalf And Half Pizza\nBuild Your Own Pizza\nDeluxe Premium Pizzas\nClazzic's Pizzas\nVegan Pizzas\nDomino's Pizza Menu....These Prices are for Collection Instore only.\nSides\nDesserts\nDips\nDomino's Drinks\nTop Selling Items\nA quick look at our top sellers chosen by you!\n2 Medium Pizzas Delivery For \u00a323\nDelivery Only Offer 2 x Medium Pizzas\n\u00a323.00\nMargherita Medium\nTomato Sauce & 100% Mozzarella Cheese\n\u00a313.99\nTony Pepperoni Medium\nTomato sauce, extra 100% mozzarella cheese and double pepperoni\n\u00a314.99\nBuild Your Own Medium\nChoose your dough, base sauce and any number of toppings\n\u00a314.99\nChicken Combo X17 (New)\nA selection of our most famous side orders: Kickers, Strippers & Chicken Wings\n\u00a311.59\nDelivery Only Deal 2 Medium Pizzas For \u00a323\n2 Medium Pizzas Delivery For \u00a323\nDelivery Only Offer 2 x Medium Pizzas\n\u00a323.00\nSpecial Offers!\nChicken Combo X17 (New)\nA selection of our most famous side orders: Kickers, Strippers & Chicken Wings\n\u00a311.59\nChicken Wings Combo x 18 (New)\nChicken Wings 6x Cooked in bourbon, 6x Honey and Mustard, 6x BBQ Sauce\n\u00a311.59\nBen & Jerrys Buy 1 Get 1 Half Price\n500ml\n\u00a312.74\nBen & Jerrys Buy 1 Get 1 Half Price\n100ml\n\u00a35.09\n2 Lava Cakes for \u00a35.09\n\u00a35.59\nHalf And Half Pizza\nHalf And Half Medium\nHalf of one, half of another - best of both worlds\n\u00a313.99\nHalf and Half Family (Finizzima dough only)\nHalf of one, half of another - the best of both w",
+            "notices": []
+          },
+          {
+            "phase": "item_dialog",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry out our Delivery Only Deal: Get 2 medium pizzas for just \u00a323! Perfect for sharing\nDiscover our NEW Melon Diesel Pizza! \u00a31 of every pizza is donated to Cancer Relief!\nCraving something Sweet? Ben & Jerry's Buy 1 Get 1 Half Price 100ml only \u00a35.09!\nTop Selling Items\nDelivery Only Deal 2 Medium Pizzas For \u00a323\nSpecial Offers!\nHalf And Half Pizza\nBuild Your Own Pizza\nDeluxe Premium Pizzas\nClazzic's Pizzas\nVegan Pizzas\nDomino's Pizza Menu....These Prices are for Collection Instore only.\nSides\nDesserts\nDips\nDomino's Drinks\nTop Selling Items\nA quick look at our top sellers chosen by you!\n2 Medium Pizzas Delivery For \u00a323\nDelivery Only Offer 2 x Medium Pizzas\n\u00a323.00\nMargherita Medium\nTomato Sauce & 100% Mozzarella Cheese\n\u00a313.99\nTony Pepperoni Medium\nTomato sauce, extra 100% mozzarella cheese and double pepperoni\n\u00a314.99\nBuild Your Own Medium\nChoose your dough, base sauce and any number of toppings\n\u00a314.99\nChicken Combo X17 (New)\nA selection of our most famous side orders: Kickers, Strippers & Chicken Wings\n\u00a311.59\nDelivery Only Deal 2 Medium Pizzas For \u00a323\n2 Medium Pizzas Delivery For \u00a323\nDelivery Only Offer 2 x Medium Pizzas\n\u00a323.00\nSpecial Offers!\nChicken Combo X17 (New)\nA selection of our most famous side orders: Kickers, Strippers & Chicken Wings\n\u00a311.59\nChicken Wings Combo x 18 (New)\nChicken Wings 6x Cooked in bourbon, 6x Honey and Mustard, 6x BBQ Sauce\n\u00a311.59\nBen & Jerrys Buy 1 Get 1 Half Price\n500ml\n\u00a312.74\nBen & Jerrys Buy 1 Get 1 Half Price\n100ml\n\u00a35.09\n2 Lava Cakes for \u00a35.09\n\u00a35.59\nHalf And Half Pizza\nHalf And Half Medium\nHalf of one, half of another - best of both worlds\n\u00a313.99\nHalf and Half Family (Finizzima dough only)\nHalf of one, half of another - the best of both w",
+            "notices": [
+              {
+                "text": "Coca Cola\n\n33cl\n\n1\nAdd to order\n\u00a31.99",
+                "buttons": [
+                  "",
+                  "",
+                  "",
+                  "Add to order\n\u00a31.99"
+                ],
+                "has_inputs": false
+              }
+            ]
+          },
+          {
+            "phase": "basket_added",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nCoca Cola\n\u00a31.99\n1\nSubtotal\n\u00a31.99\nTotal\n\u00a31.99\nAdd special instructions\nCheckout\nTry out our Delivery Only Deal: Get 2 medium pizzas for just \u00a323! Perfect for sharing\nDiscover our NEW Melon Diesel Pizza! \u00a31 of every pizza is donated to Cancer Relief!\nCraving something Sweet? Ben & Jerry's Buy 1 Get 1 Half Price 100ml only \u00a35.09!\nTop Selling Items\nDelivery Only Deal 2 Medium Pizzas For \u00a323\nSpecial Offers!\nHalf And Half Pizza\nBuild Your Own Pizza\nDeluxe Premium Pizzas\nClazzic's Pizzas\nVegan Pizzas\nDomino's Pizza Menu....These Prices are for Collection Instore only.\nSides\nDesserts\nDips\nDomino's Drinks\nTop Selling Items\nA quick look at our top sellers chosen by you!\n2 Medium Pizzas Delivery For \u00a323\nDelivery Only Offer 2 x Medium Pizzas\n\u00a323.00\nMargherita Medium\nTomato Sauce & 100% Mozzarella Cheese\n\u00a313.99\nTony Pepperoni Medium\nTomato sauce, extra 100% mozzarella cheese and double pepperoni\n\u00a314.99\nBuild Your Own Medium\nChoose your dough, base sauce and any number of toppings\n\u00a314.99\nChicken Combo X17 (New)\nA selection of our most famous side orders: Kickers, Strippers & Chicken Wings\n\u00a311.59\nDelivery Only Deal 2 Medium Pizzas For \u00a323\n2 Medium Pizzas Delivery For \u00a323\nDelivery Only Offer 2 x Medium Pizzas\n\u00a323.00\nSpecial Offers!\nChicken Combo X17 (New)\nA selection of our most famous side orders: Kickers, Strippers & Chicken Wings\n\u00a311.59\nChicken Wings Combo x 18 (New)\nChicken Wings 6x Cooked in bourbon, 6x Honey and Mustard, 6x BBQ Sauce\n\u00a311.59\nBen & Jerrys Buy 1 Get 1 Half Price\n500ml\n\u00a312.74\nBen & Jerrys Buy 1 Get 1 Half Price\n100ml\n\u00a35.09\n2 Lava Cakes for \u00a35.09\n\u00a35.59\nHalf And Half Pizza\nHalf And Half Medium\nHalf of one, half of another - best of both worlds\n\u00a313.99\nHalf and Half Family (Finizzima dough o",
+            "notices": []
+          }
+        ],
+        "item": "Coca Cola",
         "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
       }
     }
@@ -798,9 +798,9 @@
   ],
   "recovery_streak": 0,
   "last_result": "open",
-  "last_confirmed_at": "2026-12-17T22:49:15.979583+01:00",
+  "last_confirmed_at": "2026-12-17T22:51:15.980187+01:00",
   "last_sample_check": {
-    "at": "2026-12-17T22:49:15.979583+01:00",
+    "at": "2026-12-17T22:51:15.980187+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
