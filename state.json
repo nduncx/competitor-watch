@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-18T10:03:12.198733+01:00",
+  "last_observed_at": "2026-12-18T10:05:12.199362+01:00",
   "last_venues": [
     {
       "name": "Laguna Bar",
@@ -125,11 +125,6 @@
     }
   ],
   "notification_receipts": [
-    {
-      "id": "2026-12-11T20:19:24.459005+01:00:closed",
-      "subject": "Hungry Monkey is STILL not taking orders (20:19)",
-      "delivered_at": "2026-12-11T20:19:57.783398+01:00"
-    },
     {
       "id": "2026-12-11T20:21:24.463084+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (20:21)",
@@ -624,13 +619,18 @@
       "id": "2026-12-18T10:03:12.198733+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (10:03)",
       "delivered_at": "2026-12-18T10:03:46.180585+01:00"
+    },
+    {
+      "id": "2026-12-18T10:05:12.199362+01:00:closed",
+      "subject": "Hungry Monkey is STILL not taking orders (10:05)",
+      "delivered_at": "2026-12-18T10:05:46.095108+01:00"
     }
   ],
   "recovery_streak": 0,
   "last_result": "closed",
-  "last_confirmed_at": "2026-12-18T10:03:12.198733+01:00",
+  "last_confirmed_at": "2026-12-18T10:05:12.199362+01:00",
   "last_sample_check": {
-    "at": "2026-12-18T10:03:12.198733+01:00",
+    "at": "2026-12-18T10:05:12.199362+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
