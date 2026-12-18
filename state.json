@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-18T10:31:12.199935+01:00",
+  "last_observed_at": "2026-12-18T10:33:12.200461+01:00",
   "last_venues": [
     {
       "name": "Papichurro",
@@ -125,11 +125,6 @@
     }
   ],
   "notification_receipts": [
-    {
-      "id": "2026-12-13T19:06:54.777316+01:00:closed",
-      "subject": "Hungry Monkey is STILL not taking orders (19:06)",
-      "delivered_at": "2026-12-13T19:07:28.996144+01:00"
-    },
     {
       "id": "2026-12-13T19:08:54.777581+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (19:08)",
@@ -624,13 +619,18 @@
       "id": "2026-12-18T10:31:12.199935+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (10:31)",
       "delivered_at": "2026-12-18T10:31:46.317844+01:00"
+    },
+    {
+      "id": "2026-12-18T10:33:12.200461+01:00:closed",
+      "subject": "Hungry Monkey is STILL not taking orders (10:33)",
+      "delivered_at": "2026-12-18T10:33:45.773242+01:00"
     }
   ],
   "recovery_streak": 0,
   "last_result": "closed",
-  "last_confirmed_at": "2026-12-18T10:31:12.199935+01:00",
+  "last_confirmed_at": "2026-12-18T10:33:12.200461+01:00",
   "last_sample_check": {
-    "at": "2026-12-18T10:31:12.199935+01:00",
+    "at": "2026-12-18T10:33:12.200461+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
