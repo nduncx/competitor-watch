@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-18T10:37:12.201133+01:00",
+  "last_observed_at": "2026-12-18T10:39:12.201619+01:00",
   "last_venues": [
     {
       "name": "Papichurro",
@@ -125,11 +125,6 @@
     }
   ],
   "notification_receipts": [
-    {
-      "id": "2026-12-13T19:12:54.778144+01:00:open",
-      "subject": "Hungry Monkey is taking orders again (19:12) - basket test passed",
-      "delivered_at": "2026-12-13T19:13:43.713937+01:00"
-    },
     {
       "id": "monitor:2026-12-13T23:00:54.725279+01:00:no_samples",
       "subject": "Competitor Watch: no suitable stores available to test",
@@ -624,13 +619,18 @@
       "id": "2026-12-18T10:37:12.201133+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (10:37)",
       "delivered_at": "2026-12-18T10:37:45.779313+01:00"
+    },
+    {
+      "id": "2026-12-18T10:39:12.201619+01:00:closed",
+      "subject": "Hungry Monkey is STILL not taking orders (10:39)",
+      "delivered_at": "2026-12-18T10:39:45.805864+01:00"
     }
   ],
   "recovery_streak": 0,
   "last_result": "closed",
-  "last_confirmed_at": "2026-12-18T10:37:12.201133+01:00",
+  "last_confirmed_at": "2026-12-18T10:39:12.201619+01:00",
   "last_sample_check": {
-    "at": "2026-12-18T10:37:12.201133+01:00",
+    "at": "2026-12-18T10:39:12.201619+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
