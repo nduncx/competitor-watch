@@ -1,8 +1,8 @@
 {
-  "status": "open",
-  "since": "2026-12-18T10:25:12.200046+01:00",
-  "alerted": false,
-  "notice": "",
+  "status": "closed",
+  "since": "2026-12-18T10:29:12.199715+01:00",
+  "alerted": true,
+  "notice": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.",
   "last_checked_date": "2026-12-18",
   "applied_recoveries": [
     "2026-09-25-missed-closure-reopening",
@@ -10,16 +10,23 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-18T10:27:12.200066+01:00",
+  "last_observed_at": "2026-12-18T10:29:12.199715+01:00",
   "last_venues": [
     {
-      "name": "Essaouira",
-      "status": "venue_closed",
-      "notice": "We are currently closed but you can still pre-order.",
+      "name": "Papichurro",
+      "status": "closed",
+      "notice": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.",
       "notice_transcript": [
         {
           "step": 0,
           "notices": [
+            {
+              "text": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.\nGOT IT",
+              "buttons": [
+                "GOT IT"
+              ],
+              "has_inputs": false
+            },
             {
               "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
               "buttons": [
@@ -31,159 +38,56 @@
               "has_inputs": false
             }
           ],
-          "action": "Reject non-essential"
-        },
-        {
-          "step": 1,
-          "notices": []
+          "covered_buttons": [
+            "Reject non-essential"
+          ]
         }
       ],
-      "unresolved_notice": false,
-      "order_button_after_notices": true,
+      "unresolved_notice": true,
+      "order_button_after_notices": false,
+      "closure_notice_only": false,
+      "stale_closure_notice": false,
+      "basket_probe": {}
+    },
+    {
+      "name": "Fresh Organic Juice Bar",
+      "status": "closed",
+      "notice": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.",
+      "notice_transcript": [
+        {
+          "step": 0,
+          "notices": [
+            {
+              "text": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.\nGOT IT",
+              "buttons": [
+                "GOT IT"
+              ],
+              "has_inputs": false
+            },
+            {
+              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
+              "buttons": [
+                "Accept all",
+                "Reject non-essential",
+                "Manage cookies",
+                ""
+              ],
+              "has_inputs": false
+            }
+          ],
+          "covered_buttons": [
+            "Reject non-essential"
+          ]
+        }
+      ],
+      "unresolved_notice": true,
+      "order_button_after_notices": false,
       "closure_notice_only": false,
       "stale_closure_notice": false,
       "basket_probe": {}
     },
     {
       "name": "NAAFI Ocean Village",
-      "status": "open",
-      "notice": "",
-      "notice_transcript": [
-        {
-          "step": 0,
-          "notices": [
-            {
-              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
-              "buttons": [
-                "Accept all",
-                "Reject non-essential",
-                "Manage cookies",
-                ""
-              ],
-              "has_inputs": false
-            }
-          ],
-          "action": "Reject non-essential"
-        },
-        {
-          "step": 1,
-          "notices": []
-        },
-        {
-          "step": 0,
-          "notices": [],
-          "phase": "after_add"
-        }
-      ],
-      "unresolved_notice": false,
-      "order_button_after_notices": true,
-      "closure_notice_only": false,
-      "stale_closure_notice": false,
-      "basket_probe": {
-        "passed": true,
-        "steps": [
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nDiscover timeless elegance with our premium fragrances! Iconic brands: Paco Rabanne, Versace & more!\nHungry? Weve got you covered! Breakfast Bap & Hot Drink for only \u00a36!\nTreat yourself to a delicious muffin! Salted Caramel, Blueberry Crumble Muffins & more for just \u00a33!\nTop Selling Items\nAll-day Breakfast Meal Deal\nAll-day Breakfast Baps\nSandwiches, Paninis & Toasties\nCakes & Donuts\nChocolate Bars\nYankee Candles\nIce Cream\nSmoothies\nIced Drinks\nSoft Drinks\nCoffee & Hot Drinks\nBeers & Ciders\nSoft Toy\nFragrances\nSpirits\nTop Selling Items\nA quick look at our top sellers chosen by you!\nPaco Rabanne One Million EDT 100ml\n\u00a380.00\nVersace Eros EDT 100ml Him\n\u00a375.00\nBOSS Infinite EDP 100ml\n\u00a390.00\nYankee Candles Signature Large Jar Midsummer Night 567g\n\u00a322.50\nYankee Candles Signature Large Jar Midnight Jasmine 567g\n\u00a322.50\nYankee Candles Signature Bayside Cedar 567g\n\u00a322.50\nYankee Candles Signature Stargazing 567g\n\u00a322.50\nOld and Rare Inchgower 15yr\n\u00a3110.00\nGlenmorangie Original 12 Years Old 1Ltr\n\u00a335.00\nAU Vodka Blue Raspberry 1L\n\u00a342.50\nAll-day Breakfast Meal Deal\nChoose your breakfast bap, add a sauce, then add your hot drink!\nBreakfast Bap & Hot Drink for \u00a36!\n\u00a36.00\nAll-day Breakfast Baps\nSausage Bap\nPork Sausages served inside a floured Bap\n\u00a33.95\nBacon Bap\nStreaky Bacon served inside a floured Bap\n\u00a33.95\nSandwiches, Paninis & Toasties\nHam Cheese & Pickle Sandwich Baguette\nWhite sandwich baguette filled with sliced ham and cheese with Branston pickle\n\u00a34.75\nChicken Tikka Sandwich Baguette\nWhite sandwich baguette filled with sliced chicken & Tikka sauce\n\u00a34.75\nBLT Sandwich Baguette\nWhite sandwich baguette filled with bacon, lettuce & tomato slices\n\u00a34.75\nTuna Mayo & Sweetcorn Sandwich ",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nDiscover timeless elegance with our premium fragrances! Iconic brands: Paco Rabanne, Versace & more!\nHungry? Weve got you covered! Breakfast Bap & Hot Drink for only \u00a36!\nTreat yourself to a delicious muffin! Salted Caramel, Blueberry Crumble Muffins & more for just \u00a33!\nTop Selling Items\nAll-day Breakfast Meal Deal\nAll-day Breakfast Baps\nSandwiches, Paninis & Toasties\nCakes & Donuts\nChocolate Bars\nYankee Candles\nIce Cream\nSmoothies\nIced Drinks\nSoft Drinks\nCoffee & Hot Drinks\nBeers & Ciders\nSoft Toy\nFragrances\nSpirits\nTop Selling Items\nA quick look at our top sellers chosen by you!\nPaco Rabanne One Million EDT 100ml\n\u00a380.00\nVersace Eros EDT 100ml Him\n\u00a375.00\nBOSS Infinite EDP 100ml\n\u00a390.00\nYankee Candles Signature Large Jar Midsummer Night 567g\n\u00a322.50\nYankee Candles Signature Large Jar Midnight Jasmine 567g\n\u00a322.50\nYankee Candles Signature Bayside Cedar 567g\n\u00a322.50\nYankee Candles Signature Stargazing 567g\n\u00a322.50\nOld and Rare Inchgower 15yr\n\u00a3110.00\nGlenmorangie Original 12 Years Old 1Ltr\n\u00a335.00\nAU Vodka Blue Raspberry 1L\n\u00a342.50\nAll-day Breakfast Meal Deal\nChoose your breakfast bap, add a sauce, then add your hot drink!\nBreakfast Bap & Hot Drink for \u00a36!\n\u00a36.00\nAll-day Breakfast Baps\nSausage Bap\nPork Sausages served inside a floured Bap\n\u00a33.95\nBacon Bap\nStreaky Bacon served inside a floured Bap\n\u00a33.95\nSandwiches, Paninis & Toasties\nHam Cheese & Pickle Sandwich Baguette\nWhite sandwich baguette filled with sliced ham and cheese with Branston pickle\n\u00a34.75\nChicken Tikka Sandwich Baguette\nWhite sandwich baguette filled with sliced chicken & Tikka sauce\n\u00a34.75\nBLT Sandwich Baguette\nWhite sandwich baguette filled with bacon, lettuce & tomato slices\n\u00a34.75\nTuna Mayo & Sweetcorn Sandwich ",
-            "notices": [
-              {
-                "text": "Coca Cola 500ml\n1\nAdd to order\n\u00a32.50",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a32.50"
-                ],
-                "has_inputs": false
-              }
-            ]
-          },
-          {
-            "phase": "basket_added",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nCoca Cola 500ml\n\u00a32.50\n1\nSubtotal\n\u00a32.50\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a35.79\nAdd special instructions\nCheckout\nDiscover timeless elegance with our premium fragrances! Iconic brands: Paco Rabanne, Versace & more!\nHungry? Weve got you covered! Breakfast Bap & Hot Drink for only \u00a36!\nTreat yourself to a delicious muffin! Salted Caramel, Blueberry Crumble Muffins & more for just \u00a33!\nTop Selling Items\nAll-day Breakfast Meal Deal\nAll-day Breakfast Baps\nSandwiches, Paninis & Toasties\nCakes & Donuts\nChocolate Bars\nYankee Candles\nIce Cream\nSmoothies\nIced Drinks\nSoft Drinks\nCoffee & Hot Drinks\nBeers & Ciders\nSoft Toy\nFragrances\nSpirits\nTop Selling Items\nA quick look at our top sellers chosen by you!\nPaco Rabanne One Million EDT 100ml\n\u00a380.00\nVersace Eros EDT 100ml Him\n\u00a375.00\nBOSS Infinite EDP 100ml\n\u00a390.00\nYankee Candles Signature Large Jar Midsummer Night 567g\n\u00a322.50\nYankee Candles Signature Large Jar Midnight Jasmine 567g\n\u00a322.50\nYankee Candles Signature Bayside Cedar 567g\n\u00a322.50\nYankee Candles Signature Stargazing 567g\n\u00a322.50\nOld and Rare Inchgower 15yr\n\u00a3110.00\nGlenmorangie Original 12 Years Old 1Ltr\n\u00a335.00\nAU Vodka Blue Raspberry 1L\n\u00a342.50\nAll-day Breakfast Meal Deal\nChoose your breakfast bap, add a sauce, then add your hot drink!\nBreakfast Bap & Hot Drink for \u00a36!\n\u00a36.00\nAll-day Breakfast Baps\nSausage Bap\nPork Sausages served inside a floured Bap\n\u00a33.95\nBacon Bap\nStreaky Bacon served inside a floured Bap\n\u00a33.95\nSandwiches, Paninis & Toasties\nHam Cheese & Pickle Sandwich Baguette\nWhite sandwich baguette filled with sliced ham and cheese with Branston pickle\n\u00a34.75\nChicken Tikka Sandwich Baguette\nWhite sandwich baguette filled with sliced chicken & Tikka sauce\n\u00a34.75\nBLT Sandwich Baguet",
-            "notices": []
-          }
-        ],
-        "item": "Coca Cola 500ml",
-        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
-      }
-    },
-    {
-      "name": "El Refugio Takeaway",
-      "status": "open",
-      "notice": "",
-      "notice_transcript": [
-        {
-          "step": 0,
-          "notices": [
-            {
-              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
-              "buttons": [
-                "Accept all",
-                "Reject non-essential",
-                "Manage cookies",
-                ""
-              ],
-              "has_inputs": false
-            }
-          ],
-          "action": "Reject non-essential"
-        },
-        {
-          "step": 1,
-          "notices": []
-        },
-        {
-          "step": 0,
-          "notices": [],
-          "phase": "after_add"
-        }
-      ],
-      "unresolved_notice": false,
-      "order_button_after_notices": true,
-      "closure_notice_only": false,
-      "stale_closure_notice": false,
-      "basket_probe": {
-        "passed": true,
-        "steps": [
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nAmazing prices! Beef or American Burger with Chips & Drink only for \u00a39.15!\nGrab a fresh favourite - Serrano Ham, Tuna Vegetable Rolls & more from only \u00a34.90!\nTop Selling Items\nBreakfast\nHot-Fill Rolls\nCombined Dishes\nWRAP\nFresh Rolls\nBeef Burgers (100% Beef)\nCrispy Chicken Burgers\nBurger Menu\nSides\nSalads\nChips\nSauce Tubes\nSmoothies\nSoft Drinks\nTop Selling Items\nA quick look at our top sellers chosen by you!\nChicken in Pepper Sauce\n\u00a39.80\nBreaded Chicken Hot-Fill Roll\nPollo empanado Bocadillo\n\u00a35.50\nAfricano Chicken Hot-Fill Roll\nAfricano pollo bocadillo especial. Grilled onions and African sauce\n\u00a35.50\nBreakfast\nScrambled Eggs\neggs, cream, and bread\n\u00a33.70\nScrambled Eggs with Ham and Cheese\n\u00a34.90\nFrench Omelette\n\u00a33.70\nFrench Omelette with Ham and Cheese\n\u00a34.90\nEnglish Breakfast\n2 eggs, 2 sausage, 2 bacon, bread and beans\n\u00a310.00\nHot-Fill Rolls\nBocadillos Especiales\nAfricano Chicken Hot-Fill Roll\nAfricano pollo bocadillo especial. Grilled onions and African sauce\n\u00a35.50\nAfricano Pork Hot-Fill Roll\nAfricano lomo bocadillo especial. Grilled onions and African sauce\n\u00a35.50\nFurru\u00f1o Chicken Hot-Fill Roll\nFurru\u00f1o chicken bocadillo especial. Grilled onions and furru\u00f1o sauce\n\u00a35.50\nFurru\u00f1o Pork Hot-Fill Roll\nFurru\u00f1o lomo bocadillo especial. Grilled onions and furru\u00f1o sauce\n\u00a35.50\nSerranito Chicken Hot-Fill Roll\nSerranito pollo bocadillo especial. Serrano ham and fried peppers\n\u00a36.80\nSerranito Pork Hot-Fill Roll\nSerranito lomo bocadillo especial. Serrano ham and fried peppers\n\u00a36.80\nGreen Sauce Chicken Hot-Fill Roll\nSalsa verde pollo bocadillo especial. Egg and alioli / huevo y alioli\n\u00a35.90\nGreen Sauce Pork Hot-Fill Roll\nSalsa verde lomo bocadillo especial. Egg and alioli / huevo y alio",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nAmazing prices! Beef or American Burger with Chips & Drink only for \u00a39.15!\nGrab a fresh favourite - Serrano Ham, Tuna Vegetable Rolls & more from only \u00a34.90!\nTop Selling Items\nBreakfast\nHot-Fill Rolls\nCombined Dishes\nWRAP\nFresh Rolls\nBeef Burgers (100% Beef)\nCrispy Chicken Burgers\nBurger Menu\nSides\nSalads\nChips\nSauce Tubes\nSmoothies\nSoft Drinks\nTop Selling Items\nA quick look at our top sellers chosen by you!\nChicken in Pepper Sauce\n\u00a39.80\nBreaded Chicken Hot-Fill Roll\nPollo empanado Bocadillo\n\u00a35.50\nAfricano Chicken Hot-Fill Roll\nAfricano pollo bocadillo especial. Grilled onions and African sauce\n\u00a35.50\nBreakfast\nScrambled Eggs\neggs, cream, and bread\n\u00a33.70\nScrambled Eggs with Ham and Cheese\n\u00a34.90\nFrench Omelette\n\u00a33.70\nFrench Omelette with Ham and Cheese\n\u00a34.90\nEnglish Breakfast\n2 eggs, 2 sausage, 2 bacon, bread and beans\n\u00a310.00\nHot-Fill Rolls\nBocadillos Especiales\nAfricano Chicken Hot-Fill Roll\nAfricano pollo bocadillo especial. Grilled onions and African sauce\n\u00a35.50\nAfricano Pork Hot-Fill Roll\nAfricano lomo bocadillo especial. Grilled onions and African sauce\n\u00a35.50\nFurru\u00f1o Chicken Hot-Fill Roll\nFurru\u00f1o chicken bocadillo especial. Grilled onions and furru\u00f1o sauce\n\u00a35.50\nFurru\u00f1o Pork Hot-Fill Roll\nFurru\u00f1o lomo bocadillo especial. Grilled onions and furru\u00f1o sauce\n\u00a35.50\nSerranito Chicken Hot-Fill Roll\nSerranito pollo bocadillo especial. Serrano ham and fried peppers\n\u00a36.80\nSerranito Pork Hot-Fill Roll\nSerranito lomo bocadillo especial. Serrano ham and fried peppers\n\u00a36.80\nGreen Sauce Chicken Hot-Fill Roll\nSalsa verde pollo bocadillo especial. Egg and alioli / huevo y alioli\n\u00a35.90\nGreen Sauce Pork Hot-Fill Roll\nSalsa verde lomo bocadillo especial. Egg and alioli / huevo y alio",
-            "notices": [
-              {
-                "text": "Small Chips\n\nPatatas fritas peque\u00f1as\n\nChoose your Free Sauce\nAdd Alioli\nAdd Mayonnaise\nAdd Ketchup\nAdd Cocktail Sauce\nAdd Gaucha Sauce\nAdd Mojo Picon Sauce\nAdd BBQ Sauce\nAdd Cheddar Sauce\n\u00a30.50\nAdd Green Sauce\nAdd Pepper Sauce\n\u00a31.00\nAdd Mustard\nAdd African Sauce\nAdd HP sauce\nOut of stock\n1\nAdd to order\n\u00a32.00",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a32.00"
-                ],
-                "has_inputs": false
-              }
-            ]
-          },
-          {
-            "phase": "basket_added",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nSmall Chips\n\u00a32.00\n1\nSubtotal\n\u00a32.00\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a35.29\nAdd special instructions\nCheckout\nAmazing prices! Beef or American Burger with Chips & Drink only for \u00a39.15!\nGrab a fresh favourite - Serrano Ham, Tuna Vegetable Rolls & more from only \u00a34.90!\nTop Selling Items\nBreakfast\nHot-Fill Rolls\nCombined Dishes\nWRAP\nFresh Rolls\nBeef Burgers (100% Beef)\nCrispy Chicken Burgers\nBurger Menu\nSides\nSalads\nChips\nSauce Tubes\nSmoothies\nSoft Drinks\nTop Selling Items\nA quick look at our top sellers chosen by you!\nChicken in Pepper Sauce\n\u00a39.80\nBreaded Chicken Hot-Fill Roll\nPollo empanado Bocadillo\n\u00a35.50\nAfricano Chicken Hot-Fill Roll\nAfricano pollo bocadillo especial. Grilled onions and African sauce\n\u00a35.50\nBreakfast\nScrambled Eggs\neggs, cream, and bread\n\u00a33.70\nScrambled Eggs with Ham and Cheese\n\u00a34.90\nFrench Omelette\n\u00a33.70\nFrench Omelette with Ham and Cheese\n\u00a34.90\nEnglish Breakfast\n2 eggs, 2 sausage, 2 bacon, bread and beans\n\u00a310.00\nHot-Fill Rolls\nBocadillos Especiales\nAfricano Chicken Hot-Fill Roll\nAfricano pollo bocadillo especial. Grilled onions and African sauce\n\u00a35.50\nAfricano Pork Hot-Fill Roll\nAfricano lomo bocadillo especial. Grilled onions and African sauce\n\u00a35.50\nFurru\u00f1o Chicken Hot-Fill Roll\nFurru\u00f1o chicken bocadillo especial. Grilled onions and furru\u00f1o sauce\n\u00a35.50\nFurru\u00f1o Pork Hot-Fill Roll\nFurru\u00f1o lomo bocadillo especial. Grilled onions and furru\u00f1o sauce\n\u00a35.50\nSerranito Chicken Hot-Fill Roll\nSerranito pollo bocadillo especial. Serrano ham and fried peppers\n\u00a36.80\nSerranito Pork Hot-Fill Roll\nSerranito lomo bocadillo especial. Serrano ham and fried peppers\n\u00a36.80\nGreen Sauce Chicken Hot-Fill Roll\nSalsa verde pollo bocadillo especial. Egg and alioli / huevo y alioli\n",
-            "notices": []
-          }
-        ],
-        "item": "Small Chips",
-        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
-      }
-    },
-    {
-      "name": "Gibraltar Tea Company",
       "status": "closed",
       "notice": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.",
       "notice_transcript": [
@@ -221,11 +125,6 @@
     }
   ],
   "notification_receipts": [
-    {
-      "id": "2026-12-13T19:02:23.988389+01:00:closed",
-      "subject": "Hungry Monkey is STILL not taking orders (19:02)",
-      "delivered_at": "2026-12-13T19:02:58.682282+01:00"
-    },
     {
       "id": "2026-12-13T19:04:54.776214+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (19:04)",
@@ -720,21 +619,22 @@
       "id": "2026-12-18T10:25:12.200046+01:00:open",
       "subject": "Hungry Monkey is taking orders again (10:25) - basket test passed",
       "delivered_at": "2026-12-18T10:26:12.270768+01:00"
+    },
+    {
+      "id": "2026-12-18T10:29:12.199715+01:00:closed",
+      "subject": "Hungry Monkey has STOPPED taking orders (10:29)",
+      "delivered_at": "2026-12-18T10:29:45.051545+01:00"
     }
   ],
   "recovery_streak": 0,
-  "last_result": "open",
-  "last_confirmed_at": "2026-12-18T10:27:12.200066+01:00",
+  "last_result": "closed",
+  "last_confirmed_at": "2026-12-18T10:29:12.199715+01:00",
   "last_sample_check": {
-    "at": "2026-12-18T10:27:12.200066+01:00",
+    "at": "2026-12-18T10:29:12.199715+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
   "ops_notification_receipts": [
-    {
-      "id": "2026-11-15T19:37:32.109205+01:00:closed",
-      "delivered_at": "2026-11-15T19:38:07.789817+01:00"
-    },
     {
       "id": "2026-11-15T19:53:32.110880+01:00:open",
       "delivered_at": "2026-11-15T19:54:25.214611+01:00"
@@ -1130,6 +1030,10 @@
     {
       "id": "2026-12-18T10:25:12.200046+01:00:open",
       "delivered_at": "2026-12-18T10:26:12.371510+01:00"
+    },
+    {
+      "id": "2026-12-18T10:29:12.199715+01:00:closed",
+      "delivered_at": "2026-12-18T10:29:45.145575+01:00"
     }
   ]
 }
