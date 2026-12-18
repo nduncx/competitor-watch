@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-18T20:28:28.918934+01:00",
+  "last_observed_at": "2026-12-18T20:30:28.916566+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -50,7 +50,7 @@
       "basket_probe": {}
     },
     {
-      "name": "OAKBERRY",
+      "name": "Ramsons Watergardens",
       "status": "closed",
       "notice": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.",
       "notice_transcript": [
@@ -87,7 +87,7 @@
       "basket_probe": {}
     },
     {
-      "name": "The Star Bar",
+      "name": "Boss Kitchen",
       "status": "closed",
       "notice": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.",
       "notice_transcript": [
@@ -125,11 +125,6 @@
     }
   ],
   "notification_receipts": [
-    {
-      "id": "2026-12-16T20:23:55.722525+01:00:open",
-      "subject": "Hungry Monkey is taking orders again (20:23) - basket test passed",
-      "delivered_at": "2026-12-16T20:25:03.521293+01:00"
-    },
     {
       "id": "monitor:2026-12-16T22:59:55.657038+01:00:failed",
       "subject": "Competitor Watch: monitoring problem",
@@ -624,13 +619,18 @@
       "id": "2026-12-18T20:28:28.918934+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (20:28)",
       "delivered_at": "2026-12-18T20:29:07.363052+01:00"
+    },
+    {
+      "id": "2026-12-18T20:30:28.916566+01:00:closed",
+      "subject": "Hungry Monkey is STILL not taking orders (20:30)",
+      "delivered_at": "2026-12-18T20:31:30.349113+01:00"
     }
   ],
   "recovery_streak": 0,
   "last_result": "closed",
-  "last_confirmed_at": "2026-12-18T20:28:28.918934+01:00",
+  "last_confirmed_at": "2026-12-18T20:30:28.916566+01:00",
   "last_sample_check": {
-    "at": "2026-12-18T20:28:28.918934+01:00",
+    "at": "2026-12-18T20:30:28.916566+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
