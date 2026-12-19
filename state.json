@@ -126,11 +126,6 @@
   ],
   "notification_receipts": [
     {
-      "id": "2026-12-18T10:45:12.200771+01:00:closed",
-      "subject": "Hungry Monkey is STILL not taking orders (10:45)",
-      "delivered_at": "2026-12-18T10:45:45.671863+01:00"
-    },
-    {
       "id": "2026-12-18T10:47:12.202066+01:00:closed",
       "subject": "Hungry Monkey: 10:47 check unconfirmed - last confirmed not taking orders at 10:45",
       "delivered_at": "2026-12-18T10:48:16.083621+01:00"
@@ -624,14 +619,38 @@
       "id": "2026-12-19T14:42:50.296115+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (14:42)",
       "delivered_at": "2026-12-19T14:43:23.943408+01:00"
+    },
+    {
+      "id": "monitor:2026-12-19T14:44:50.241886+01:00:failed",
+      "subject": "Competitor Watch: monitoring problem",
+      "delivered_at": "2026-12-19T14:45:53.419795+01:00"
     }
   ],
   "recovery_streak": 0,
   "last_result": "closed",
   "last_confirmed_at": "2026-12-19T14:42:50.296115+01:00",
   "last_sample_check": {
-    "at": "2026-12-19T14:42:50.296115+01:00",
-    "eligible": true
+    "at": "2026-12-19T14:44:50.298332+01:00",
+    "eligible": false,
+    "exclusions_confirmed": false,
+    "venues": [
+      {
+        "name": "Essaouira",
+        "status": "closed"
+      },
+      {
+        "name": "Birdie Cafe",
+        "status": "closed"
+      },
+      {
+        "name": "Kamakura Japanese Cuisine",
+        "status": "unknown"
+      },
+      {
+        "name": "3Bros Takeout",
+        "status": "open"
+      }
+    ]
   },
   "pending_ops_notifications": [],
   "ops_notification_receipts": [
