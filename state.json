@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-19T14:22:50.297479+01:00",
+  "last_observed_at": "2026-12-19T14:24:50.298457+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -226,12 +226,19 @@
     },
     {
       "name": "Piece Of Cake",
-      "status": "open",
-      "notice": "",
+      "status": "closed",
+      "notice": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.",
       "notice_transcript": [
         {
           "step": 0,
           "notices": [
+            {
+              "text": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.\nGOT IT",
+              "buttons": [
+                "GOT IT"
+              ],
+              "has_inputs": false
+            },
             {
               "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
               "buttons": [
@@ -243,55 +250,16 @@
               "has_inputs": false
             }
           ],
-          "action": "Reject non-essential"
-        },
-        {
-          "step": 1,
-          "notices": []
-        },
-        {
-          "step": 0,
-          "notices": [],
-          "phase": "after_add"
+          "covered_buttons": [
+            "Reject non-essential"
+          ]
         }
       ],
-      "unresolved_notice": false,
-      "order_button_after_notices": true,
+      "unresolved_notice": true,
+      "order_button_after_notices": false,
       "closure_notice_only": false,
       "stale_closure_notice": false,
-      "basket_probe": {
-        "passed": true,
-        "steps": [
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nEnjoy our Novelty Cakes: Barbie, Stitch & more design (Pre-order 3 working days) from \u00a372!\nDon't miss out our Vegan Treats: Vegan Peanut Butter Chocolate Brownie & more only for \u00a34.20!\nChristmas & New years Selection\nToday's Specials\nTop Selling Items\nCupcakes\nBrownies, Brookies, Muffins and Cake Loaves\nCookies\nGift Options\nVegan Range\nGluten Free. Made in Gluten environment- prepared separately not be suitable for severe allergies.\nParty Range (Pre-order only)\nTreat Selection Box\nHot Chocolate Bombes\nSpecial Dietary Cupcakes (Pre-order 24hrs)\nCounter Cake Pre Order (3 working days notice)\nNovelty Cakes Pre Order (3 working days notice)\nCake Candles & Toppers\nDrinks\nChristmas & New years Selection\nMini Mince pie\n\u00a31.80\nBailey's Cupcake\nChocolate Cupcake soaked in Baileys syrup, filled with chocolate ganache and topped with a whipped cream cheese flavoured with Bailey's cream. Decorated with gold decorations and chocolate stars.\n\u00a34.30\nTiramisu Cupcake\n\u00a34.30\nTurron Cupcake\n\u00a34.30\nNuts\nCarrot Festive decorated loaf\nServes 12 *Pre-order Only*\n\u00a328.80\nKinder Ferrero Festive Decorated Loaf\nServes up to 12 Available to buy now\n\u00a328.80\nBanoffee Festive Decorated loaf\nServes 12 *Pre-order only*\n\u00a328.80\nAero Mint Christmas Log\nAvailable to buy now\n\u00a348.00\nDairy Milk Christmas Log\nAvailable to buy now Serves 10-15\n\u00a348.00\nFerrero Christmas Log\nAvailable to buy now Serves 10-15\n\u00a348.00\nRaspberry and White chocolate Christmas Log\nServes 10-15 Available to buy now\n\u00a348.00\nLuxury Pan de Nuez (Date & walnut loaf) whole\n\u00a320.00\nNuts\nPeanut Butter Mantecados\nPack of 12\n\u00a312.00\nPeanuts\nMini Pan Dulces\nPack of 4 mini pan dulces (120g each)\u00a0 packed with mixed fruit, hazelnuts, brazil nuts, almonds",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nEnjoy our Novelty Cakes: Barbie, Stitch & more design (Pre-order 3 working days) from \u00a372!\nDon't miss out our Vegan Treats: Vegan Peanut Butter Chocolate Brownie & more only for \u00a34.20!\nChristmas & New years Selection\nToday's Specials\nTop Selling Items\nCupcakes\nBrownies, Brookies, Muffins and Cake Loaves\nCookies\nGift Options\nVegan Range\nGluten Free. Made in Gluten environment- prepared separately not be suitable for severe allergies.\nParty Range (Pre-order only)\nTreat Selection Box\nHot Chocolate Bombes\nSpecial Dietary Cupcakes (Pre-order 24hrs)\nCounter Cake Pre Order (3 working days notice)\nNovelty Cakes Pre Order (3 working days notice)\nCake Candles & Toppers\nDrinks\nChristmas & New years Selection\nMini Mince pie\n\u00a31.80\nBailey's Cupcake\nChocolate Cupcake soaked in Baileys syrup, filled with chocolate ganache and topped with a whipped cream cheese flavoured with Bailey's cream. Decorated with gold decorations and chocolate stars.\n\u00a34.30\nTiramisu Cupcake\n\u00a34.30\nTurron Cupcake\n\u00a34.30\nNuts\nCarrot Festive decorated loaf\nServes 12 *Pre-order Only*\n\u00a328.80\nKinder Ferrero Festive Decorated Loaf\nServes up to 12 Available to buy now\n\u00a328.80\nBanoffee Festive Decorated loaf\nServes 12 *Pre-order only*\n\u00a328.80\nAero Mint Christmas Log\nAvailable to buy now\n\u00a348.00\nDairy Milk Christmas Log\nAvailable to buy now Serves 10-15\n\u00a348.00\nFerrero Christmas Log\nAvailable to buy now Serves 10-15\n\u00a348.00\nRaspberry and White chocolate Christmas Log\nServes 10-15 Available to buy now\n\u00a348.00\nLuxury Pan de Nuez (Date & walnut loaf) whole\n\u00a320.00\nNuts\nPeanut Butter Mantecados\nPack of 12\n\u00a312.00\nPeanuts\nMini Pan Dulces\nPack of 4 mini pan dulces (120g each)\u00a0 packed with mixed fruit, hazelnuts, brazil nuts, almonds",
-            "notices": [
-              {
-                "text": "Pepsi Can\n1\nAdd to order\n\u00a31.70",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a31.70"
-                ],
-                "has_inputs": false
-              }
-            ]
-          },
-          {
-            "phase": "basket_added",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nPepsi Can\n\u00a31.70\n1\nSubtotal\n\u00a31.70\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a34.99\nAdd special instructions\nCheckout\nEnjoy our Novelty Cakes: Barbie, Stitch & more design (Pre-order 3 working days) from \u00a372!\nDon't miss out our Vegan Treats: Vegan Peanut Butter Chocolate Brownie & more only for \u00a34.20!\nChristmas & New years Selection\nToday's Specials\nTop Selling Items\nCupcakes\nBrownies, Brookies, Muffins and Cake Loaves\nCookies\nGift Options\nVegan Range\nGluten Free. Made in Gluten environment- prepared separately not be suitable for severe allergies.\nParty Range (Pre-order only)\nTreat Selection Box\nHot Chocolate Bombes\nSpecial Dietary Cupcakes (Pre-order 24hrs)\nCounter Cake Pre Order (3 working days notice)\nNovelty Cakes Pre Order (3 working days notice)\nCake Candles & Toppers\nDrinks\nChristmas & New years Selection\nMini Mince pie\n\u00a31.80\nBailey's Cupcake\nChocolate Cupcake soaked in Baileys syrup, filled with chocolate ganache and topped with a whipped cream cheese flavoured with Bailey's cream. Decorated with gold decorations and chocolate stars.\n\u00a34.30\nTiramisu Cupcake\n\u00a34.30\nTurron Cupcake\n\u00a34.30\nNuts\nCarrot Festive decorated loaf\nServes 12 *Pre-order Only*\n\u00a328.80\nKinder Ferrero Festive Decorated Loaf\nServes up to 12 Available to buy now\n\u00a328.80\nBanoffee Festive Decorated loaf\nServes 12 *Pre-order only*\n\u00a328.80\nAero Mint Christmas Log\nAvailable to buy now\n\u00a348.00\nDairy Milk Christmas Log\nAvailable to buy now Serves 10-15\n\u00a348.00\nFerrero Christmas Log\nAvailable to buy now Serves 10-15\n\u00a348.00\nRaspberry and White chocolate Christmas Log\nServes 10-15 Available to buy now\n\u00a348.00\nLuxury Pan de Nuez (Date & walnut loaf) whole\n\u00a320.00\nNuts\nPeanut Butter Mantecados\nPack of 12\n\u00a312.00\nPeanuts\nMini Pan D",
-            "notices": []
-          }
-        ],
-        "item": "Pepsi Can",
-        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
-      }
+      "basket_probe": {}
     }
   ],
   "notification_receipts": [
@@ -798,9 +766,9 @@
   ],
   "recovery_streak": 0,
   "last_result": "open",
-  "last_confirmed_at": "2026-12-19T14:22:50.297479+01:00",
+  "last_confirmed_at": "2026-12-19T14:24:50.298457+01:00",
   "last_sample_check": {
-    "at": "2026-12-19T14:22:50.297479+01:00",
+    "at": "2026-12-19T14:24:50.298457+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
