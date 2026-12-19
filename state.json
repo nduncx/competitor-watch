@@ -126,11 +126,6 @@
   ],
   "notification_receipts": [
     {
-      "id": "2026-12-17T18:42:44.805135+01:00:closed",
-      "subject": "Hungry Monkey is STILL not taking orders (18:42)",
-      "delivered_at": "2026-12-17T18:43:19.650841+01:00"
-    },
-    {
       "id": "2026-12-17T18:44:44.806116+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (18:44)",
       "delivered_at": "2026-12-17T18:45:20.463911+01:00"
@@ -624,14 +619,46 @@
       "id": "2026-12-19T13:08:16.211595+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (13:08)",
       "delivered_at": "2026-12-19T13:08:49.941678+01:00"
+    },
+    {
+      "id": "monitor:2026-12-19T13:10:16.155181+01:00:failed",
+      "subject": "Competitor Watch: monitoring problem",
+      "delivered_at": "2026-12-19T13:11:39.980710+01:00"
     }
   ],
   "recovery_streak": 0,
   "last_result": "closed",
   "last_confirmed_at": "2026-12-19T13:08:16.211595+01:00",
   "last_sample_check": {
-    "at": "2026-12-19T13:08:16.211595+01:00",
-    "eligible": true
+    "at": "2026-12-19T13:10:16.210095+01:00",
+    "eligible": false,
+    "exclusions_confirmed": false,
+    "venues": [
+      {
+        "name": "Essaouira",
+        "status": "unknown"
+      },
+      {
+        "name": "Begdouri Butchers",
+        "status": "unknown"
+      },
+      {
+        "name": "Gibraltar Tea Company",
+        "status": "open"
+      },
+      {
+        "name": "Cafe Louis",
+        "status": "open"
+      },
+      {
+        "name": "Piece Of Cake",
+        "status": "unknown"
+      },
+      {
+        "name": "Charlies Steakhouse",
+        "status": "open"
+      }
+    ]
   },
   "pending_ops_notifications": [],
   "ops_notification_receipts": [
