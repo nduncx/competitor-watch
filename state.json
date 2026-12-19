@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-19T10:16:16.198743+01:00",
+  "last_observed_at": "2026-12-19T10:18:16.201090+01:00",
   "last_venues": [
     {
       "name": "NAAFI Ocean Village",
@@ -125,11 +125,6 @@
     }
   ],
   "notification_receipts": [
-    {
-      "id": "2026-12-17T16:48:44.793146+01:00:closed",
-      "subject": "Hungry Monkey is STILL not taking orders (16:48)",
-      "delivered_at": "2026-12-17T16:49:18.131293+01:00"
-    },
     {
       "id": "monitor:2026-12-17T16:50:44.749222+01:00:failed",
       "subject": "Competitor Watch: monitoring problem",
@@ -624,13 +619,18 @@
       "id": "2026-12-19T10:16:16.198743+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (10:16)",
       "delivered_at": "2026-12-19T10:16:50.219598+01:00"
+    },
+    {
+      "id": "2026-12-19T10:18:16.201090+01:00:closed",
+      "subject": "Hungry Monkey is STILL not taking orders (10:18)",
+      "delivered_at": "2026-12-19T10:18:48.245790+01:00"
     }
   ],
   "recovery_streak": 0,
   "last_result": "closed",
-  "last_confirmed_at": "2026-12-19T10:16:16.198743+01:00",
+  "last_confirmed_at": "2026-12-19T10:18:16.201090+01:00",
   "last_sample_check": {
-    "at": "2026-12-19T10:16:16.198743+01:00",
+    "at": "2026-12-19T10:18:16.201090+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
