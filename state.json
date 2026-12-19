@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-19T18:58:50.313563+01:00",
+  "last_observed_at": "2026-12-19T19:00:50.314280+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -50,7 +50,7 @@
       "basket_probe": {}
     },
     {
-      "name": "Eroski VIP",
+      "name": "TopDogs Gibraltar",
       "status": "closed",
       "notice": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.",
       "notice_transcript": [
@@ -87,7 +87,7 @@
       "basket_probe": {}
     },
     {
-      "name": "Lord Nelson",
+      "name": "OAKBERRY",
       "status": "closed",
       "notice": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.",
       "notice_transcript": [
@@ -125,11 +125,6 @@
     }
   ],
   "notification_receipts": [
-    {
-      "id": "2026-12-19T14:08:50.299158+01:00:closed",
-      "subject": "Hungry Monkey is STILL not taking orders (14:08)",
-      "delivered_at": "2026-12-19T14:09:23.993175+01:00"
-    },
     {
       "id": "2026-12-19T14:10:50.297719+01:00:closed",
       "subject": "Hungry Monkey: 14:10 check unconfirmed - last confirmed not taking orders at 14:08",
@@ -624,13 +619,18 @@
       "id": "2026-12-19T18:58:50.313563+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (18:58)",
       "delivered_at": "2026-12-19T18:59:24.140059+01:00"
+    },
+    {
+      "id": "2026-12-19T19:00:50.314280+01:00:closed",
+      "subject": "Hungry Monkey is STILL not taking orders (19:00)",
+      "delivered_at": "2026-12-19T19:01:31.203717+01:00"
     }
   ],
   "recovery_streak": 0,
   "last_result": "closed",
-  "last_confirmed_at": "2026-12-19T18:58:50.313563+01:00",
+  "last_confirmed_at": "2026-12-19T19:00:50.314280+01:00",
   "last_sample_check": {
-    "at": "2026-12-19T18:58:50.313563+01:00",
+    "at": "2026-12-19T19:00:50.314280+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
