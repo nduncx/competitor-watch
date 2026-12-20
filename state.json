@@ -126,11 +126,6 @@
   ],
   "notification_receipts": [
     {
-      "id": "2026-12-19T16:16:50.308737+01:00:closed",
-      "subject": "Hungry Monkey is STILL not taking orders (16:16)",
-      "delivered_at": "2026-12-19T16:17:24.997233+01:00"
-    },
-    {
       "id": "2026-12-19T16:18:50.306334+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (16:18)",
       "delivered_at": "2026-12-19T16:19:24.004705+01:00"
@@ -624,14 +619,46 @@
       "id": "2026-12-20T18:48:09.217159+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (18:48)",
       "delivered_at": "2026-12-20T18:48:42.334126+01:00"
+    },
+    {
+      "id": "monitor:2026-12-20T18:50:09.174208+01:00:failed",
+      "subject": "Competitor Watch: monitoring problem",
+      "delivered_at": "2026-12-20T18:51:36.584246+01:00"
     }
   ],
   "recovery_streak": 0,
   "last_result": "closed",
   "last_confirmed_at": "2026-12-20T18:48:09.217159+01:00",
   "last_sample_check": {
-    "at": "2026-12-20T18:48:09.217159+01:00",
-    "eligible": true
+    "at": "2026-12-20T18:50:09.217351+01:00",
+    "eligible": false,
+    "exclusions_confirmed": false,
+    "venues": [
+      {
+        "name": "Essaouira",
+        "status": "unknown"
+      },
+      {
+        "name": "Eroski VIP",
+        "status": "unknown"
+      },
+      {
+        "name": "Lord Nelson",
+        "status": "unknown"
+      },
+      {
+        "name": "Morex",
+        "status": "open"
+      },
+      {
+        "name": "Rissos Daily",
+        "status": "unknown"
+      },
+      {
+        "name": "Starbucks",
+        "status": "open"
+      }
+    ]
   },
   "pending_ops_notifications": [],
   "ops_notification_receipts": [
