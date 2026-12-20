@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-20T22:44:39.568390+01:00",
+  "last_observed_at": "2026-12-20T22:46:39.568330+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -156,70 +156,6 @@
       }
     },
     {
-      "name": "Flame Grill & Indian Tex Mex",
-      "status": "venue_closed",
-      "notice": "We are currently closed but you can still pre-order.",
-      "notice_transcript": [
-        {
-          "step": 0,
-          "notices": [
-            {
-              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
-              "buttons": [
-                "Accept all",
-                "Reject non-essential",
-                "Manage cookies",
-                ""
-              ],
-              "has_inputs": false
-            }
-          ],
-          "action": "Reject non-essential"
-        },
-        {
-          "step": 1,
-          "notices": []
-        }
-      ],
-      "unresolved_notice": false,
-      "order_button_after_notices": true,
-      "closure_notice_only": false,
-      "stale_closure_notice": false,
-      "basket_probe": {}
-    },
-    {
-      "name": "Mr Noodles",
-      "status": "venue_closed",
-      "notice": "We are currently closed but you can still pre-order.",
-      "notice_transcript": [
-        {
-          "step": 0,
-          "notices": [
-            {
-              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
-              "buttons": [
-                "Accept all",
-                "Reject non-essential",
-                "Manage cookies",
-                ""
-              ],
-              "has_inputs": false
-            }
-          ],
-          "action": "Reject non-essential"
-        },
-        {
-          "step": 1,
-          "notices": []
-        }
-      ],
-      "unresolved_notice": false,
-      "order_button_after_notices": true,
-      "closure_notice_only": false,
-      "stale_closure_notice": false,
-      "basket_probe": {}
-    },
-    {
       "name": "Smash & Stack",
       "status": "unknown",
       "notice": "",
@@ -351,6 +287,75 @@
       "closure_notice_only": false,
       "stale_closure_notice": false,
       "basket_probe": {}
+    },
+    {
+      "name": "Papa Luigi",
+      "status": "open",
+      "notice": "",
+      "notice_transcript": [
+        {
+          "step": 0,
+          "notices": [
+            {
+              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
+              "buttons": [
+                "Accept all",
+                "Reject non-essential",
+                "Manage cookies",
+                ""
+              ],
+              "has_inputs": false
+            }
+          ],
+          "action": "Reject non-essential"
+        },
+        {
+          "step": 1,
+          "notices": []
+        },
+        {
+          "step": 0,
+          "notices": [],
+          "phase": "after_add"
+        }
+      ],
+      "unresolved_notice": false,
+      "order_button_after_notices": true,
+      "closure_notice_only": false,
+      "stale_closure_notice": false,
+      "basket_probe": {
+        "passed": true,
+        "steps": [
+          {
+            "phase": "before_item",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nCraving a bargain? Enjoy the Double Lover Burger, served with Chips & Drink for just \u00a312!\nTry our delicious Chicken Pinchito + Fries & Drink only for \u00a35.50!\nTop Selling Items\nStarters\nBurger Menu\nBurgers\nKebabs & Pinchitos\nPizzas\nKebabs & Pinchitos Menu\nPollo Asado\nSalads\nPasta al Forno\nGarlic Bread\nKids Meals\nSide Bites\nSauces\nDesserts\nSoft Drinks\nTop Selling Items\nA quick look at our top sellers chosen by you!\nPepperoni\nTomato sauce, mozzarella & pepperoni\n\u00a39.50\nMargherita (V)\nTomato sauce & mozzarella.\n\u00a38.00\nVegetarian\nPapas Meaty\nTomato sauce, mozzarella, ham, pepperoni, chicken & meatballs.\n\u00a314.00\nMax Chicken Burger + Chips & Drink\nBreaded chicken breast, lettuce, mayonnaise in a soft burger bun.\n\u00a310.00\nFocaccia Con Formaggio (V)\nDrizzled with garlic infused olive oil, mozzarella & oregano.\n\u00a35.50\nVegetarian\nStarters\nPolpette Napoli\nSpicy meatballs in Napoli sauce, topped with mozzarella cheese\n\u00a39.50\nBruschetta al Pomodoro\nGrilled bread with cherry tomatoes & drizzled with pesto olive oil\n\u00a36.90\nVegetarian\nBruschetta Italia\nGrilled bread with cherry tomatoes, mozzarella cheese & parma ham & drizzled with pesto olive oil\n\u00a39.50\nPapa's Dough Balls\nDough balls served with two dips of your choice\n\u00a36.90\nVegetarian\nPapa's Cheesy Dough Balls\nDough balls with cheese served with two dips of your choice\n\u00a37.90\nVegetarian\nBurger Menu\nBuild Your Own Single Patty Burger + Fries & Drink\nPremium beef burger patty served in a soft bun, with the toppings of your choice.\n\u00a310.00\nBuild Your Own Double Patty Burger + Chips & Drink\nPremium beef burger patties served in a soft bun, with the toppings of your choice.\n\u00a312.00\nBuild Your Own Triple Patty Burger + Chips & Drink\nPremium beef bu",
+            "notices": []
+          },
+          {
+            "phase": "item_dialog",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nCraving a bargain? Enjoy the Double Lover Burger, served with Chips & Drink for just \u00a312!\nTry our delicious Chicken Pinchito + Fries & Drink only for \u00a35.50!\nTop Selling Items\nStarters\nBurger Menu\nBurgers\nKebabs & Pinchitos\nPizzas\nKebabs & Pinchitos Menu\nPollo Asado\nSalads\nPasta al Forno\nGarlic Bread\nKids Meals\nSide Bites\nSauces\nDesserts\nSoft Drinks\nTop Selling Items\nA quick look at our top sellers chosen by you!\nPepperoni\nTomato sauce, mozzarella & pepperoni\n\u00a39.50\nMargherita (V)\nTomato sauce & mozzarella.\n\u00a38.00\nVegetarian\nPapas Meaty\nTomato sauce, mozzarella, ham, pepperoni, chicken & meatballs.\n\u00a314.00\nMax Chicken Burger + Chips & Drink\nBreaded chicken breast, lettuce, mayonnaise in a soft burger bun.\n\u00a310.00\nFocaccia Con Formaggio (V)\nDrizzled with garlic infused olive oil, mozzarella & oregano.\n\u00a35.50\nVegetarian\nStarters\nPolpette Napoli\nSpicy meatballs in Napoli sauce, topped with mozzarella cheese\n\u00a39.50\nBruschetta al Pomodoro\nGrilled bread with cherry tomatoes & drizzled with pesto olive oil\n\u00a36.90\nVegetarian\nBruschetta Italia\nGrilled bread with cherry tomatoes, mozzarella cheese & parma ham & drizzled with pesto olive oil\n\u00a39.50\nPapa's Dough Balls\nDough balls served with two dips of your choice\n\u00a36.90\nVegetarian\nPapa's Cheesy Dough Balls\nDough balls with cheese served with two dips of your choice\n\u00a37.90\nVegetarian\nBurger Menu\nBuild Your Own Single Patty Burger + Fries & Drink\nPremium beef burger patty served in a soft bun, with the toppings of your choice.\n\u00a310.00\nBuild Your Own Double Patty Burger + Chips & Drink\nPremium beef burger patties served in a soft bun, with the toppings of your choice.\n\u00a312.00\nBuild Your Own Triple Patty Burger + Chips & Drink\nPremium beef bu",
+            "notices": [
+              {
+                "text": "Coke\n1\nAdd to order\n\u00a31.80",
+                "buttons": [
+                  "",
+                  "",
+                  "",
+                  "Add to order\n\u00a31.80"
+                ],
+                "has_inputs": false
+              }
+            ]
+          },
+          {
+            "phase": "basket_added",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nCoke\n\u00a31.80\n1\nSubtotal\n\u00a31.80\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a35.09\nAdd special instructions\nCheckout\nCraving a bargain? Enjoy the Double Lover Burger, served with Chips & Drink for just \u00a312!\nTry our delicious Chicken Pinchito + Fries & Drink only for \u00a35.50!\nTop Selling Items\nStarters\nBurger Menu\nBurgers\nKebabs & Pinchitos\nPizzas\nKebabs & Pinchitos Menu\nPollo Asado\nSalads\nPasta al Forno\nGarlic Bread\nKids Meals\nSide Bites\nSauces\nDesserts\nSoft Drinks\nTop Selling Items\nA quick look at our top sellers chosen by you!\nPepperoni\nTomato sauce, mozzarella & pepperoni\n\u00a39.50\nMargherita (V)\nTomato sauce & mozzarella.\n\u00a38.00\nVegetarian\nPapas Meaty\nTomato sauce, mozzarella, ham, pepperoni, chicken & meatballs.\n\u00a314.00\nMax Chicken Burger + Chips & Drink\nBreaded chicken breast, lettuce, mayonnaise in a soft burger bun.\n\u00a310.00\nFocaccia Con Formaggio (V)\nDrizzled with garlic infused olive oil, mozzarella & oregano.\n\u00a35.50\nVegetarian\nStarters\nPolpette Napoli\nSpicy meatballs in Napoli sauce, topped with mozzarella cheese\n\u00a39.50\nBruschetta al Pomodoro\nGrilled bread with cherry tomatoes & drizzled with pesto olive oil\n\u00a36.90\nVegetarian\nBruschetta Italia\nGrilled bread with cherry tomatoes, mozzarella cheese & parma ham & drizzled with pesto olive oil\n\u00a39.50\nPapa's Dough Balls\nDough balls served with two dips of your choice\n\u00a36.90\nVegetarian\nPapa's Cheesy Dough Balls\nDough balls with cheese served with two dips of your choice\n\u00a37.90\nVegetarian\nBurger Menu\nBuild Your Own Single Patty Burger + Fries & Drink\nPremium beef burger patty served in a soft bun, with the toppings of your choice.\n\u00a310.00\nBuild Your Own Double Patty Burger + Chips & Drink\nPremium beef burger patties served in a soft bun, with the to",
+            "notices": []
+          }
+        ],
+        "item": "Coke",
+        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
+      }
     }
   ],
   "notification_receipts": [
@@ -857,9 +862,9 @@
   ],
   "recovery_streak": 0,
   "last_result": "open",
-  "last_confirmed_at": "2026-12-20T22:44:39.568390+01:00",
+  "last_confirmed_at": "2026-12-20T22:46:39.568330+01:00",
   "last_sample_check": {
-    "at": "2026-12-20T22:44:39.568390+01:00",
+    "at": "2026-12-20T22:46:39.568330+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
