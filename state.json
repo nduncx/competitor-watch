@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-22T17:29:24.292742+01:00",
+  "last_observed_at": "2026-12-22T17:31:24.292817+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -156,139 +156,6 @@
       }
     },
     {
-      "name": "Cafe Louis",
-      "status": "open",
-      "notice": "",
-      "notice_transcript": [
-        {
-          "step": 0,
-          "notices": [
-            {
-              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
-              "buttons": [
-                "Accept all",
-                "Reject non-essential",
-                "Manage cookies",
-                ""
-              ],
-              "has_inputs": false
-            }
-          ],
-          "action": "Reject non-essential"
-        },
-        {
-          "step": 1,
-          "notices": []
-        },
-        {
-          "step": 0,
-          "notices": [],
-          "phase": "after_add"
-        }
-      ],
-      "unresolved_notice": false,
-      "order_button_after_notices": true,
-      "closure_notice_only": false,
-      "stale_closure_notice": false,
-      "basket_probe": {
-        "passed": true,
-        "steps": [
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nDon't miss out our End of the Day Mystery Boxes from just \u00a35 - surprise yourself with a great deal!\nCraving something sweet? Treat yourself to our Waffles, doughnuts & more only from \u00a32.50!\nTop Selling Items\nBreads\nSalads\nCoffee & Tea\nLunch Sandwiches\nCakes & Desserts\nEnd of the Day Mystery Boxes\nBreakfast Menu\nViennoiserie & Danish Pastry\nTea\nJuices\nWines\nSoft Drinks\nWater\nCoffee & Tea (Delta Go-Chill)\nBeers & Ciders\nSparkling Wine\nWaffles & Other Sweets\nTop Selling Items\nA quick look at our top sellers chosen by you!\nPlain Croissant\n\u00a32.95\nCiabatta\n\u00a30.90\nClub Sandwich\nChicken breast, bacon, lettuce, tomato slice, mayonnaise\nOut of stock\nPlain Sourdough 1kg\nOut of stock\nCinnamon Rolls\nOut of stock\nBreads\nPan de Campagne Bread\nOut of stock\nLarge Baguette\nOut of stock\nFocaccia\n\u00a33.00\nPlain Sourdough 1kg\nOut of stock\nPlain Sourdough 500gr\nOut of stock\nCiabatta\n\u00a30.90\nSourdough 800gr\nOut of stock\nMulti-Seeds Campagne\nOut of stock\nMultiseed bread\nbread loaf with pumpkin seed, chia seed, oats, sesame seed, sunflower seed, flax seed.\n\u00a34.70\nWholemeal Sourdough\nOut of stock\nSalads\nCaesar salad\nlettuce, chicken, bacon, parmesan cheese, crutons & caesar dressing\n\u00a37.65\nGreek Yogurt & Granola\n\u00a34.35\nChia Pudding\n\u00a34.35\nTuna salad\nlettuce, tuna, boiled egg, cucumber, onion, cherry tomatoes & olive oil dressing\n\u00a37.10\nCoffee & Tea\nEspresso\nSmall Size\n\u00a32.40\nDouble Espresso\nMedium Size\n\u00a32.85\nCortado\n\u00a33.10\nAmericano\n\u00a32.60\nFlat White\n\u00a33.40\nCappuccino\n\u00a32.90\nHot Chocolate\n\u00a33.90\nWhite Coffee\n\u00a32.90\nLatte\n\u00a32.90\nCaf\u00e9 Mocha\n\u00a33.40\nCoffee syrup\nAdd your fav syrup in your coffee!\n\u00a30.90\nLunch Sandwiches\nThe Norwegian\nSmoked salmon, dill cream cheese, pickles, capers, red onion, rocket, baguette\nOut o",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nDon't miss out our End of the Day Mystery Boxes from just \u00a35 - surprise yourself with a great deal!\nCraving something sweet? Treat yourself to our Waffles, doughnuts & more only from \u00a32.50!\nTop Selling Items\nBreads\nSalads\nCoffee & Tea\nLunch Sandwiches\nCakes & Desserts\nEnd of the Day Mystery Boxes\nBreakfast Menu\nViennoiserie & Danish Pastry\nTea\nJuices\nWines\nSoft Drinks\nWater\nCoffee & Tea (Delta Go-Chill)\nBeers & Ciders\nSparkling Wine\nWaffles & Other Sweets\nTop Selling Items\nA quick look at our top sellers chosen by you!\nPlain Croissant\n\u00a32.95\nCiabatta\n\u00a30.90\nClub Sandwich\nChicken breast, bacon, lettuce, tomato slice, mayonnaise\nOut of stock\nPlain Sourdough 1kg\nOut of stock\nCinnamon Rolls\nOut of stock\nBreads\nPan de Campagne Bread\nOut of stock\nLarge Baguette\nOut of stock\nFocaccia\n\u00a33.00\nPlain Sourdough 1kg\nOut of stock\nPlain Sourdough 500gr\nOut of stock\nCiabatta\n\u00a30.90\nSourdough 800gr\nOut of stock\nMulti-Seeds Campagne\nOut of stock\nMultiseed bread\nbread loaf with pumpkin seed, chia seed, oats, sesame seed, sunflower seed, flax seed.\n\u00a34.70\nWholemeal Sourdough\nOut of stock\nSalads\nCaesar salad\nlettuce, chicken, bacon, parmesan cheese, crutons & caesar dressing\n\u00a37.65\nGreek Yogurt & Granola\n\u00a34.35\nChia Pudding\n\u00a34.35\nTuna salad\nlettuce, tuna, boiled egg, cucumber, onion, cherry tomatoes & olive oil dressing\n\u00a37.10\nCoffee & Tea\nEspresso\nSmall Size\n\u00a32.40\nDouble Espresso\nMedium Size\n\u00a32.85\nCortado\n\u00a33.10\nAmericano\n\u00a32.60\nFlat White\n\u00a33.40\nCappuccino\n\u00a32.90\nHot Chocolate\n\u00a33.90\nWhite Coffee\n\u00a32.90\nLatte\n\u00a32.90\nCaf\u00e9 Mocha\n\u00a33.40\nCoffee syrup\nAdd your fav syrup in your coffee!\n\u00a30.90\nLunch Sandwiches\nThe Norwegian\nSmoked salmon, dill cream cheese, pickles, capers, red onion, rocket, baguette\nOut o",
-            "notices": [
-              {
-                "text": "Coke\n\nCan\n\n1\nAdd to order\n\u00a32.30",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a32.30"
-                ],
-                "has_inputs": false
-              }
-            ]
-          },
-          {
-            "phase": "basket_added",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nCoke\n\u00a32.30\n1\nSubtotal\n\u00a32.30\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a35.59\nAdd special instructions\nCheckout\nDon't miss out our End of the Day Mystery Boxes from just \u00a35 - surprise yourself with a great deal!\nCraving something sweet? Treat yourself to our Waffles, doughnuts & more only from \u00a32.50!\nTop Selling Items\nBreads\nSalads\nCoffee & Tea\nLunch Sandwiches\nCakes & Desserts\nEnd of the Day Mystery Boxes\nBreakfast Menu\nViennoiserie & Danish Pastry\nTea\nJuices\nWines\nSoft Drinks\nWater\nCoffee & Tea (Delta Go-Chill)\nBeers & Ciders\nSparkling Wine\nWaffles & Other Sweets\nTop Selling Items\nA quick look at our top sellers chosen by you!\nPlain Croissant\n\u00a32.95\nCiabatta\n\u00a30.90\nClub Sandwich\nChicken breast, bacon, lettuce, tomato slice, mayonnaise\nOut of stock\nPlain Sourdough 1kg\nOut of stock\nCinnamon Rolls\nOut of stock\nBreads\nPan de Campagne Bread\nOut of stock\nLarge Baguette\nOut of stock\nFocaccia\n\u00a33.00\nPlain Sourdough 1kg\nOut of stock\nPlain Sourdough 500gr\nOut of stock\nCiabatta\n\u00a30.90\nSourdough 800gr\nOut of stock\nMulti-Seeds Campagne\nOut of stock\nMultiseed bread\nbread loaf with pumpkin seed, chia seed, oats, sesame seed, sunflower seed, flax seed.\n\u00a34.70\nWholemeal Sourdough\nOut of stock\nSalads\nCaesar salad\nlettuce, chicken, bacon, parmesan cheese, crutons & caesar dressing\n\u00a37.65\nGreek Yogurt & Granola\n\u00a34.35\nChia Pudding\n\u00a34.35\nTuna salad\nlettuce, tuna, boiled egg, cucumber, onion, cherry tomatoes & olive oil dressing\n\u00a37.10\nCoffee & Tea\nEspresso\nSmall Size\n\u00a32.40\nDouble Espresso\nMedium Size\n\u00a32.85\nCortado\n\u00a33.10\nAmericano\n\u00a32.60\nFlat White\n\u00a33.40\nCappuccino\n\u00a32.90\nHot Chocolate\n\u00a33.90\nWhite Coffee\n\u00a32.90\nLatte\n\u00a32.90\nCaf\u00e9 Mocha\n\u00a33.40\nCoffee syrup\nAdd your fav syrup in your coffee!\n\u00a30.90\nLunch Sandwiches\nTh",
-            "notices": []
-          }
-        ],
-        "item": "Coke",
-        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
-      }
-    },
-    {
-      "name": "Crown Pharmacy",
-      "status": "venue_closed",
-      "notice": "We are currently closed but you can still pre-order.",
-      "notice_transcript": [
-        {
-          "step": 0,
-          "notices": [
-            {
-              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
-              "buttons": [
-                "Accept all",
-                "Reject non-essential",
-                "Manage cookies",
-                ""
-              ],
-              "has_inputs": false
-            }
-          ],
-          "action": "Reject non-essential"
-        },
-        {
-          "step": 1,
-          "notices": []
-        }
-      ],
-      "unresolved_notice": false,
-      "order_button_after_notices": true,
-      "closure_notice_only": false,
-      "stale_closure_notice": false,
-      "basket_probe": {}
-    },
-    {
-      "name": "Costa Coffee",
-      "status": "unknown",
-      "notice": "",
-      "notice_transcript": [
-        {
-          "step": 0,
-          "notices": [
-            {
-              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
-              "buttons": [
-                "Accept all",
-                "Reject non-essential",
-                "Manage cookies",
-                ""
-              ],
-              "has_inputs": false
-            }
-          ],
-          "action": "Reject non-essential"
-        },
-        {
-          "step": 1,
-          "notices": []
-        }
-      ],
-      "unresolved_notice": false,
-      "order_button_after_notices": true,
-      "closure_notice_only": false,
-      "stale_closure_notice": false,
-      "basket_probe": {}
-    },
-    {
       "name": "Piece Of Cake",
       "status": "open",
       "notice": "",
@@ -354,6 +221,75 @@
           }
         ],
         "item": "Pepsi Can",
+        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
+      }
+    },
+    {
+      "name": "The Old Mole Kitchen",
+      "status": "open",
+      "notice": "",
+      "notice_transcript": [
+        {
+          "step": 0,
+          "notices": [
+            {
+              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
+              "buttons": [
+                "Accept all",
+                "Reject non-essential",
+                "Manage cookies",
+                ""
+              ],
+              "has_inputs": false
+            }
+          ],
+          "action": "Reject non-essential"
+        },
+        {
+          "step": 1,
+          "notices": []
+        },
+        {
+          "step": 0,
+          "notices": [],
+          "phase": "after_add"
+        }
+      ],
+      "unresolved_notice": false,
+      "order_button_after_notices": true,
+      "closure_notice_only": false,
+      "stale_closure_notice": false,
+      "basket_probe": {
+        "passed": true,
+        "steps": [
+          {
+            "phase": "before_item",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nThe Old Mole Kitchen\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nEnjoy our Philly Cheese Steak Roll & Soft Drink only for 7.50!\nEnjoy our crispy, delicious Papitas! 6x for just \u00a33.70 or 12x for \u00a34.70!\nFlash Sale Offer! Philly Cheese Steak Roll & Soft Drink only for \u00a37.50!\nTop Selling Items\nHot Bread Rolls\nCold Bread Rolls\nM\nMontaditos\nBreakfast\nOur Churros\nOur Smashed Burger\nPinchitos\nSalads & Appetizers\nOur Side Orders\nDaily Specials\nHand Crafted Shawarma / Arabian Kebab\nHome-Made Desserts (Exclusive Only At The Old Mole Kitchen)\nF\nFish\nSauces\nJuices\nEnergy Drink\nSoft Drinks\nFlash Sale Offer! Philly Cheese Steak Roll & Soft Drink only for \u00a37.50!\nPhilly Cheese Steak Roll & Soft Drink only for 7.50!\n\u00a37.50\nTop Selling Items\nA quick look at our top sellers chosen by you!\nBurger with Two Smashed Patties\nServed with salad and sauce of your choice\n\u00a310.00\n2xBeef Pinchitos in Wrap\nServed with salad and sauce of your choice\n\u00a310.00\nBeef Meat Balls in Pepper Sauce & Chips\nChoose your Size\n\u00a36.50\nBreaded Chicken Hot Bread Roll\n\u00a35.50\nHot Bread Rolls\nPhilly Cheese Steak Roll\nPhilly Cheese Steak Roll Juicy steak loaded with grilled peppers and onions, topped with melted cheese and creamy cheddar sauce, all tucked into a bread roll for a rich, flavour-packed bite.\n\u00a38.50\nChicken Tikka Hot Bread Roll\n\u00a35.50\nChicken Tandoori Hot Bread Roll\n\u00a35.50\nChicken Pinchito Hot Bread Roll\n\u00a35.50\nAfricano Chicken Hot Bread Roll\n\u00a35.50\nPlain Chicken Hot Bread Roll\n\u00a35.50\nBreaded Chicken Hot Bread Roll\n\u00a35.50\nBacon Hot Bread Roll\n\u00a34.50\nBacon & Egg Hot Bread Roll\n\u00a35.00\nEgg Hot Bread Roll\n\u00a34.00\nBacon, Sausage & Egg Hot Bread Roll\n\u00a36.50\nSausage Hot Bread Roll\n\u00a34.50\nCold Bread Rolls\nHam Cold Bread Roll\n\u00a34.00\nCheese Cold Bread Roll\n\u00a34.00\nHam & Cheese Co",
+            "notices": []
+          },
+          {
+            "phase": "item_dialog",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nThe Old Mole Kitchen\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nEnjoy our Philly Cheese Steak Roll & Soft Drink only for 7.50!\nEnjoy our crispy, delicious Papitas! 6x for just \u00a33.70 or 12x for \u00a34.70!\nFlash Sale Offer! Philly Cheese Steak Roll & Soft Drink only for \u00a37.50!\nTop Selling Items\nHot Bread Rolls\nCold Bread Rolls\nMontaditos\nBreakfast\nOur Churros\nOur Smashed Burger\nPinchitos\nSalads & Appetizers\nOur Side Orders\nDaily Specials\nHand Crafted Shawarma / Arabian Kebab\nHome-Made Desserts (Exclusive Only At The Old Mole Kitchen)\nFish\nSauces\nJuices\nEnergy Drink\nSoft Drinks\nFlash Sale Offer! Philly Cheese Steak Roll & Soft Drink only for \u00a37.50!\nPhilly Cheese Steak Roll & Soft Drink only for 7.50!\n\u00a37.50\nTop Selling Items\nA quick look at our top sellers chosen by you!\nBurger with Two Smashed Patties\nServed with salad and sauce of your choice\n\u00a310.00\n2xBeef Pinchitos in Wrap\nServed with salad and sauce of your choice\n\u00a310.00\nBeef Meat Balls in Pepper Sauce & Chips\nChoose your Size\n\u00a36.50\nBreaded Chicken Hot Bread Roll\n\u00a35.50\nHot Bread Rolls\nPhilly Cheese Steak Roll\nPhilly Cheese Steak Roll Juicy steak loaded with grilled peppers and onions, topped with melted cheese and creamy cheddar sauce, all tucked into a bread roll for a rich, flavour-packed bite.\n\u00a38.50\nChicken Tikka Hot Bread Roll\n\u00a35.50\nChicken Tandoori Hot Bread Roll\n\u00a35.50\nChicken Pinchito Hot Bread Roll\n\u00a35.50\nAfricano Chicken Hot Bread Roll\n\u00a35.50\nPlain Chicken Hot Bread Roll\n\u00a35.50\nBreaded Chicken Hot Bread Roll\n\u00a35.50\nBacon Hot Bread Roll\n\u00a34.50\nBacon & Egg Hot Bread Roll\n\u00a35.00\nEgg Hot Bread Roll\n\u00a34.00\nBacon, Sausage & Egg Hot Bread Roll\n\u00a36.50\nSausage Hot Bread Roll\n\u00a34.50\nCold Bread Rolls\nHam Cold Bread Roll\n\u00a34.00\nCheese Cold Bread Roll\n\u00a34.00\nHam & Cheese Cold B",
+            "notices": [
+              {
+                "text": "Coca Cola\n\n330ml Can\n\n1\nAdd to order\n\u00a32.30",
+                "buttons": [
+                  "",
+                  "",
+                  "",
+                  "Add to order\n\u00a32.30"
+                ],
+                "has_inputs": false
+              }
+            ]
+          },
+          {
+            "phase": "basket_added",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nThe Old Mole Kitchen\nBasket\nCollection or Delivery\nYour order\nCoca Cola\n\u00a32.30\n1\nSubtotal\n\u00a32.30\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a35.59\nAdd special instructions\nCheckout\nEnjoy our Philly Cheese Steak Roll & Soft Drink only for 7.50!\nEnjoy our crispy, delicious Papitas! 6x for just \u00a33.70 or 12x for \u00a34.70!\nFlash Sale Offer! Philly Cheese Steak Roll & Soft Drink only for \u00a37.50!\nTop Selling Items\nHot Bread Rolls\nCold Bread Rolls\nMontaditos\nBreakfast\nOur Churros\nOur Smashed Burger\nPinchitos\nSalads & Appetizers\nOur Side Orders\nDaily Specials\nHand Crafted Shawarma / Arabian Kebab\nHome-Made Desserts (Exclusive Only At The Old Mole Kitchen)\nFish\nSauces\nJuices\nEnergy Drink\nSoft Drinks\nFlash Sale Offer! Philly Cheese Steak Roll & Soft Drink only for \u00a37.50!\nPhilly Cheese Steak Roll & Soft Drink only for 7.50!\n\u00a37.50\nTop Selling Items\nA quick look at our top sellers chosen by you!\nBurger with Two Smashed Patties\nServed with salad and sauce of your choice\n\u00a310.00\n2xBeef Pinchitos in Wrap\nServed with salad and sauce of your choice\n\u00a310.00\nBeef Meat Balls in Pepper Sauce & Chips\nChoose your Size\n\u00a36.50\nBreaded Chicken Hot Bread Roll\n\u00a35.50\nHot Bread Rolls\nPhilly Cheese Steak Roll\nPhilly Cheese Steak Roll Juicy steak loaded with grilled peppers and onions, topped with melted cheese and creamy cheddar sauce, all tucked into a bread roll for a rich, flavour-packed bite.\n\u00a38.50\nChicken Tikka Hot Bread Roll\n\u00a35.50\nChicken Tandoori Hot Bread Roll\n\u00a35.50\nChicken Pinchito Hot Bread Roll\n\u00a35.50\nAfricano Chicken Hot Bread Roll\n\u00a35.50\nPlain Chicken Hot Bread Roll\n\u00a35.50\nBreaded Chicken Hot Bread Roll\n\u00a35.50\nBacon Hot Bread Roll\n\u00a34.50\nBacon & Egg Hot Bread Roll\n\u00a35.00\nEgg Hot Bread Roll\n\u00a34.00\nBacon, Sausage & Egg Hot Bread Roll\n\u00a36.50\nSausage Hot Bread R",
+            "notices": []
+          }
+        ],
+        "item": "Coca Cola",
         "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
       }
     }
@@ -862,9 +798,9 @@
   ],
   "recovery_streak": 0,
   "last_result": "open",
-  "last_confirmed_at": "2026-12-22T17:29:24.292742+01:00",
+  "last_confirmed_at": "2026-12-22T17:31:24.292817+01:00",
   "last_sample_check": {
-    "at": "2026-12-22T17:29:24.292742+01:00",
+    "at": "2026-12-22T17:31:24.292817+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
