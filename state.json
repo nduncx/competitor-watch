@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-22T14:03:24.279386+01:00",
+  "last_observed_at": "2026-12-22T14:05:24.278974+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -125,11 +125,6 @@
     }
   ],
   "notification_receipts": [
-    {
-      "id": "2026-12-19T18:56:50.314686+01:00:closed",
-      "subject": "Hungry Monkey is STILL not taking orders (18:56)",
-      "delivered_at": "2026-12-19T18:57:26.682409+01:00"
-    },
     {
       "id": "2026-12-19T18:58:50.313563+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (18:58)",
@@ -624,13 +619,18 @@
       "id": "2026-12-22T14:03:24.279386+01:00:closed",
       "subject": "Hungry Monkey has STOPPED taking orders (14:03)",
       "delivered_at": "2026-12-22T14:03:59.237395+01:00"
+    },
+    {
+      "id": "2026-12-22T14:05:24.278974+01:00:closed",
+      "subject": "Hungry Monkey is STILL not taking orders (14:05)",
+      "delivered_at": "2026-12-22T14:05:57.784893+01:00"
     }
   ],
   "recovery_streak": 0,
   "last_result": "closed",
-  "last_confirmed_at": "2026-12-22T14:03:24.279386+01:00",
+  "last_confirmed_at": "2026-12-22T14:05:24.278974+01:00",
   "last_sample_check": {
-    "at": "2026-12-22T14:03:24.279386+01:00",
+    "at": "2026-12-22T14:05:24.278974+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
