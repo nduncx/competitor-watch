@@ -1,8 +1,8 @@
 {
-  "status": "closed",
-  "since": "2026-12-22T19:34:01.607579+01:00",
-  "alerted": true,
-  "notice": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.",
+  "status": "open",
+  "since": "2026-12-22T19:58:01.610715+01:00",
+  "alerted": false,
+  "notice": "",
   "last_checked_date": "2026-12-22",
   "applied_recoveries": [
     "2026-09-25-missed-closure-reopening",
@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-22T19:56:01.610447+01:00",
+  "last_observed_at": "2026-12-22T19:58:01.610715+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -31,15 +31,13 @@
               "has_inputs": false
             }
           ],
-          "action": "Reject non-essential"
-        },
-        {
-          "step": 1,
-          "notices": []
+          "covered_buttons": [
+            "Reject non-essential"
+          ]
         }
       ],
-      "unresolved_notice": false,
-      "order_button_after_notices": true,
+      "unresolved_notice": true,
+      "order_button_after_notices": false,
       "closure_notice_only": false,
       "stale_closure_notice": false,
       "basket_probe": {}
@@ -331,11 +329,6 @@
     }
   ],
   "notification_receipts": [
-    {
-      "id": "2026-12-19T20:09:26.416088+01:00:closed",
-      "subject": "Hungry Monkey is STILL not taking orders (20:09)",
-      "delivered_at": "2026-12-19T20:09:59.856953+01:00"
-    },
     {
       "id": "2026-12-19T20:11:26.414226+01:00:closed",
       "subject": "Hungry Monkey: 20:11 check unconfirmed - last confirmed not taking orders at 20:09",
@@ -830,21 +823,22 @@
       "id": "2026-12-22T19:56:01.610447+01:00:closed",
       "subject": "Hungry Monkey: 19:56 check unconfirmed - last confirmed not taking orders at 19:54",
       "delivered_at": "2026-12-22T19:57:12.761085+01:00"
+    },
+    {
+      "id": "2026-12-22T19:58:01.610715+01:00:open",
+      "subject": "Hungry Monkey is taking orders again (19:58) - basket test passed",
+      "delivered_at": "2026-12-22T19:59:16.651343+01:00"
     }
   ],
-  "recovery_streak": 1,
+  "recovery_streak": 0,
   "last_result": "open",
-  "last_confirmed_at": "2026-12-22T19:54:01.606996+01:00",
+  "last_confirmed_at": "2026-12-22T19:58:01.610715+01:00",
   "last_sample_check": {
-    "at": "2026-12-22T19:56:01.610447+01:00",
+    "at": "2026-12-22T19:58:01.610715+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
   "ops_notification_receipts": [
-    {
-      "id": "2026-12-04T19:44:13.789920+01:00:open",
-      "delivered_at": "2026-12-04T19:45:40.111880+01:00"
-    },
     {
       "id": "2026-12-06T12:43:03.872752+01:00:closed",
       "delivered_at": "2026-12-06T12:43:37.729033+01:00"
@@ -1240,7 +1234,10 @@
     {
       "id": "2026-12-22T19:34:01.607579+01:00:closed",
       "delivered_at": "2026-12-22T19:34:39.097612+01:00"
+    },
+    {
+      "id": "2026-12-22T19:58:01.610715+01:00:open",
+      "delivered_at": "2026-12-22T19:59:16.793400+01:00"
     }
-  ],
-  "recovery_candidate_at": "2026-12-22T19:56:01.610447+01:00"
+  ]
 }
