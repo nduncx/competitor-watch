@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-22T19:58:01.610715+01:00",
+  "last_observed_at": "2026-12-22T20:00:01.610803+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -41,222 +41,6 @@
       "closure_notice_only": false,
       "stale_closure_notice": false,
       "basket_probe": {}
-    },
-    {
-      "name": "Royal Calpe",
-      "status": "open",
-      "notice": "",
-      "notice_transcript": [
-        {
-          "step": 0,
-          "notices": [
-            {
-              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
-              "buttons": [
-                "Accept all",
-                "Reject non-essential",
-                "Manage cookies",
-                ""
-              ],
-              "has_inputs": false
-            }
-          ],
-          "action": "Reject non-essential"
-        },
-        {
-          "step": 1,
-          "notices": []
-        },
-        {
-          "step": 0,
-          "notices": [],
-          "phase": "after_add"
-        }
-      ],
-      "unresolved_notice": false,
-      "order_button_after_notices": true,
-      "closure_notice_only": false,
-      "stale_closure_notice": false,
-      "basket_probe": {
-        "passed": true,
-        "steps": [
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTreat yourself to our mouthwatering Rolls, made fresh & packed with flavour, starting at just \u00a37.35!\nIndulge in our hearty mains like Beef Chilli con Carne, Lasagna & more, all from just \u00a314.35!\nTop Selling Items\nBreakfast\nSunday Carvery (ONLY SUNDAYS 12:30 - 15:00)\nRolls\nStarters\nMains\nBurgers\nBreakfast\nKids Menu\nSides / Snacks\nSalads\nSauces\nDesserts\nSoft Drinks\nHot Drinks\nNon-Alcoholic Beers\nBottled Beers\nBottled Cider\nHouse Wine\nWhite Wines\nRed Wines\nRose Wines\nChampagne / Sparkling\nTop Selling Items\nA quick look at our top sellers chosen by you!\nSausage & Mash\n3 pork sausages with mash potato gravy\n\u00a38.35\nChicken Breast & Mushroom Sauce\nserved with salad & chips\n\u00a314.35\nCheese Bacon Egg Burger\nBeef Burger with Cheddar Cheese, one Egg and one slice of Bacon in a bap, served with chips & salad\n\u00a314.70\nBeef Burger\nPlain beef burger(200gr) with chips & salad\n\u00a313.15\nBeef Lasagna\nserved with salad & Garlic bread\n\u00a314.35\nBreakfast\nAvailable until 10:00 AM\nBacon Roll with Coffee\n\u00a35.60\nSausage Roll with Coffee\n\u00a35.60\nBacon, Sausage & Egg with Coffee\n\u00a36.85\nSunday Carvery (ONLY SUNDAYS 12:30 - 15:00)\nONLY SUNDAYS 12:30 - 15:00\nRoast Beef\nFour slices of slow cooked roast beef, gravy and a mix of vegetable\n\u00a317.95\nRoast Leg Of Pork\nFour slices of slow cooked roast pork, gravy and a mix of vegetable\n\u00a317.95\nRoast Leg Of Lamb\nFour slices of slow cooked roast leg of lamb, gravy and a mix of vegetable\n\u00a317.95\nRoast Turkey Breast\nFour slices of slow cooked roast turkey breast, gravy and a mix of vegetable\n\u00a317.95\nMixed Roast\none slice of each type of meat and mix of vegetable\n\u00a317.95\nVegetarian Roast\nRoast potatoes, yorkshire pudding, gravy and mix of vegetable\n\u00a315.55\nRolls\nServed with chi",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTreat yourself to our mouthwatering Rolls, made fresh & packed with flavour, starting at just \u00a37.35!\nIndulge in our hearty mains like Beef Chilli con Carne, Lasagna & more, all from just \u00a314.35!\nTop Selling Items\nBreakfast\nSunday Carvery (ONLY SUNDAYS 12:30 - 15:00)\nRolls\nStarters\nMains\nBurgers\nBreakfast\nKids Menu\nSides / Snacks\nSalads\nSauces\nDesserts\nSoft Drinks\nHot Drinks\nNon-Alcoholic Beers\nBottled Beers\nBottled Cider\nHouse Wine\nWhite Wines\nRed Wines\nRose Wines\nChampagne / Sparkling\nTop Selling Items\nA quick look at our top sellers chosen by you!\nSausage & Mash\n3 pork sausages with mash potato gravy\n\u00a38.35\nChicken Breast & Mushroom Sauce\nserved with salad & chips\n\u00a314.35\nCheese Bacon Egg Burger\nBeef Burger with Cheddar Cheese, one Egg and one slice of Bacon in a bap, served with chips & salad\n\u00a314.70\nBeef Burger\nPlain beef burger(200gr) with chips & salad\n\u00a313.15\nBeef Lasagna\nserved with salad & Garlic bread\n\u00a314.35\nBreakfast\nAvailable until 10:00 AM\nBacon Roll with Coffee\n\u00a35.60\nSausage Roll with Coffee\n\u00a35.60\nBacon, Sausage & Egg with Coffee\n\u00a36.85\nSunday Carvery (ONLY SUNDAYS 12:30 - 15:00)\nONLY SUNDAYS 12:30 - 15:00\nRoast Beef\nFour slices of slow cooked roast beef, gravy and a mix of vegetable\n\u00a317.95\nRoast Leg Of Pork\nFour slices of slow cooked roast pork, gravy and a mix of vegetable\n\u00a317.95\nRoast Leg Of Lamb\nFour slices of slow cooked roast leg of lamb, gravy and a mix of vegetable\n\u00a317.95\nRoast Turkey Breast\nFour slices of slow cooked roast turkey breast, gravy and a mix of vegetable\n\u00a317.95\nMixed Roast\none slice of each type of meat and mix of vegetable\n\u00a317.95\nVegetarian Roast\nRoast potatoes, yorkshire pudding, gravy and mix of vegetable\n\u00a315.55\nRolls\nServed with chi",
-            "notices": [
-              {
-                "text": "Pepsi\n1\nAdd to order\n\u00a32.40",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a32.40"
-                ],
-                "has_inputs": false
-              }
-            ]
-          },
-          {
-            "phase": "basket_added",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nPepsi\n\u00a32.40\n1\nSubtotal\n\u00a32.40\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a35.69\nAdd special instructions\nCheckout\nTreat yourself to our mouthwatering Rolls, made fresh & packed with flavour, starting at just \u00a37.35!\nIndulge in our hearty mains like Beef Chilli con Carne, Lasagna & more, all from just \u00a314.35!\nTop Selling Items\nBreakfast\nSunday Carvery (ONLY SUNDAYS 12:30 - 15:00)\nRolls\nStarters\nMains\nBurgers\nBreakfast\nKids Menu\nSides / Snacks\nSalads\nSauces\nDesserts\nSoft Drinks\nHot Drinks\nNon-Alcoholic Beers\nBottled Beers\nBottled Cider\nHouse Wine\nWhite Wines\nRed Wines\nRose Wines\nChampagne / Sparkling\nTop Selling Items\nA quick look at our top sellers chosen by you!\nSausage & Mash\n3 pork sausages with mash potato gravy\n\u00a38.35\nChicken Breast & Mushroom Sauce\nserved with salad & chips\n\u00a314.35\nCheese Bacon Egg Burger\nBeef Burger with Cheddar Cheese, one Egg and one slice of Bacon in a bap, served with chips & salad\n\u00a314.70\nBeef Burger\nPlain beef burger(200gr) with chips & salad\n\u00a313.15\nBeef Lasagna\nserved with salad & Garlic bread\n\u00a314.35\nBreakfast\nAvailable until 10:00 AM\nBacon Roll with Coffee\n\u00a35.60\nSausage Roll with Coffee\n\u00a35.60\nBacon, Sausage & Egg with Coffee\n\u00a36.85\nSunday Carvery (ONLY SUNDAYS 12:30 - 15:00)\nONLY SUNDAYS 12:30 - 15:00\nRoast Beef\nFour slices of slow cooked roast beef, gravy and a mix of vegetable\n\u00a317.95\nRoast Leg Of Pork\nFour slices of slow cooked roast pork, gravy and a mix of vegetable\n\u00a317.95\nRoast Leg Of Lamb\nFour slices of slow cooked roast leg of lamb, gravy and a mix of vegetable\n\u00a317.95\nRoast Turkey Breast\nFour slices of slow cooked roast turkey breast, gravy and a mix of vegetable\n\u00a317.95\nMixed Roast\none slice of each type of meat and mix of vegetable\n\u00a317.95\nVegetarian",
-            "notices": []
-          }
-        ],
-        "item": "Pepsi",
-        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
-      }
-    },
-    {
-      "name": "Starbucks",
-      "status": "open",
-      "notice": "",
-      "notice_transcript": [
-        {
-          "step": 0,
-          "notices": [
-            {
-              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
-              "buttons": [
-                "Accept all",
-                "Reject non-essential",
-                "Manage cookies",
-                ""
-              ],
-              "has_inputs": false
-            }
-          ],
-          "action": "Reject non-essential"
-        },
-        {
-          "step": 1,
-          "notices": []
-        },
-        {
-          "step": 0,
-          "notices": [],
-          "phase": "after_add"
-        }
-      ],
-      "unresolved_notice": false,
-      "order_button_after_notices": true,
-      "closure_notice_only": false,
-      "stale_closure_notice": false,
-      "basket_probe": {
-        "passed": true,
-        "steps": [
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\nCelebrate the holiday season with limited-edition Toffee Nut Coffee Capsules\nSip into Our new Christmas Flavours! Gringerbread Matcha Latte - Smooth, sweet & spiced!\nTop Selling Items\nChristmas Beverages\nThere's Joy in the Making\nHot Coffee\nIced Coffee\nHot/Iced Tea\nHot/Iced Chocolate\nCoffee Frappuccinos\nCream Frappuccinos\nProtein Beverages\nRefreshers\nBakery Breakfast\nBakery Cookies\nBakery Muffins\nCakes\nDonuts & Slices\nSandwiches & Bagels\nChilled Sandwiches & Wraps\nChilled Fruits & Yogurt\nReady to Drink\nWholebean Coffee Core\nCapsules\nDo you have a food allergy?\nTop Selling Items\nA quick look at our top sellers chosen by you!\nWhite Mocha Latte\nEspresso with white chocolate flavoured sauce and steamed milk & topped with Whipped Cream. Please check the label for allergens. We cannot guarantee any of our delivered products are free of a particular allergen. For full allergen and nutritional info, please visit https://www.starbucks.co.uk/nutrition\n\u00a35.90\nCaramel Macchiato\n\u00a35.90\nCaramel Protein Latte\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\u00a35.40\nJamon Iberico & Manchego Cheese Sandwich\nBocadillo jam\u00f3n ib\u00e9rico y queso manchego\n\u00a37.40\nMortadela Focaccia\nMortadela Focaccia with pesto and grano padano\n\u00a38.90\nRED VELVET MUFFIN\nA soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\n\u00a34.20\nBANANA BREAD\nSoft and moist banana bread with rich banana flavour and natural sweetness.\n\u00a33.90\nChristmas Beverages\n.\nGINGERBREAD LATTE\nEspresso with Gingerbread syrup and steamed milk, topped with Gingerbread whipped cream. Sweet, spiced and comforting.\n\u00a35.90\nICE",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\nCelebrate the holiday season with limited-edition Toffee Nut Coffee Capsules\nSip into Our new Christmas Flavours! Gringerbread Matcha Latte - Smooth, sweet & spiced!\nTop Selling Items\nChristmas Beverages\nThere's Joy in the Making\nHot Coffee\nIced Coffee\nHot/Iced Tea\nHot/Iced Chocolate\nCoffee Frappuccinos\nCream Frappuccinos\nProtein Beverages\nRefreshers\nBakery Breakfast\nBakery Cookies\nBakery Muffins\nCakes\nDonuts & Slices\nSandwiches & Bagels\nChilled Sandwiches & Wraps\nChilled Fruits & Yogurt\nReady to Drink\nWholebean Coffee Core\nCapsules\nDo you have a food allergy?\nTop Selling Items\nA quick look at our top sellers chosen by you!\nWhite Mocha Latte\nEspresso with white chocolate flavoured sauce and steamed milk & topped with Whipped Cream. Please check the label for allergens. We cannot guarantee any of our delivered products are free of a particular allergen. For full allergen and nutritional info, please visit https://www.starbucks.co.uk/nutrition\n\u00a35.90\nCaramel Macchiato\n\u00a35.90\nCaramel Protein Latte\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\u00a35.40\nJamon Iberico & Manchego Cheese Sandwich\nBocadillo jam\u00f3n ib\u00e9rico y queso manchego\n\u00a37.40\nMortadela Focaccia\nMortadela Focaccia with pesto and grano padano\n\u00a38.90\nRED VELVET MUFFIN\nA soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\n\u00a34.20\nBANANA BREAD\nSoft and moist banana bread with rich banana flavour and natural sweetness.\n\u00a33.90\nChristmas Beverages\n.\nGINGERBREAD LATTE\nEspresso with Gingerbread syrup and steamed milk, topped with Gingerbread whipped cream. Sweet, spiced and comforting.\n\u00a35.90\nICE",
-            "notices": [
-              {
-                "text": "White Mocha Latte\n\nEspresso with white chocolate flavoured sauce and steamed milk & topped with Whipped Cream. Please check the label for allergens. We cannot guarantee any of our delivered products are free of a particular allergen. For full allergen and nutritional info, please visit https://www.starbucks.co.uk/nutrition\n\nChoose a size\nSelect 1 option\nTall\n\u00a35.90\nGrande\n\u00a36.70\nVenti\n\u00a37.40\nWould you like to customise this drink?\nYes, customize\n1\nAdd to order\n\u00a36.70",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a36.70"
-                ],
-                "has_inputs": false
-              }
-            ]
-          },
-          {
-            "phase": "skip_item",
-            "item": "White Mocha Latte",
-            "reason": "pre-order or required choices or disabled add"
-          },
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\nCelebrate the holiday season with limited-edition Toffee Nut Coffee Capsules\nSip into Our new Christmas Flavours! Gringerbread Matcha Latte - Smooth, sweet & spiced!\nTop Selling Items\nChristmas Beverages\nThere's Joy in the Making\nHot Coffee\nIced Coffee\nHot/Iced Tea\nHot/Iced Chocolate\nCoffee Frappuccinos\nCream Frappuccinos\nProtein Beverages\nRefreshers\nBakery Breakfast\nBakery Cookies\nBakery Muffins\nCakes\nDonuts & Slices\nSandwiches & Bagels\nChilled Sandwiches & Wraps\nChilled Fruits & Yogurt\nReady to Drink\nWholebean Coffee Core\nCapsules\nDo you have a food allergy?\nTop Selling Items\nA quick look at our top sellers chosen by you!\nWhite Mocha Latte\nEspresso with white chocolate flavoured sauce and steamed milk & topped with Whipped Cream. Please check the label for allergens. We cannot guarantee any of our delivered products are free of a particular allergen. For full allergen and nutritional info, please visit https://www.starbucks.co.uk/nutrition\n\u00a35.90\nCaramel Macchiato\n\u00a35.90\nCaramel Protein Latte\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\u00a35.40\nJamon Iberico & Manchego Cheese Sandwich\nBocadillo jam\u00f3n ib\u00e9rico y queso manchego\n\u00a37.40\nMortadela Focaccia\nMortadela Focaccia with pesto and grano padano\n\u00a38.90\nRED VELVET MUFFIN\nA soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\n\u00a34.20\nBANANA BREAD\nSoft and moist banana bread with rich banana flavour and natural sweetness.\n\u00a33.90\nChristmas Beverages\n.\nGINGERBREAD LATTE\nEspresso with Gingerbread syrup and steamed milk, topped with Gingerbread whipped cream. Sweet, spiced and comforting.\n\u00a35.90\nICE",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\nCelebrate the holiday season with limited-edition Toffee Nut Coffee Capsules\nSip into Our new Christmas Flavours! Gringerbread Matcha Latte - Smooth, sweet & spiced!\nTop Selling Items\nChristmas Beverages\nThere's Joy in the Making\nHot Coffee\nIced Coffee\nHot/Iced Tea\nHot/Iced Chocolate\nCoffee Frappuccinos\nCream Frappuccinos\nProtein Beverages\nRefreshers\nBakery Breakfast\nBakery Cookies\nBakery Muffins\nCakes\nDonuts & Slices\nSandwiches & Bagels\nChilled Sandwiches & Wraps\nChilled Fruits & Yogurt\nReady to Drink\nWholebean Coffee Core\nCapsules\nDo you have a food allergy?\nTop Selling Items\nA quick look at our top sellers chosen by you!\nWhite Mocha Latte\nEspresso with white chocolate flavoured sauce and steamed milk & topped with Whipped Cream. Please check the label for allergens. We cannot guarantee any of our delivered products are free of a particular allergen. For full allergen and nutritional info, please visit https://www.starbucks.co.uk/nutrition\n\u00a35.90\nCaramel Macchiato\n\u00a35.90\nCaramel Protein Latte\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\u00a35.40\nJamon Iberico & Manchego Cheese Sandwich\nBocadillo jam\u00f3n ib\u00e9rico y queso manchego\n\u00a37.40\nMortadela Focaccia\nMortadela Focaccia with pesto and grano padano\n\u00a38.90\nRED VELVET MUFFIN\nA soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\n\u00a34.20\nBANANA BREAD\nSoft and moist banana bread with rich banana flavour and natural sweetness.\n\u00a33.90\nChristmas Beverages\n.\nGINGERBREAD LATTE\nEspresso with Gingerbread syrup and steamed milk, topped with Gingerbread whipped cream. Sweet, spiced and comforting.\n\u00a35.90\nICE",
-            "notices": [
-              {
-                "text": "Caramel Macchiato\nChoose a size\nSelect 1 option\nTall\n\u00a35.90\nGrande\n\u00a36.70\nVenti\n\u00a37.40\nWould you like to customise this drink?\nYes, customize\n1\nAdd to order\n\u00a36.70",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a36.70"
-                ],
-                "has_inputs": false
-              }
-            ]
-          },
-          {
-            "phase": "skip_item",
-            "item": "Caramel Macchiato",
-            "reason": "pre-order or required choices or disabled add"
-          },
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\nCelebrate the holiday season with limited-edition Toffee Nut Coffee Capsules\nSip into Our new Christmas Flavours! Gringerbread Matcha Latte - Smooth, sweet & spiced!\nTop Selling Items\nChristmas Beverages\nThere's Joy in the Making\nHot Coffee\nIced Coffee\nHot/Iced Tea\nHot/Iced Chocolate\nCoffee Frappuccinos\nCream Frappuccinos\nProtein Beverages\nRefreshers\nBakery Breakfast\nBakery Cookies\nBakery Muffins\nCakes\nDonuts & Slices\nSandwiches & Bagels\nChilled Sandwiches & Wraps\nChilled Fruits & Yogurt\nReady to Drink\nWholebean Coffee Core\nCapsules\nDo you have a food allergy?\nTop Selling Items\nA quick look at our top sellers chosen by you!\nWhite Mocha Latte\nEspresso with white chocolate flavoured sauce and steamed milk & topped with Whipped Cream. Please check the label for allergens. We cannot guarantee any of our delivered products are free of a particular allergen. For full allergen and nutritional info, please visit https://www.starbucks.co.uk/nutrition\n\u00a35.90\nCaramel Macchiato\n\u00a35.90\nCaramel Protein Latte\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\u00a35.40\nJamon Iberico & Manchego Cheese Sandwich\nBocadillo jam\u00f3n ib\u00e9rico y queso manchego\n\u00a37.40\nMortadela Focaccia\nMortadela Focaccia with pesto and grano padano\n\u00a38.90\nRED VELVET MUFFIN\nA soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\n\u00a34.20\nBANANA BREAD\nSoft and moist banana bread with rich banana flavour and natural sweetness.\n\u00a33.90\nChristmas Beverages\n.\nGINGERBREAD LATTE\nEspresso with Gingerbread syrup and steamed milk, topped with Gingerbread whipped cream. Sweet, spiced and comforting.\n\u00a35.90\nICE",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\nCelebrate the holiday season with limited-edition Toffee Nut Coffee Capsules\nSip into Our new Christmas Flavours! Gringerbread Matcha Latte - Smooth, sweet & spiced!\nTop Selling Items\nChristmas Beverages\nThere's Joy in the Making\nHot Coffee\nIced Coffee\nHot/Iced Tea\nHot/Iced Chocolate\nCoffee Frappuccinos\nCream Frappuccinos\nProtein Beverages\nRefreshers\nBakery Breakfast\nBakery Cookies\nBakery Muffins\nCakes\nDonuts & Slices\nSandwiches & Bagels\nChilled Sandwiches & Wraps\nChilled Fruits & Yogurt\nReady to Drink\nWholebean Coffee Core\nCapsules\nDo you have a food allergy?\nTop Selling Items\nA quick look at our top sellers chosen by you!\nWhite Mocha Latte\nEspresso with white chocolate flavoured sauce and steamed milk & topped with Whipped Cream. Please check the label for allergens. We cannot guarantee any of our delivered products are free of a particular allergen. For full allergen and nutritional info, please visit https://www.starbucks.co.uk/nutrition\n\u00a35.90\nCaramel Macchiato\n\u00a35.90\nCaramel Protein Latte\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\u00a35.40\nJamon Iberico & Manchego Cheese Sandwich\nBocadillo jam\u00f3n ib\u00e9rico y queso manchego\n\u00a37.40\nMortadela Focaccia\nMortadela Focaccia with pesto and grano padano\n\u00a38.90\nRED VELVET MUFFIN\nA soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\n\u00a34.20\nBANANA BREAD\nSoft and moist banana bread with rich banana flavour and natural sweetness.\n\u00a33.90\nChristmas Beverages\n.\nGINGERBREAD LATTE\nEspresso with Gingerbread syrup and steamed milk, topped with Gingerbread whipped cream. Sweet, spiced and comforting.\n\u00a35.90\nICE",
-            "notices": [
-              {
-                "text": "Caramel Protein Latte\n\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\nChoose a size\nSelect 1 option\nTall\n\u00a35.40\nGrande\n\u00a36.40\nVenti\n\u00a36.90\nWould you like to customise this drink?\nYes, customize\n1\nAdd to order\n\u00a36.40",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a36.40"
-                ],
-                "has_inputs": false
-              }
-            ]
-          },
-          {
-            "phase": "skip_item",
-            "item": "Caramel Protein Latte",
-            "reason": "pre-order or required choices or disabled add"
-          },
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\nCelebrate the holiday season with limited-edition Toffee Nut Coffee Capsules\nSip into Our new Christmas Flavours! Gringerbread Matcha Latte - Smooth, sweet & spiced!\nTop Selling Items\nChristmas Beverages\nThere's Joy in the Making\nHot Coffee\nIced Coffee\nHot/Iced Tea\nHot/Iced Chocolate\nCoffee Frappuccinos\nCream Frappuccinos\nProtein Beverages\nRefreshers\nBakery Breakfast\nBakery Cookies\nBakery Muffins\nCakes\nDonuts & Slices\nSandwiches & Bagels\nChilled Sandwiches & Wraps\nChilled Fruits & Yogurt\nReady to Drink\nWholebean Coffee Core\nCapsules\nDo you have a food allergy?\nTop Selling Items\nA quick look at our top sellers chosen by you!\nWhite Mocha Latte\nEspresso with white chocolate flavoured sauce and steamed milk & topped with Whipped Cream. Please check the label for allergens. We cannot guarantee any of our delivered products are free of a particular allergen. For full allergen and nutritional info, please visit https://www.starbucks.co.uk/nutrition\n\u00a35.90\nCaramel Macchiato\n\u00a35.90\nCaramel Protein Latte\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\u00a35.40\nJamon Iberico & Manchego Cheese Sandwich\nBocadillo jam\u00f3n ib\u00e9rico y queso manchego\n\u00a37.40\nMortadela Focaccia\nMortadela Focaccia with pesto and grano padano\n\u00a38.90\nRED VELVET MUFFIN\nA soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\n\u00a34.20\nBANANA BREAD\nSoft and moist banana bread with rich banana flavour and natural sweetness.\n\u00a33.90\nChristmas Beverages\n.\nGINGERBREAD LATTE\nEspresso with Gingerbread syrup and steamed milk, topped with Gingerbread whipped cream. Sweet, spiced and comforting.\n\u00a35.90\nICE",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\nCelebrate the holiday season with limited-edition Toffee Nut Coffee Capsules\nSip into Our new Christmas Flavours! Gringerbread Matcha Latte - Smooth, sweet & spiced!\nTop Selling Items\nChristmas Beverages\nThere's Joy in the Making\nHot Coffee\nIced Coffee\nHot/Iced Tea\nHot/Iced Chocolate\nCoffee Frappuccinos\nCream Frappuccinos\nProtein Beverages\nRefreshers\nBakery Breakfast\nBakery Cookies\nBakery Muffins\nCakes\nDonuts & Slices\nSandwiches & Bagels\nChilled Sandwiches & Wraps\nChilled Fruits & Yogurt\nReady to Drink\nWholebean Coffee Core\nCapsules\nDo you have a food allergy?\nTop Selling Items\nA quick look at our top sellers chosen by you!\nWhite Mocha Latte\nEspresso with white chocolate flavoured sauce and steamed milk & topped with Whipped Cream. Please check the label for allergens. We cannot guarantee any of our delivered products are free of a particular allergen. For full allergen and nutritional info, please visit https://www.starbucks.co.uk/nutrition\n\u00a35.90\nCaramel Macchiato\n\u00a35.90\nCaramel Protein Latte\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\u00a35.40\nJamon Iberico & Manchego Cheese Sandwich\nBocadillo jam\u00f3n ib\u00e9rico y queso manchego\n\u00a37.40\nMortadela Focaccia\nMortadela Focaccia with pesto and grano padano\n\u00a38.90\nRED VELVET MUFFIN\nA soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\n\u00a34.20\nBANANA BREAD\nSoft and moist banana bread with rich banana flavour and natural sweetness.\n\u00a33.90\nChristmas Beverages\n.\nGINGERBREAD LATTE\nEspresso with Gingerbread syrup and steamed milk, topped with Gingerbread whipped cream. Sweet, spiced and comforting.\n\u00a35.90\nICE",
-            "notices": [
-              {
-                "text": "Jamon Iberico & Manchego Cheese Sandwich\n\nBocadillo jam\u00f3n ib\u00e9rico y queso manchego\n\n1\nAdd to order\n\u00a37.40",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a37.40"
-                ],
-                "has_inputs": false
-              }
-            ]
-          },
-          {
-            "phase": "basket_added",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nJamon Iberico & Manchego Cheese Sandwich\n\u00a37.40\n1\nSubtotal\n\u00a37.40\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a310.69\nAdd special instructions\nCheckout\nTry our soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\nCelebrate the holiday season with limited-edition Toffee Nut Coffee Capsules\nSip into Our new Christmas Flavours! Gringerbread Matcha Latte - Smooth, sweet & spiced!\nTop Selling Items\nChristmas Beverages\nThere's Joy in the Making\nHot Coffee\nIced Coffee\nHot/Iced Tea\nHot/Iced Chocolate\nCoffee Frappuccinos\nCream Frappuccinos\nProtein Beverages\nRefreshers\nBakery Breakfast\nBakery Cookies\nBakery Muffins\nCakes\nDonuts & Slices\nSandwiches & Bagels\nChilled Sandwiches & Wraps\nChilled Fruits & Yogurt\nReady to Drink\nWholebean Coffee Core\nCapsules\nDo you have a food allergy?\nTop Selling Items\nA quick look at our top sellers chosen by you!\nWhite Mocha Latte\nEspresso with white chocolate flavoured sauce and steamed milk & topped with Whipped Cream. Please check the label for allergens. We cannot guarantee any of our delivered products are free of a particular allergen. For full allergen and nutritional info, please visit https://www.starbucks.co.uk/nutrition\n\u00a35.90\nCaramel Macchiato\n\u00a35.90\nCaramel Protein Latte\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\u00a35.40\n1\nJamon Iberico & Manchego Cheese Sandwich\nBocadillo jam\u00f3n ib\u00e9rico y queso manchego\n\u00a37.40\nMortadela Focaccia\nMortadela Focaccia with pesto and grano padano\n\u00a38.90\nRED VELVET MUFFIN\nA soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\n\u00a34.20\nBANANA BREAD\nSoft and moist banana bread with rich banana flavour and natural sweetness.\n\u00a33.90\nChristmas Beverages\n.\nGINGERBREAD",
-            "notices": []
-          }
-        ],
-        "item": "Jamon Iberico & Manchego Cheese Sandwich",
-        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
-      }
     },
     {
       "name": "OAKBERRY",
@@ -324,6 +108,144 @@
           }
         ],
         "item": "Classic Bowl (350ml)",
+        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
+      }
+    },
+    {
+      "name": "The Star Bar",
+      "status": "open",
+      "notice": "",
+      "notice_transcript": [
+        {
+          "step": 0,
+          "notices": [
+            {
+              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
+              "buttons": [
+                "Accept all",
+                "Reject non-essential",
+                "Manage cookies",
+                ""
+              ],
+              "has_inputs": false
+            }
+          ],
+          "action": "Reject non-essential"
+        },
+        {
+          "step": 1,
+          "notices": []
+        },
+        {
+          "step": 0,
+          "notices": [],
+          "phase": "after_add"
+        }
+      ],
+      "unresolved_notice": false,
+      "order_button_after_notices": true,
+      "closure_notice_only": false,
+      "stale_closure_notice": false,
+      "basket_probe": {
+        "passed": true,
+        "steps": [
+          {
+            "phase": "before_item",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\n2 x Full English Breakfasts for only \u00a317.55 (incl.10% discount) - a great deal for 2 great meals!\nIndulge in our delicious Signature Star Burger for \u00a316.95!\n10% Discount and FREE DELIVERY across the full menu!\nTop Selling Items\nBreakfast Offer - 2 Full English Breakfasts for JUST \u00a319.50 (including 10% discount)\nBreakfast Menu\nStarters\nHome Baked Rolls or Freshly Cut Sandwiches\nMains\nPastas\nBurgers & Wraps\nSalads\nSide Dishes\nKids Menu\nHomemade Desserts\nTakeaway Hot Drinks\nSoft Drinks\nBeers & Ciders\nRed Wines\nWhite Wines\nRos\u00e9 Wines\nTop Selling Items\nA quick look at our top sellers chosen by you! Available from 12pm\nAmerican Style Nachos\nJalapenos, Mexican tomato sauce & cheddar cheese\n\u00a39.50\nVegetarian\nChicken Wings\nWith sour cream - 7 pieces\n\u00a38.95\nBritish Fish & Chips - Our Most Popular Dish\n12 oz Atlantic cod fillet coated in a light beer batter, served with hand cut chips, peas & tartar sauce\n\u00a317.95\nSignature Star Burger\nFresh minced beef steak, Manchego cheese, Serrano ham, roast pepper & mayo served with hand cut chips.\n\u00a316.95\nSpaghetti Bolognese\nTomato sauce and mince beef, fresh basil & Parmesan cheese.\n\u00a315.50\nBreakfast Offer - 2 Full English Breakfasts for JUST \u00a319.50 (including 10% discount)\nIt's what we are famous for! Available All Day, Every day\n2 Full English Breakfasts for JUST \u00a317.55 (including 10% discount)\nTwo fried eggs, two rashers of Danish bacon, two pork sausages, sauteed mushrooms, grilled tomato, hash browns & baked beans with traditional black pudding & toast.\n\u00a319.50\nBreakfast Menu\nAvailable until 12pm\nAward Winning Star Bar Breakfast\nTwo fried eggs, two rashers of Danish bacon, two Cumberland sausages, sauteed mushrooms, grilled tomato, hash b",
+            "notices": []
+          },
+          {
+            "phase": "item_dialog",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\n2 x Full English Breakfasts for only \u00a317.55 (incl.10% discount) - a great deal for 2 great meals!\nIndulge in our delicious Signature Star Burger for \u00a316.95!\n10% Discount and FREE DELIVERY across the full menu!\nTop Selling Items\nBreakfast Offer - 2 Full English Breakfasts for JUST \u00a319.50 (including 10% discount)\nBreakfast Menu\nStarters\nHome Baked Rolls or Freshly Cut Sandwiches\nMains\nPastas\nBurgers & Wraps\nSalads\nSide Dishes\nKids Menu\nHomemade Desserts\nTakeaway Hot Drinks\nSoft Drinks\nBeers & Ciders\nRed Wines\nWhite Wines\nRos\u00e9 Wines\nTop Selling Items\nA quick look at our top sellers chosen by you! Available from 12pm\nAmerican Style Nachos\nJalapenos, Mexican tomato sauce & cheddar cheese\n\u00a39.50\nVegetarian\nChicken Wings\nWith sour cream - 7 pieces\n\u00a38.95\nBritish Fish & Chips - Our Most Popular Dish\n12 oz Atlantic cod fillet coated in a light beer batter, served with hand cut chips, peas & tartar sauce\n\u00a317.95\nSignature Star Burger\nFresh minced beef steak, Manchego cheese, Serrano ham, roast pepper & mayo served with hand cut chips.\n\u00a316.95\nSpaghetti Bolognese\nTomato sauce and mince beef, fresh basil & Parmesan cheese.\n\u00a315.50\nBreakfast Offer - 2 Full English Breakfasts for JUST \u00a319.50 (including 10% discount)\nIt's what we are famous for! Available All Day, Every day\n2 Full English Breakfasts for JUST \u00a317.55 (including 10% discount)\nTwo fried eggs, two rashers of Danish bacon, two pork sausages, sauteed mushrooms, grilled tomato, hash browns & baked beans with traditional black pudding & toast.\n\u00a319.50\nBreakfast Menu\nAvailable until 12pm\nAward Winning Star Bar Breakfast\nTwo fried eggs, two rashers of Danish bacon, two Cumberland sausages, sauteed mushrooms, grilled tomato, hash b",
+            "notices": [
+              {
+                "text": "Coke 33cl\n1\nAdd to order\n\u00a32.60",
+                "buttons": [
+                  "",
+                  "",
+                  "",
+                  "Add to order\n\u00a32.60"
+                ],
+                "has_inputs": false
+              }
+            ]
+          },
+          {
+            "phase": "basket_added",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nCoke 33cl\n\u00a32.60\n1\nSubtotal\n\u00a32.60\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a32.60\nAdd special instructions\nCheckout\n2 x Full English Breakfasts for only \u00a317.55 (incl.10% discount) - a great deal for 2 great meals!\nIndulge in our delicious Signature Star Burger for \u00a316.95!\n10% Discount and FREE DELIVERY across the full menu!\nTop Selling Items\nBreakfast Offer - 2 Full English Breakfasts for JUST \u00a319.50 (including 10% discount)\nBreakfast Menu\nStarters\nHome Baked Rolls or Freshly Cut Sandwiches\nMains\nPastas\nBurgers & Wraps\nSalads\nSide Dishes\nKids Menu\nHomemade Desserts\nTakeaway Hot Drinks\nSoft Drinks\nBeers & Ciders\nRed Wines\nWhite Wines\nRos\u00e9 Wines\nTop Selling Items\nA quick look at our top sellers chosen by you! Available from 12pm\nAmerican Style Nachos\nJalapenos, Mexican tomato sauce & cheddar cheese\n\u00a39.50\nVegetarian\nChicken Wings\nWith sour cream - 7 pieces\n\u00a38.95\nBritish Fish & Chips - Our Most Popular Dish\n12 oz Atlantic cod fillet coated in a light beer batter, served with hand cut chips, peas & tartar sauce\n\u00a317.95\nSignature Star Burger\nFresh minced beef steak, Manchego cheese, Serrano ham, roast pepper & mayo served with hand cut chips.\n\u00a316.95\nSpaghetti Bolognese\nTomato sauce and mince beef, fresh basil & Parmesan cheese.\n\u00a315.50\nBreakfast Offer - 2 Full English Breakfasts for JUST \u00a319.50 (including 10% discount)\nIt's what we are famous for! Available All Day, Every day\n2 Full English Breakfasts for JUST \u00a317.55 (including 10% discount)\nTwo fried eggs, two rashers of Danish bacon, two pork sausages, sauteed mushrooms, grilled tomato, hash browns & baked beans with traditional black pudding & toast.\n\u00a319.50\nBreakfast Menu\nAvailable until 12pm\nAward Winning Star Bar Breakfast\nTwo fried eggs, two rashe",
+            "notices": []
+          }
+        ],
+        "item": "Coke 33cl",
+        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
+      }
+    },
+    {
+      "name": "Ramsons Watergardens",
+      "status": "open",
+      "notice": "",
+      "notice_transcript": [
+        {
+          "step": 0,
+          "notices": [
+            {
+              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
+              "buttons": [
+                "Accept all",
+                "Reject non-essential",
+                "Manage cookies",
+                ""
+              ],
+              "has_inputs": false
+            }
+          ],
+          "action": "Reject non-essential"
+        },
+        {
+          "step": 1,
+          "notices": []
+        },
+        {
+          "step": 0,
+          "notices": [],
+          "phase": "after_add"
+        }
+      ],
+      "unresolved_notice": false,
+      "order_button_after_notices": true,
+      "closure_notice_only": false,
+      "stale_closure_notice": false,
+      "basket_probe": {
+        "passed": true,
+        "steps": [
+          {
+            "phase": "before_item",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTop Selling Items\nRAMSONS MARINATED MEATS\nRAMSONS SIDES\n!!NEW MENU ADDITIONS!!\nBREAKFAST CLUB\nRAMSONS *COLD-CUT OPTIONS*\nRAMSONS *HOT MEAT OPTIONS*\nRAMSONS COMBINADOS\nWRAPS\nBURGERS\nVEGETARIAN & VEGAN MENU\nSALAD BOXES\nKID MEALS\nEXTRA SAUCES\nCRISPS\nCHOCOLATES\nSWEETS\nSOFT DRINKS / JUICES\nENERGY DRINKS\nTop Selling Items\nA quick look at our top sellers chosen by you!\nChicken Combinado\nA large tray bedded with your preference of our special cumin rice or crispy chips and a choice of our Special Ramsons Meats accompanied by the salad and sauce of your choice!\n\u00a38.15\nChicken Tikka\nThe staple of Ramsons. The roll of rolls. This roll is filled with x2 succulent fillets of our beautifully marinated chicken in our special tandoori mix.\n\u00a35.65\nSweet Chilli Chicken\nUndoubtedly one of our best sellers! x2 fillets of chicken marinated in our special sweet chilli mix made to confuse yet satisfy your taste buds! Served in a crispy roll with the salad and sauce of your choice!\n\u00a35.65\nBreaded Chicken\nx2 Fillets of beautifully coated golden breaded chicken with the choice of your own salad and sauce!\n\u00a35.65\nTuna Mayonnaise Roll\n\u00a34.30\nRAMSONS MARINATED MEATS\n13801 Plain Chicken [Choose Your Size]\n\u00a35.50\n8356 Chicken Tikka [Choose Size]\n\u00a35.50\n8355 Garlic Chicken [Choose Your Size]\n\u00a35.50\nSweet Chilli Chicken [Choose Your Size]\n\u00a35.50\n8357 Lemon Chicken [Choose Your Size]\n\u00a35.50\n18752 BBQ Chicken [Choose Your Size]\n\u00a35.50\n18755 Peri Peri Chicken [Choose Your Size]\n\u00a35.50\nChicken Pinchito [Choose Your Size]\n\u00a35.50\nRAMSONS SIDES\nAre you in a serious relation-chip?!\nSmall Chips\nCrunchy exterior and fluffy interior chips with a sauce of your choice!\n\u00a32.20\nLarge Chips\nCrunchy exterior and fluffy interior ",
+            "notices": []
+          },
+          {
+            "phase": "item_dialog",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTop Selling Items\nRAMSONS MARINATED MEATS\nRAMSONS SIDES\n!!NEW MENU ADDITIONS!!\nBREAKFAST CLUB\nRAMSONS *COLD-CUT OPTIONS*\nRAMSONS *HOT MEAT OPTIONS*\nRAMSONS COMBINADOS\nWRAPS\nBURGERS\nVEGETARIAN & VEGAN MENU\nSALAD BOXES\nKID MEALS\nEXTRA SAUCES\nCRISPS\nCHOCOLATES\nSWEETS\nSOFT DRINKS / JUICES\nENERGY DRINKS\nTop Selling Items\nA quick look at our top sellers chosen by you!\nChicken Combinado\nA large tray bedded with your preference of our special cumin rice or crispy chips and a choice of our Special Ramsons Meats accompanied by the salad and sauce of your choice!\n\u00a38.15\nChicken Tikka\nThe staple of Ramsons. The roll of rolls. This roll is filled with x2 succulent fillets of our beautifully marinated chicken in our special tandoori mix.\n\u00a35.65\nSweet Chilli Chicken\nUndoubtedly one of our best sellers! x2 fillets of chicken marinated in our special sweet chilli mix made to confuse yet satisfy your taste buds! Served in a crispy roll with the salad and sauce of your choice!\n\u00a35.65\nBreaded Chicken\nx2 Fillets of beautifully coated golden breaded chicken with the choice of your own salad and sauce!\n\u00a35.65\nTuna Mayonnaise Roll\n\u00a34.30\nRAMSONS MARINATED MEATS\n13801 Plain Chicken [Choose Your Size]\n\u00a35.50\n8356 Chicken Tikka [Choose Size]\n\u00a35.50\n8355 Garlic Chicken [Choose Your Size]\n\u00a35.50\nSweet Chilli Chicken [Choose Your Size]\n\u00a35.50\n8357 Lemon Chicken [Choose Your Size]\n\u00a35.50\n18752 BBQ Chicken [Choose Your Size]\n\u00a35.50\n18755 Peri Peri Chicken [Choose Your Size]\n\u00a35.50\nChicken Pinchito [Choose Your Size]\n\u00a35.50\nRAMSONS SIDES\nAre you in a serious relation-chip?!\nSmall Chips\nCrunchy exterior and fluffy interior chips with a sauce of your choice!\n\u00a32.20\nLarge Chips\nCrunchy exterior and fluffy interior ",
+            "notices": [
+              {
+                "text": "Small Chips\n\nCrunchy exterior and fluffy interior chips with a sauce of your choice!\n\nSauce It Up!\nSelect up to 2 options\n0/2\nKetchup\nMayonnaise\nCocktail\nBBQ Sauce\nAlioli\n\u00a31.00\nMustard\nSriracha Chilli Sauce\nSalsa Pimienta [NEW]\n\u00a31.00\nSriracha Spicy Mayo Sauce [NEW]\nPiri Piri\nThai Sweet Chilli\nGaucha\nYoghurt Sauce\nPiccalilly\nHoney Mustard\nSalt\nVinegar\nOlive Oil\nOlive Oil, Salt & Vinegar\nButter\nWould You Like Salt & Vinegar On Them Fries?\nSelect up to 2 options\n0/2\nAdd Salt\nAdd Vinegar\nFancy Any Sides?!\nSelect up to 1 option\n- - Small Chips\n\u00a32.20\n- - Large Chips\n\u00a33.75\n- - Small Sweet Potato Fries\n\u00a33.70\n- - Chicken Nuggets [Portion of 6]\n\u00a34.99\n- - Popcorn Chicken [Portion of 10]\n\u00a32.50\n- - Sweet Chilli Chicken Bites [Portion Of 6]\n\u00a34.80\n- - Chilli Cheese Poppers [Portion of 3]\n\u00a33.50\n- - Nacho Cheese Triangles [Portion Of 4]\n\u00a34.80\n- - x1 Vegetable Samosa\n\u00a31.25\n- - x2 Vegetable Samosa [OFFER]\n\u00a32.25\n- - x1 Chicken Samosa\n\u00a31.25\n- - x2 Chicken Samosa [ OFFER!!! ]\n\u00a32.25\n1\nAdd to order\n\u00a32.20",
+                "buttons": [
+                  "",
+                  "",
+                  "",
+                  "Add to order\n\u00a32.20"
+                ],
+                "has_inputs": false
+              }
+            ]
+          },
+          {
+            "phase": "basket_added",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nSmall Chips\n\u00a32.20\n1\nSubtotal\n\u00a32.20\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a35.49\nAdd special instructions\nCheckout\nTop Selling Items\nRAMSONS MARINATED MEATS\nRAMSONS SIDES\n!!NEW MENU ADDITIONS!!\nBREAKFAST CLUB\nRAMSONS *COLD-CUT OPTIONS*\nRAMSONS *HOT MEAT OPTIONS*\nRAMSONS COMBINADOS\nWRAPS\nBURGERS\nVEGETARIAN & VEGAN MENU\nSALAD BOXES\nKID MEALS\nEXTRA SAUCES\nCRISPS\nCHOCOLATES\nSWEETS\nSOFT DRINKS / JUICES\nENERGY DRINKS\nTop Selling Items\nA quick look at our top sellers chosen by you!\nChicken Combinado\nA large tray bedded with your preference of our special cumin rice or crispy chips and a choice of our Special Ramsons Meats accompanied by the salad and sauce of your choice!\n\u00a38.15\nChicken Tikka\nThe staple of Ramsons. The roll of rolls. This roll is filled with x2 succulent fillets of our beautifully marinated chicken in our special tandoori mix.\n\u00a35.65\nSweet Chilli Chicken\nUndoubtedly one of our best sellers! x2 fillets of chicken marinated in our special sweet chilli mix made to confuse yet satisfy your taste buds! Served in a crispy roll with the salad and sauce of your choice!\n\u00a35.65\nBreaded Chicken\nx2 Fillets of beautifully coated golden breaded chicken with the choice of your own salad and sauce!\n\u00a35.65\nTuna Mayonnaise Roll\n\u00a34.30\nRAMSONS MARINATED MEATS\n13801 Plain Chicken [Choose Your Size]\n\u00a35.50\n8356 Chicken Tikka [Choose Size]\n\u00a35.50\n8355 Garlic Chicken [Choose Your Size]\n\u00a35.50\nSweet Chilli Chicken [Choose Your Size]\n\u00a35.50\n8357 Lemon Chicken [Choose Your Size]\n\u00a35.50\n18752 BBQ Chicken [Choose Your Size]\n\u00a35.50\n18755 Peri Peri Chicken [Choose Your Size]\n\u00a35.50\nChicken Pinchito [Choose Your Size]\n\u00a35.50\nRAMSONS SIDES\nAre you in a serious relation-chip?!\n1\nSmall Chips\nCrunchy exterior and f",
+            "notices": []
+          }
+        ],
+        "item": "Small Chips",
         "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
       }
     }
@@ -832,9 +754,9 @@
   ],
   "recovery_streak": 0,
   "last_result": "open",
-  "last_confirmed_at": "2026-12-22T19:58:01.610715+01:00",
+  "last_confirmed_at": "2026-12-22T20:00:01.610803+01:00",
   "last_sample_check": {
-    "at": "2026-12-22T19:58:01.610715+01:00",
+    "at": "2026-12-22T20:00:01.610803+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
