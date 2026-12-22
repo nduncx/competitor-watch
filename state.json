@@ -126,11 +126,6 @@
   ],
   "notification_receipts": [
     {
-      "id": "2026-12-19T19:09:26.409803+01:00:open",
-      "subject": "Hungry Monkey is taking orders again (19:09) - basket test passed",
-      "delivered_at": "2026-12-19T19:10:18.667608+01:00"
-    },
-    {
       "id": "2026-12-19T19:33:26.408860+01:00:closed",
       "subject": "Hungry Monkey has STOPPED taking orders (19:33)",
       "delivered_at": "2026-12-19T19:33:59.921009+01:00"
@@ -624,14 +619,34 @@
       "id": "2026-12-22T14:17:24.280466+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (14:17)",
       "delivered_at": "2026-12-22T14:17:58.228124+01:00"
+    },
+    {
+      "id": "monitor:2026-12-22T14:19:24.213928+01:00:failed",
+      "subject": "Competitor Watch: monitoring problem",
+      "delivered_at": "2026-12-22T14:20:10.216558+01:00"
     }
   ],
   "recovery_streak": 0,
   "last_result": "closed",
   "last_confirmed_at": "2026-12-22T14:17:24.280466+01:00",
   "last_sample_check": {
-    "at": "2026-12-22T14:17:24.280466+01:00",
-    "eligible": true
+    "at": "2026-12-22T14:19:24.280588+01:00",
+    "eligible": false,
+    "exclusions_confirmed": false,
+    "venues": [
+      {
+        "name": "Essaouira",
+        "status": "closed"
+      },
+      {
+        "name": "Ace Burgers",
+        "status": "open"
+      },
+      {
+        "name": "Charlies Steakhouse",
+        "status": "open"
+      }
+    ]
   },
   "pending_ops_notifications": [],
   "ops_notification_receipts": [
