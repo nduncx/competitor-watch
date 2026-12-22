@@ -1,8 +1,8 @@
 {
-  "status": "open",
-  "since": "2026-12-22T14:23:24.281769+01:00",
-  "alerted": false,
-  "notice": "",
+  "status": "closed",
+  "since": "2026-12-22T19:34:01.607579+01:00",
+  "alerted": true,
+  "notice": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.",
   "last_checked_date": "2026-12-22",
   "applied_recoveries": [
     "2026-09-25-missed-closure-reopening",
@@ -10,16 +10,23 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-22T19:32:01.605343+01:00",
+  "last_observed_at": "2026-12-22T19:34:01.607579+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
-      "status": "unknown",
-      "notice": "",
+      "status": "closed",
+      "notice": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.",
       "notice_transcript": [
         {
           "step": 0,
           "notices": [
+            {
+              "text": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.\nGOT IT",
+              "buttons": [
+                "GOT IT"
+              ],
+              "has_inputs": false
+            },
             {
               "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
               "buttons": [
@@ -44,12 +51,19 @@
     },
     {
       "name": "TopDogs Gibraltar",
-      "status": "open",
-      "notice": "",
+      "status": "closed",
+      "notice": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.",
       "notice_transcript": [
         {
           "step": 0,
           "notices": [
+            {
+              "text": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.\nGOT IT",
+              "buttons": [
+                "GOT IT"
+              ],
+              "has_inputs": false
+            },
             {
               "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
               "buttons": [
@@ -61,55 +75,16 @@
               "has_inputs": false
             }
           ],
-          "action": "Reject non-essential"
-        },
-        {
-          "step": 1,
-          "notices": []
-        },
-        {
-          "step": 0,
-          "notices": [],
-          "phase": "after_add"
+          "covered_buttons": [
+            "Reject non-essential"
+          ]
         }
       ],
-      "unresolved_notice": false,
-      "order_button_after_notices": true,
+      "unresolved_notice": true,
+      "order_button_after_notices": false,
       "closure_notice_only": false,
       "stale_closure_notice": false,
-      "basket_probe": {
-        "passed": true,
-        "steps": [
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTreat yourself to our Pulled Dog packed with pulled pork & crispy onions. Comes with Chips.\nBuild Your Own Jacket Potato only from \u00a37!\nTop Selling Items\nHotdogs (Halal)\nSmash Burgers\nCrispy Chicken Burgers\nCroquettes\nChips\nJacket Potatoes\nDrinks\nTop Selling Items\nA quick look at our top sellers chosen by you!\nBuild Your Own Jacket Potato\nSpud with a choice of Sweet Corn, Beetroot, Carrots, Tuna, Crab Sticks, Olives, Cheese, Jalape\u00f1os, Cooked Ham.\n\u00a37.00\nClassic Dog\nHotdog, Crispy Onions and a choice of Sauce. Served with a side of chips\n\u00a34.00\nSimple Dog\nHotdog with a choice of sauce. Served with a side of chips.\n\u00a33.50\nBacon Dog\nHotdog, Bacon Bits, Crispy Onions & Baconnaise Sauce. Served with a side of chips.\n\u00a35.50\nSerrano Ham Croquette\nChoose your size\n\u00a35.00\nHotdogs (Halal)\nAll Hotdogs are served with a side of chips.\nSimple Dog\nHotdog with a choice of sauce. Served with a side of chips.\n\u00a33.50\nClassic Dog\nHotdog, Crispy Onions and a choice of Sauce. Served with a side of chips\n\u00a34.00\nCheesy Dog\nHotdog, Cheese Sauce, Mozarella & Crispy Onions and a choice of Sauce. Served with a side of chips.\n\u00a34.50\nBacon Dog\nHotdog, Bacon Bits, Crispy Onions & Baconnaise Sauce. Served with a side of chips.\n\u00a35.50\nKebab Dog\nHotdog, Chicken Kebab, Crispy Onions and a choice of Sauce. Served with a side of chips.\n\u00a35.50\nPulled Dog\nHotdog, BBQ Pulled Pork, Crispy Onions and a choice of Sauce. Served with a side of chips.\n\u00a35.50\nMexican Dog\nHotdog, Minced Pork, Chilli Tomato Salsa, Jalape\u00f1os, Crispy Onions, Sweet Corn and a choice of Sauce. Served with a side of chips.\n\u00a36.00\nChilli Cheese Dog\nHotdog, Minced Pork, Chilli Tomato Salsa, Jalape\u00f1os, Crispy Onions, Cheddar Cheese and a choice of S",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTreat yourself to our Pulled Dog packed with pulled pork & crispy onions. Comes with Chips.\nBuild Your Own Jacket Potato only from \u00a37!\nTop Selling Items\nHotdogs (Halal)\nSmash Burgers\nCrispy Chicken Burgers\nCroquettes\nChips\nJacket Potatoes\nDrinks\nTop Selling Items\nA quick look at our top sellers chosen by you!\nBuild Your Own Jacket Potato\nSpud with a choice of Sweet Corn, Beetroot, Carrots, Tuna, Crab Sticks, Olives, Cheese, Jalape\u00f1os, Cooked Ham.\n\u00a37.00\nClassic Dog\nHotdog, Crispy Onions and a choice of Sauce. Served with a side of chips\n\u00a34.00\nSimple Dog\nHotdog with a choice of sauce. Served with a side of chips.\n\u00a33.50\nBacon Dog\nHotdog, Bacon Bits, Crispy Onions & Baconnaise Sauce. Served with a side of chips.\n\u00a35.50\nSerrano Ham Croquette\nChoose your size\n\u00a35.00\nHotdogs (Halal)\nAll Hotdogs are served with a side of chips.\nSimple Dog\nHotdog with a choice of sauce. Served with a side of chips.\n\u00a33.50\nClassic Dog\nHotdog, Crispy Onions and a choice of Sauce. Served with a side of chips\n\u00a34.00\nCheesy Dog\nHotdog, Cheese Sauce, Mozarella & Crispy Onions and a choice of Sauce. Served with a side of chips.\n\u00a34.50\nBacon Dog\nHotdog, Bacon Bits, Crispy Onions & Baconnaise Sauce. Served with a side of chips.\n\u00a35.50\nKebab Dog\nHotdog, Chicken Kebab, Crispy Onions and a choice of Sauce. Served with a side of chips.\n\u00a35.50\nPulled Dog\nHotdog, BBQ Pulled Pork, Crispy Onions and a choice of Sauce. Served with a side of chips.\n\u00a35.50\nMexican Dog\nHotdog, Minced Pork, Chilli Tomato Salsa, Jalape\u00f1os, Crispy Onions, Sweet Corn and a choice of Sauce. Served with a side of chips.\n\u00a36.00\nChilli Cheese Dog\nHotdog, Minced Pork, Chilli Tomato Salsa, Jalape\u00f1os, Crispy Onions, Cheddar Cheese and a choice of S",
-            "notices": [
-              {
-                "text": "Coke\n1\nAdd to order\n\u00a31.00",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a31.00"
-                ],
-                "has_inputs": false
-              }
-            ]
-          },
-          {
-            "phase": "basket_added",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nCoke\n\u00a31.00\n1\nSubtotal\n\u00a31.00\nCheap Tuesday! Everything 10% Off from the Menu! Discount automatically deducted at checkout\n- \u00a30.10\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a34.19\nAdd special instructions\nCheckout\nTreat yourself to our Pulled Dog packed with pulled pork & crispy onions. Comes with Chips.\nBuild Your Own Jacket Potato only from \u00a37!\nTop Selling Items\nHotdogs (Halal)\nSmash Burgers\nCrispy Chicken Burgers\nCroquettes\nChips\nJacket Potatoes\nDrinks\nTop Selling Items\nA quick look at our top sellers chosen by you!\nBuild Your Own Jacket Potato\nSpud with a choice of Sweet Corn, Beetroot, Carrots, Tuna, Crab Sticks, Olives, Cheese, Jalape\u00f1os, Cooked Ham.\n\u00a37.00\nClassic Dog\nHotdog, Crispy Onions and a choice of Sauce. Served with a side of chips\n\u00a34.00\nSimple Dog\nHotdog with a choice of sauce. Served with a side of chips.\n\u00a33.50\nBacon Dog\nHotdog, Bacon Bits, Crispy Onions & Baconnaise Sauce. Served with a side of chips.\n\u00a35.50\nSerrano Ham Croquette\nChoose your size\n\u00a35.00\nHotdogs (Halal)\nAll Hotdogs are served with a side of chips.\nSimple Dog\nHotdog with a choice of sauce. Served with a side of chips.\n\u00a33.50\nClassic Dog\nHotdog, Crispy Onions and a choice of Sauce. Served with a side of chips\n\u00a34.00\nCheesy Dog\nHotdog, Cheese Sauce, Mozarella & Crispy Onions and a choice of Sauce. Served with a side of chips.\n\u00a34.50\nBacon Dog\nHotdog, Bacon Bits, Crispy Onions & Baconnaise Sauce. Served with a side of chips.\n\u00a35.50\nKebab Dog\nHotdog, Chicken Kebab, Crispy Onions and a choice of Sauce. Served with a side of chips.\n\u00a35.50\nPulled Dog\nHotdog, BBQ Pulled Pork, Crispy Onions and a choice of Sauce. Served with a side of chips.\n\u00a35.50\nMexican Dog\nHotdog, Minced Pork, Chilli Tomato Salsa, Jalape\u00f1os, Crisp",
-            "notices": []
-          }
-        ],
-        "item": "Coke",
-        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
-      }
+      "basket_probe": {}
     },
     {
       "name": "Candy Castle",
@@ -147,51 +122,9 @@
       "closure_notice_only": false,
       "stale_closure_notice": false,
       "basket_probe": {}
-    },
-    {
-      "name": "Royal Calpe",
-      "status": "closed",
-      "notice": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.",
-      "notice_transcript": [
-        {
-          "step": 0,
-          "notices": [
-            {
-              "text": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.\nGOT IT",
-              "buttons": [
-                "GOT IT"
-              ],
-              "has_inputs": false
-            },
-            {
-              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
-              "buttons": [
-                "Accept all",
-                "Reject non-essential",
-                "Manage cookies",
-                ""
-              ],
-              "has_inputs": false
-            }
-          ],
-          "covered_buttons": [
-            "Reject non-essential"
-          ]
-        }
-      ],
-      "unresolved_notice": true,
-      "order_button_after_notices": false,
-      "closure_notice_only": false,
-      "stale_closure_notice": false,
-      "basket_probe": {}
     }
   ],
   "notification_receipts": [
-    {
-      "id": "2026-12-19T19:39:26.410731+01:00:closed",
-      "subject": "Hungry Monkey is STILL not taking orders (19:39)",
-      "delivered_at": "2026-12-19T19:40:00.666750+01:00"
-    },
     {
       "id": "2026-12-19T19:41:26.414272+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (19:41)",
@@ -686,21 +619,22 @@
       "id": "2026-12-22T14:23:24.281769+01:00:open",
       "subject": "Hungry Monkey is taking orders again (14:23) - basket test passed",
       "delivered_at": "2026-12-22T14:24:14.090584+01:00"
+    },
+    {
+      "id": "2026-12-22T19:34:01.607579+01:00:closed",
+      "subject": "Hungry Monkey has STOPPED taking orders (19:34)",
+      "delivered_at": "2026-12-22T19:34:38.937055+01:00"
     }
   ],
   "recovery_streak": 0,
-  "last_result": "open",
-  "last_confirmed_at": "2026-12-22T19:32:01.605343+01:00",
+  "last_result": "closed",
+  "last_confirmed_at": "2026-12-22T19:34:01.607579+01:00",
   "last_sample_check": {
-    "at": "2026-12-22T19:32:01.605343+01:00",
+    "at": "2026-12-22T19:34:01.607579+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
   "ops_notification_receipts": [
-    {
-      "id": "2026-12-04T19:22:13.788020+01:00:closed",
-      "delivered_at": "2026-12-04T19:22:51.518518+01:00"
-    },
     {
       "id": "2026-12-04T19:44:13.789920+01:00:open",
       "delivered_at": "2026-12-04T19:45:40.111880+01:00"
@@ -1096,6 +1030,10 @@
     {
       "id": "2026-12-22T14:23:24.281769+01:00:open",
       "delivered_at": "2026-12-22T14:24:14.132896+01:00"
+    },
+    {
+      "id": "2026-12-22T19:34:01.607579+01:00:closed",
+      "delivered_at": "2026-12-22T19:34:39.097612+01:00"
     }
   ]
 }
