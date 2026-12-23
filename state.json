@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-23T19:57:57.859443+01:00",
+  "last_observed_at": "2026-12-23T19:59:57.859990+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -50,7 +50,7 @@
       "basket_probe": {}
     },
     {
-      "name": "Royal Calpe",
+      "name": "OAKBERRY",
       "status": "closed",
       "notice": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.",
       "notice_transcript": [
@@ -87,7 +87,7 @@
       "basket_probe": {}
     },
     {
-      "name": "Starbucks",
+      "name": "The Star Bar",
       "status": "closed",
       "notice": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.",
       "notice_transcript": [
@@ -125,11 +125,6 @@
     }
   ],
   "notification_receipts": [
-    {
-      "id": "2026-12-19T20:21:26.418471+01:00:closed",
-      "subject": "Hungry Monkey is STILL not taking orders (20:21)",
-      "delivered_at": "2026-12-19T20:22:00.204452+01:00"
-    },
     {
       "id": "2026-12-19T20:23:26.415963+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (20:23)",
@@ -624,13 +619,18 @@
       "id": "2026-12-23T19:57:57.859443+01:00:closed",
       "subject": "Hungry Monkey has STOPPED taking orders (19:57)",
       "delivered_at": "2026-12-23T19:58:32.973518+01:00"
+    },
+    {
+      "id": "2026-12-23T19:59:57.859990+01:00:closed",
+      "subject": "Hungry Monkey is STILL not taking orders (19:59)",
+      "delivered_at": "2026-12-23T20:00:39.766440+01:00"
     }
   ],
   "recovery_streak": 0,
   "last_result": "closed",
-  "last_confirmed_at": "2026-12-23T19:57:57.859443+01:00",
+  "last_confirmed_at": "2026-12-23T19:59:57.859990+01:00",
   "last_sample_check": {
-    "at": "2026-12-23T19:57:57.859443+01:00",
+    "at": "2026-12-23T19:59:57.859990+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
