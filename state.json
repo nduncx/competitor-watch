@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-23T13:19:04.682835+01:00",
+  "last_observed_at": "2026-12-23T13:21:04.682284+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -223,28 +223,6 @@
         "item": "Coca Cola 500ml",
         "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
       }
-    },
-    {
-      "name": "Ace Burgers",
-      "status": "unknown",
-      "notice": "",
-      "notice_transcript": [
-        {
-          "step": 0,
-          "notices": [
-            {
-              "text": "Sorry we're offline\nWe're not currently accepting online orders. Please try again at a later date.",
-              "buttons": [],
-              "has_inputs": false
-            }
-          ]
-        }
-      ],
-      "unresolved_notice": true,
-      "order_button_after_notices": false,
-      "closure_notice_only": false,
-      "stale_closure_notice": false,
-      "basket_probe": {}
     },
     {
       "name": "Charlies Steakhouse",
@@ -820,9 +798,9 @@
   ],
   "recovery_streak": 0,
   "last_result": "open",
-  "last_confirmed_at": "2026-12-23T13:19:04.682835+01:00",
+  "last_confirmed_at": "2026-12-23T13:21:04.682284+01:00",
   "last_sample_check": {
-    "at": "2026-12-23T13:19:04.682835+01:00",
+    "at": "2026-12-23T13:21:04.682284+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
