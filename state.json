@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-23T09:29:04.664807+01:00",
+  "last_observed_at": "2026-12-23T09:31:04.665899+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -184,113 +184,6 @@
     },
     {
       "name": "NAAFI Ocean Village",
-      "status": "unknown",
-      "notice": "",
-      "notice_transcript": [
-        {
-          "step": 0,
-          "notices": [
-            {
-              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
-              "buttons": [
-                "Accept all",
-                "Reject non-essential",
-                "Manage cookies",
-                ""
-              ],
-              "has_inputs": false
-            }
-          ],
-          "action": "Reject non-essential"
-        },
-        {
-          "step": 1,
-          "notices": []
-        },
-        {
-          "step": 0,
-          "notices": [
-            {
-              "text": "Coca Cola 500ml\n1\nAdd to order\n\u00a32.50",
-              "buttons": [
-                "",
-                "",
-                "",
-                "Add to order\n\u00a32.50"
-              ],
-              "has_inputs": false
-            }
-          ],
-          "phase": "after_add"
-        }
-      ],
-      "unresolved_notice": false,
-      "order_button_after_notices": true,
-      "closure_notice_only": false,
-      "stale_closure_notice": false,
-      "basket_probe": {
-        "passed": false,
-        "steps": [
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nDiscover timeless elegance with our premium fragrances! Iconic brands: Paco Rabanne, Versace & more!\nHungry? Weve got you covered! Breakfast Bap & Hot Drink for only \u00a36!\nTreat yourself to a delicious muffin! Salted Caramel, Blueberry Crumble Muffins & more for just \u00a33!\nTop Selling Items\nAll-day Breakfast Meal Deal\nAll-day Breakfast Baps\nSandwiches, Paninis & Toasties\nCakes & Donuts\nChocolate Bars\nYankee Candles\nIce Cream\nSmoothies\nIced Drinks\nSoft Drinks\nCoffee & Hot Drinks\nBeers & Ciders\nSoft Toy\nFragrances\nSpirits\nTop Selling Items\nA quick look at our top sellers chosen by you!\nPaco Rabanne One Million EDT 100ml\n\u00a380.00\nVersace Eros EDT 100ml Him\n\u00a375.00\nBOSS Infinite EDP 100ml\n\u00a390.00\nYankee Candles Signature Large Jar Midsummer Night 567g\n\u00a322.50\nYankee Candles Signature Large Jar Midnight Jasmine 567g\n\u00a322.50\nYankee Candles Signature Bayside Cedar 567g\n\u00a322.50\nYankee Candles Signature Stargazing 567g\n\u00a322.50\nOld and Rare Inchgower 15yr\n\u00a3110.00\nGlenmorangie Original 12 Years Old 1Ltr\n\u00a335.00\nAU Vodka Blue Raspberry 1L\n\u00a342.50\nAll-day Breakfast Meal Deal\nChoose your breakfast bap, add a sauce, then add your hot drink!\nBreakfast Bap & Hot Drink for \u00a36!\n\u00a36.00\nAll-day Breakfast Baps\nSausage Bap\nPork Sausages served inside a floured Bap\n\u00a33.95\nBacon Bap\nStreaky Bacon served inside a floured Bap\n\u00a33.95\nSandwiches, Paninis & Toasties\nHam Cheese & Pickle Sandwich Baguette\nWhite sandwich baguette filled with sliced ham and cheese with Branston pickle\n\u00a34.75\nChicken Tikka Sandwich Baguette\nWhite sandwich baguette filled with sliced chicken & Tikka sauce\n\u00a34.75\nBLT Sandwich Baguette\nWhite sandwich baguette filled with bacon, lettuce & tomato slices\n\u00a34.75\nTuna Mayo & Sweetcorn Sandwich ",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nDiscover timeless elegance with our premium fragrances! Iconic brands: Paco Rabanne, Versace & more!\nHungry? Weve got you covered! Breakfast Bap & Hot Drink for only \u00a36!\nTreat yourself to a delicious muffin! Salted Caramel, Blueberry Crumble Muffins & more for just \u00a33!\nTop Selling Items\nAll-day Breakfast Meal Deal\nAll-day Breakfast Baps\nSandwiches, Paninis & Toasties\nCakes & Donuts\nChocolate Bars\nYankee Candles\nIce Cream\nSmoothies\nIced Drinks\nSoft Drinks\nCoffee & Hot Drinks\nBeers & Ciders\nSoft Toy\nFragrances\nSpirits\nTop Selling Items\nA quick look at our top sellers chosen by you!\nPaco Rabanne One Million EDT 100ml\n\u00a380.00\nVersace Eros EDT 100ml Him\n\u00a375.00\nBOSS Infinite EDP 100ml\n\u00a390.00\nYankee Candles Signature Large Jar Midsummer Night 567g\n\u00a322.50\nYankee Candles Signature Large Jar Midnight Jasmine 567g\n\u00a322.50\nYankee Candles Signature Bayside Cedar 567g\n\u00a322.50\nYankee Candles Signature Stargazing 567g\n\u00a322.50\nOld and Rare Inchgower 15yr\n\u00a3110.00\nGlenmorangie Original 12 Years Old 1Ltr\n\u00a335.00\nAU Vodka Blue Raspberry 1L\n\u00a342.50\nAll-day Breakfast Meal Deal\nChoose your breakfast bap, add a sauce, then add your hot drink!\nBreakfast Bap & Hot Drink for \u00a36!\n\u00a36.00\nAll-day Breakfast Baps\nSausage Bap\nPork Sausages served inside a floured Bap\n\u00a33.95\nBacon Bap\nStreaky Bacon served inside a floured Bap\n\u00a33.95\nSandwiches, Paninis & Toasties\nHam Cheese & Pickle Sandwich Baguette\nWhite sandwich baguette filled with sliced ham and cheese with Branston pickle\n\u00a34.75\nChicken Tikka Sandwich Baguette\nWhite sandwich baguette filled with sliced chicken & Tikka sauce\n\u00a34.75\nBLT Sandwich Baguette\nWhite sandwich baguette filled with bacon, lettuce & tomato slices\n\u00a34.75\nTuna Mayo & Sweetcorn Sandwich ",
-            "notices": [
-              {
-                "text": "Coca Cola 500ml\n1\nAdd to order\n\u00a32.50",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a32.50"
-                ],
-                "has_inputs": false
-              }
-            ]
-          }
-        ],
-        "item": "Coca Cola 500ml",
-        "reason": "notices or ordering unavailable after adding"
-      }
-    },
-    {
-      "name": "Solo Express",
-      "status": "unknown",
-      "notice": "",
-      "notice_transcript": [
-        {
-          "step": 0,
-          "notices": [
-            {
-              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
-              "buttons": [
-                "Accept all",
-                "Reject non-essential",
-                "Manage cookies",
-                ""
-              ],
-              "has_inputs": false
-            }
-          ],
-          "action": "Reject non-essential"
-        },
-        {
-          "step": 1,
-          "notices": []
-        }
-      ],
-      "unresolved_notice": false,
-      "order_button_after_notices": true,
-      "closure_notice_only": false,
-      "stale_closure_notice": false,
-      "basket_probe": {}
-    },
-    {
-      "name": "Trafalgar",
       "status": "open",
       "notice": "",
       "notice_transcript": [
@@ -329,15 +222,15 @@
         "steps": [
           {
             "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our Mediterranean Toast! Served with fresh tomato, good olive oil & salt and pepper for \u00a34.50!\nSavour our Avocado Toast! Served on bread, with tomato, red onion, poached eggs & sunflower seeds.\nTop of The Morning- Breakfast Menu\nSoft Drinks\nHot Beverages\nBeers & Ciders\nTop of The Morning- Breakfast Menu\nOur Full English, Vegetarian and American Breakfasts include your choice of Tea, Coffee or Orange\nThe Full English Breakfast\nBacon, fried egg, sausage, mushrooms, black pudding, baked beans, hash brown, toast and grilled tomatoes\n\u00a312.00\nThe Vegetarian Breakfast\n2 eggs, 2 hash browns, 2 grilled tomatoes, mushrooms, vegetarian sausage, baked beans and toast.\n\u00a310.00\nAmerican Breakfast\nFluffy pancakes, fried eggs, crispy bacon and a slice of toasted bread.\n\u00a39.50\nEarly Starter Breakfast\nHalf size of our Full English Breakfast\n\u00a38.00\nGranola Bowl\nCreamy Greek Yoghurt, layered with crunchy granola, fresh blueberries and raspberries, a touch of mint, a drizzle of honey and topped with bee pollen.\n\u00a39.00\nAvocado Toast\nSmashed avocado on granary bread, topped with tomato, red onion, poached eggs and sunflower seeds.\n\u00a37.50\nEggs on Toast\nScrambled, poached or fried eggs on buttered toast. Add crispy bacon for an extra \u00a32\n\u00a34.50\nRoll, Toast or Sandwich with 3 fillings\nSelect from ham, bacon, sausage, mushroom, onion, pepper, tomato, cheese, black pudding, fried egg or hash brown.\n\u00a35.50\nRoll, Toast or Sandwich with 2 fillings\nSelect from ham, bacon, sausage, mushroom, onion, pepper, tomato, cheese, black pudding, fried egg or hash brown.\n\u00a34.50\nRoll, Toast or Sandwich with 1 filling\nSelect from ham, bacon, sausage, mushroom, onion, pepper, tomato, cheese, black pudding, fried egg ",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nDiscover timeless elegance with our premium fragrances! Iconic brands: Paco Rabanne, Versace & more!\nHungry? Weve got you covered! Breakfast Bap & Hot Drink for only \u00a36!\nTreat yourself to a delicious muffin! Salted Caramel, Blueberry Crumble Muffins & more for just \u00a33!\nTop Selling Items\nAll-day Breakfast Meal Deal\nAll-day Breakfast Baps\nSandwiches, Paninis & Toasties\nCakes & Donuts\nChocolate Bars\nYankee Candles\nIce Cream\nSmoothies\nIced Drinks\nSoft Drinks\nCoffee & Hot Drinks\nBeers & Ciders\nSoft Toy\nFragrances\nSpirits\nTop Selling Items\nA quick look at our top sellers chosen by you!\nPaco Rabanne One Million EDT 100ml\n\u00a380.00\nVersace Eros EDT 100ml Him\n\u00a375.00\nBOSS Infinite EDP 100ml\n\u00a390.00\nYankee Candles Signature Large Jar Midsummer Night 567g\n\u00a322.50\nYankee Candles Signature Large Jar Midnight Jasmine 567g\n\u00a322.50\nYankee Candles Signature Bayside Cedar 567g\n\u00a322.50\nYankee Candles Signature Stargazing 567g\n\u00a322.50\nOld and Rare Inchgower 15yr\n\u00a3110.00\nGlenmorangie Original 12 Years Old 1Ltr\n\u00a335.00\nAU Vodka Blue Raspberry 1L\n\u00a342.50\nAll-day Breakfast Meal Deal\nChoose your breakfast bap, add a sauce, then add your hot drink!\nBreakfast Bap & Hot Drink for \u00a36!\n\u00a36.00\nAll-day Breakfast Baps\nSausage Bap\nPork Sausages served inside a floured Bap\n\u00a33.95\nBacon Bap\nStreaky Bacon served inside a floured Bap\n\u00a33.95\nSandwiches, Paninis & Toasties\nHam Cheese & Pickle Sandwich Baguette\nWhite sandwich baguette filled with sliced ham and cheese with Branston pickle\n\u00a34.75\nChicken Tikka Sandwich Baguette\nWhite sandwich baguette filled with sliced chicken & Tikka sauce\n\u00a34.75\nBLT Sandwich Baguette\nWhite sandwich baguette filled with bacon, lettuce & tomato slices\n\u00a34.75\nTuna Mayo & Sweetcorn Sandwich ",
             "notices": []
           },
           {
             "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our Mediterranean Toast! Served with fresh tomato, good olive oil & salt and pepper for \u00a34.50!\nSavour our Avocado Toast! Served on bread, with tomato, red onion, poached eggs & sunflower seeds.\nTop of The Morning- Breakfast Menu\nSoft Drinks\nHot Beverages\nBeers & Ciders\nTop of The Morning- Breakfast Menu\nOur Full English, Vegetarian and American Breakfasts include your choice of Tea, Coffee or Orange\nThe Full English Breakfast\nBacon, fried egg, sausage, mushrooms, black pudding, baked beans, hash brown, toast and grilled tomatoes\n\u00a312.00\nThe Vegetarian Breakfast\n2 eggs, 2 hash browns, 2 grilled tomatoes, mushrooms, vegetarian sausage, baked beans and toast.\n\u00a310.00\nAmerican Breakfast\nFluffy pancakes, fried eggs, crispy bacon and a slice of toasted bread.\n\u00a39.50\nEarly Starter Breakfast\nHalf size of our Full English Breakfast\n\u00a38.00\nGranola Bowl\nCreamy Greek Yoghurt, layered with crunchy granola, fresh blueberries and raspberries, a touch of mint, a drizzle of honey and topped with bee pollen.\n\u00a39.00\nAvocado Toast\nSmashed avocado on granary bread, topped with tomato, red onion, poached eggs and sunflower seeds.\n\u00a37.50\nEggs on Toast\nScrambled, poached or fried eggs on buttered toast. Add crispy bacon for an extra \u00a32\n\u00a34.50\nRoll, Toast or Sandwich with 3 fillings\nSelect from ham, bacon, sausage, mushroom, onion, pepper, tomato, cheese, black pudding, fried egg or hash brown.\n\u00a35.50\nRoll, Toast or Sandwich with 2 fillings\nSelect from ham, bacon, sausage, mushroom, onion, pepper, tomato, cheese, black pudding, fried egg or hash brown.\n\u00a34.50\nRoll, Toast or Sandwich with 1 filling\nSelect from ham, bacon, sausage, mushroom, onion, pepper, tomato, cheese, black pudding, fried egg ",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nDiscover timeless elegance with our premium fragrances! Iconic brands: Paco Rabanne, Versace & more!\nHungry? Weve got you covered! Breakfast Bap & Hot Drink for only \u00a36!\nTreat yourself to a delicious muffin! Salted Caramel, Blueberry Crumble Muffins & more for just \u00a33!\nTop Selling Items\nAll-day Breakfast Meal Deal\nAll-day Breakfast Baps\nSandwiches, Paninis & Toasties\nCakes & Donuts\nChocolate Bars\nYankee Candles\nIce Cream\nSmoothies\nIced Drinks\nSoft Drinks\nCoffee & Hot Drinks\nBeers & Ciders\nSoft Toy\nFragrances\nSpirits\nTop Selling Items\nA quick look at our top sellers chosen by you!\nPaco Rabanne One Million EDT 100ml\n\u00a380.00\nVersace Eros EDT 100ml Him\n\u00a375.00\nBOSS Infinite EDP 100ml\n\u00a390.00\nYankee Candles Signature Large Jar Midsummer Night 567g\n\u00a322.50\nYankee Candles Signature Large Jar Midnight Jasmine 567g\n\u00a322.50\nYankee Candles Signature Bayside Cedar 567g\n\u00a322.50\nYankee Candles Signature Stargazing 567g\n\u00a322.50\nOld and Rare Inchgower 15yr\n\u00a3110.00\nGlenmorangie Original 12 Years Old 1Ltr\n\u00a335.00\nAU Vodka Blue Raspberry 1L\n\u00a342.50\nAll-day Breakfast Meal Deal\nChoose your breakfast bap, add a sauce, then add your hot drink!\nBreakfast Bap & Hot Drink for \u00a36!\n\u00a36.00\nAll-day Breakfast Baps\nSausage Bap\nPork Sausages served inside a floured Bap\n\u00a33.95\nBacon Bap\nStreaky Bacon served inside a floured Bap\n\u00a33.95\nSandwiches, Paninis & Toasties\nHam Cheese & Pickle Sandwich Baguette\nWhite sandwich baguette filled with sliced ham and cheese with Branston pickle\n\u00a34.75\nChicken Tikka Sandwich Baguette\nWhite sandwich baguette filled with sliced chicken & Tikka sauce\n\u00a34.75\nBLT Sandwich Baguette\nWhite sandwich baguette filled with bacon, lettuce & tomato slices\n\u00a34.75\nTuna Mayo & Sweetcorn Sandwich ",
             "notices": [
               {
-                "text": "Pepsi\n1\nAdd to order\n\u00a32.50",
+                "text": "Coca Cola 500ml\n1\nAdd to order\n\u00a32.50",
                 "buttons": [
                   "",
                   "",
@@ -350,11 +243,11 @@
           },
           {
             "phase": "basket_added",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nPepsi\n\u00a32.50\n1\nSubtotal\n\u00a32.50\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a35.79\nAdd special instructions\nCheckout\nTry our Mediterranean Toast! Served with fresh tomato, good olive oil & salt and pepper for \u00a34.50!\nSavour our Avocado Toast! Served on bread, with tomato, red onion, poached eggs & sunflower seeds.\nTop of The Morning- Breakfast Menu\nSoft Drinks\nHot Beverages\nBeers & Ciders\nTop of The Morning- Breakfast Menu\nOur Full English, Vegetarian and American Breakfasts include your choice of Tea, Coffee or Orange\nThe Full English Breakfast\nBacon, fried egg, sausage, mushrooms, black pudding, baked beans, hash brown, toast and grilled tomatoes\n\u00a312.00\nThe Vegetarian Breakfast\n2 eggs, 2 hash browns, 2 grilled tomatoes, mushrooms, vegetarian sausage, baked beans and toast.\n\u00a310.00\nAmerican Breakfast\nFluffy pancakes, fried eggs, crispy bacon and a slice of toasted bread.\n\u00a39.50\nEarly Starter Breakfast\nHalf size of our Full English Breakfast\n\u00a38.00\nGranola Bowl\nCreamy Greek Yoghurt, layered with crunchy granola, fresh blueberries and raspberries, a touch of mint, a drizzle of honey and topped with bee pollen.\n\u00a39.00\nAvocado Toast\nSmashed avocado on granary bread, topped with tomato, red onion, poached eggs and sunflower seeds.\n\u00a37.50\nEggs on Toast\nScrambled, poached or fried eggs on buttered toast. Add crispy bacon for an extra \u00a32\n\u00a34.50\nRoll, Toast or Sandwich with 3 fillings\nSelect from ham, bacon, sausage, mushroom, onion, pepper, tomato, cheese, black pudding, fried egg or hash brown.\n\u00a35.50\nRoll, Toast or Sandwich with 2 fillings\nSelect from ham, bacon, sausage, mushroom, onion, pepper, tomato, cheese, black pudding, fried egg or hash brown.\n\u00a34.50\nRoll, Toast or Sandwich with 1 filling\nSe",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nCoca Cola 500ml\n\u00a32.50\n1\nSubtotal\n\u00a32.50\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a35.79\nAdd special instructions\nCheckout\nDiscover timeless elegance with our premium fragrances! Iconic brands: Paco Rabanne, Versace & more!\nHungry? Weve got you covered! Breakfast Bap & Hot Drink for only \u00a36!\nTreat yourself to a delicious muffin! Salted Caramel, Blueberry Crumble Muffins & more for just \u00a33!\nTop Selling Items\nAll-day Breakfast Meal Deal\nAll-day Breakfast Baps\nSandwiches, Paninis & Toasties\nCakes & Donuts\nChocolate Bars\nYankee Candles\nIce Cream\nSmoothies\nIced Drinks\nSoft Drinks\nCoffee & Hot Drinks\nBeers & Ciders\nSoft Toy\nFragrances\nSpirits\nTop Selling Items\nA quick look at our top sellers chosen by you!\nPaco Rabanne One Million EDT 100ml\n\u00a380.00\nVersace Eros EDT 100ml Him\n\u00a375.00\nBOSS Infinite EDP 100ml\n\u00a390.00\nYankee Candles Signature Large Jar Midsummer Night 567g\n\u00a322.50\nYankee Candles Signature Large Jar Midnight Jasmine 567g\n\u00a322.50\nYankee Candles Signature Bayside Cedar 567g\n\u00a322.50\nYankee Candles Signature Stargazing 567g\n\u00a322.50\nOld and Rare Inchgower 15yr\n\u00a3110.00\nGlenmorangie Original 12 Years Old 1Ltr\n\u00a335.00\nAU Vodka Blue Raspberry 1L\n\u00a342.50\nAll-day Breakfast Meal Deal\nChoose your breakfast bap, add a sauce, then add your hot drink!\nBreakfast Bap & Hot Drink for \u00a36!\n\u00a36.00\nAll-day Breakfast Baps\nSausage Bap\nPork Sausages served inside a floured Bap\n\u00a33.95\nBacon Bap\nStreaky Bacon served inside a floured Bap\n\u00a33.95\nSandwiches, Paninis & Toasties\nHam Cheese & Pickle Sandwich Baguette\nWhite sandwich baguette filled with sliced ham and cheese with Branston pickle\n\u00a34.75\nChicken Tikka Sandwich Baguette\nWhite sandwich baguette filled with sliced chicken & Tikka sauce\n\u00a34.75\nBLT Sandwich Baguet",
             "notices": []
           }
         ],
-        "item": "Pepsi",
+        "item": "Coca Cola 500ml",
         "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
       }
     }
@@ -863,9 +756,9 @@
   ],
   "recovery_streak": 0,
   "last_result": "open",
-  "last_confirmed_at": "2026-12-23T09:29:04.664807+01:00",
+  "last_confirmed_at": "2026-12-23T09:31:04.665899+01:00",
   "last_sample_check": {
-    "at": "2026-12-23T09:29:04.664807+01:00",
+    "at": "2026-12-23T09:31:04.665899+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
