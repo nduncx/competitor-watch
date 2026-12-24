@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-24T22:54:33.512176+01:00",
+  "last_observed_at": "2026-12-24T22:56:33.512469+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -50,7 +50,7 @@
       "basket_probe": {}
     },
     {
-      "name": "Chinese Kitchen",
+      "name": "Birdie Cafe",
       "status": "closed",
       "notice": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.",
       "notice_transcript": [
@@ -87,17 +87,22 @@
       "basket_probe": {}
     },
     {
-      "name": "Gills Indian & Italian Restaurant",
+      "name": "Gift Vouchers and Bags!",
       "status": "closed",
-      "notice": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.",
+      "notice": "Sorry, we're not taking orders right now\nYou can still browse our menu or access your account settings.",
       "notice_transcript": [
         {
           "step": 0,
           "notices": [
             {
-              "text": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.\nGOT IT",
+              "text": "",
+              "buttons": [],
+              "has_inputs": false
+            },
+            {
+              "text": "As is tradition, we are closed on Christmas Day. Enjoy this time with family and friends! \ud83c\udf84\u2728\ud83d\udc12 and a very Merry Christmas to all! See you all on Boxing Day!\nOK",
               "buttons": [
-                "GOT IT"
+                "OK"
               ],
               "has_inputs": false
             },
@@ -110,10 +115,14 @@
                 ""
               ],
               "has_inputs": false
+            },
+            {
+              "text": "Sorry, we're not taking orders right now\nYou can still browse our menu or access your account settings.\nGot it",
+              "buttons": [
+                "Got it"
+              ],
+              "has_inputs": false
             }
-          ],
-          "covered_buttons": [
-            "Reject non-essential"
           ]
         }
       ],
@@ -125,11 +134,6 @@
     }
   ],
   "notification_receipts": [
-    {
-      "id": "2026-12-22T19:34:01.607579+01:00:closed",
-      "subject": "Hungry Monkey has STOPPED taking orders (19:34)",
-      "delivered_at": "2026-12-22T19:34:38.937055+01:00"
-    },
     {
       "id": "2026-12-22T19:36:01.603986+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (19:36)",
@@ -624,13 +628,18 @@
       "id": "2026-12-24T22:54:33.512176+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (22:54)",
       "delivered_at": "2026-12-24T22:55:08.043635+01:00"
+    },
+    {
+      "id": "2026-12-24T22:56:33.512469+01:00:closed",
+      "subject": "Hungry Monkey is STILL not taking orders (22:56)",
+      "delivered_at": "2026-12-24T22:57:07.581490+01:00"
     }
   ],
   "recovery_streak": 0,
   "last_result": "closed",
-  "last_confirmed_at": "2026-12-24T22:54:33.512176+01:00",
+  "last_confirmed_at": "2026-12-24T22:56:33.512469+01:00",
   "last_sample_check": {
-    "at": "2026-12-24T22:54:33.512176+01:00",
+    "at": "2026-12-24T22:56:33.512469+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
