@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-24T21:28:33.508666+01:00",
+  "last_observed_at": "2026-12-24T21:30:33.508803+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -50,7 +50,7 @@
       "basket_probe": {}
     },
     {
-      "name": "Monique's",
+      "name": "Burger King",
       "status": "closed",
       "notice": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.",
       "notice_transcript": [
@@ -87,7 +87,7 @@
       "basket_probe": {}
     },
     {
-      "name": "OReilly's",
+      "name": "The Ocean",
       "status": "closed",
       "notice": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.",
       "notice_transcript": [
@@ -125,11 +125,6 @@
     }
   ],
   "notification_receipts": [
-    {
-      "id": "2026-12-21T19:41:26.293233+01:00:closed",
-      "subject": "Hungry Monkey is STILL not taking orders (19:41)",
-      "delivered_at": "2026-12-21T19:42:00.989137+01:00"
-    },
     {
       "id": "2026-12-21T19:43:26.294784+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (19:43)",
@@ -624,13 +619,18 @@
       "id": "2026-12-24T21:28:33.508666+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (21:28)",
       "delivered_at": "2026-12-24T21:29:08.807232+01:00"
+    },
+    {
+      "id": "2026-12-24T21:30:33.508803+01:00:closed",
+      "subject": "Hungry Monkey is STILL not taking orders (21:30)",
+      "delivered_at": "2026-12-24T21:31:08.530917+01:00"
     }
   ],
   "recovery_streak": 0,
   "last_result": "closed",
-  "last_confirmed_at": "2026-12-24T21:28:33.508666+01:00",
+  "last_confirmed_at": "2026-12-24T21:30:33.508803+01:00",
   "last_sample_check": {
-    "at": "2026-12-24T21:28:33.508666+01:00",
+    "at": "2026-12-24T21:30:33.508803+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
