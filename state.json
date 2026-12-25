@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-25T21:28:08.586929+01:00",
+  "last_observed_at": "2026-12-25T21:30:08.587957+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -50,7 +50,7 @@
       "basket_probe": {}
     },
     {
-      "name": "OReilly's",
+      "name": "Curry & Nigiri",
       "status": "closed",
       "notice": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.",
       "notice_transcript": [
@@ -87,7 +87,7 @@
       "basket_probe": {}
     },
     {
-      "name": "Rendezvous Chargrill",
+      "name": "Jury`s",
       "status": "closed",
       "notice": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.",
       "notice_transcript": [
@@ -125,11 +125,6 @@
     }
   ],
   "notification_receipts": [
-    {
-      "id": "2026-12-25T17:41:20.640622+01:00:closed",
-      "subject": "Hungry Monkey is STILL not taking orders (17:41)",
-      "delivered_at": "2026-12-25T17:41:52.995572+01:00"
-    },
     {
       "id": "2026-12-25T17:43:20.640583+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (17:43)",
@@ -624,13 +619,18 @@
       "id": "2026-12-25T21:28:08.586929+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (21:28)",
       "delivered_at": "2026-12-25T21:28:42.244137+01:00"
+    },
+    {
+      "id": "2026-12-25T21:30:08.587957+01:00:closed",
+      "subject": "Hungry Monkey is STILL not taking orders (21:30)",
+      "delivered_at": "2026-12-25T21:30:41.789362+01:00"
     }
   ],
   "recovery_streak": 0,
   "last_result": "closed",
-  "last_confirmed_at": "2026-12-25T21:28:08.586929+01:00",
+  "last_confirmed_at": "2026-12-25T21:30:08.587957+01:00",
   "last_sample_check": {
-    "at": "2026-12-25T21:28:08.586929+01:00",
+    "at": "2026-12-25T21:30:08.587957+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
