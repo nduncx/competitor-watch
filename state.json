@@ -10,47 +10,10 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-25T15:43:20.632868+01:00",
+  "last_observed_at": "2026-12-25T15:45:20.633183+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
-      "status": "closed",
-      "notice": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.",
-      "notice_transcript": [
-        {
-          "step": 0,
-          "notices": [
-            {
-              "text": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.\nGOT IT",
-              "buttons": [
-                "GOT IT"
-              ],
-              "has_inputs": false
-            },
-            {
-              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
-              "buttons": [
-                "Accept all",
-                "Reject non-essential",
-                "Manage cookies",
-                ""
-              ],
-              "has_inputs": false
-            }
-          ],
-          "covered_buttons": [
-            "Reject non-essential"
-          ]
-        }
-      ],
-      "unresolved_notice": true,
-      "order_button_after_notices": false,
-      "closure_notice_only": false,
-      "stale_closure_notice": false,
-      "basket_probe": {}
-    },
-    {
-      "name": "Curry and Sushi",
       "status": "closed",
       "notice": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.",
       "notice_transcript": [
@@ -122,14 +85,46 @@
       "closure_notice_only": false,
       "stale_closure_notice": false,
       "basket_probe": {}
+    },
+    {
+      "name": "La Piedra",
+      "status": "closed",
+      "notice": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.",
+      "notice_transcript": [
+        {
+          "step": 0,
+          "notices": [
+            {
+              "text": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.\nGOT IT",
+              "buttons": [
+                "GOT IT"
+              ],
+              "has_inputs": false
+            },
+            {
+              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
+              "buttons": [
+                "Accept all",
+                "Reject non-essential",
+                "Manage cookies",
+                ""
+              ],
+              "has_inputs": false
+            }
+          ],
+          "covered_buttons": [
+            "Reject non-essential"
+          ]
+        }
+      ],
+      "unresolved_notice": true,
+      "order_button_after_notices": false,
+      "closure_notice_only": false,
+      "stale_closure_notice": false,
+      "basket_probe": {}
     }
   ],
   "notification_receipts": [
-    {
-      "id": "2026-12-22T19:50:01.604675+01:00:closed",
-      "subject": "Hungry Monkey is STILL not taking orders (19:50)",
-      "delivered_at": "2026-12-22T19:50:38.072839+01:00"
-    },
     {
       "id": "2026-12-22T19:52:01.605601+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (19:52)",
@@ -624,13 +619,18 @@
       "id": "2026-12-25T15:43:20.632868+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (15:43)",
       "delivered_at": "2026-12-25T15:43:53.301688+01:00"
+    },
+    {
+      "id": "2026-12-25T15:45:20.633183+01:00:closed",
+      "subject": "Hungry Monkey is STILL not taking orders (15:45)",
+      "delivered_at": "2026-12-25T15:45:53.310035+01:00"
     }
   ],
   "recovery_streak": 0,
   "last_result": "closed",
-  "last_confirmed_at": "2026-12-25T15:43:20.632868+01:00",
+  "last_confirmed_at": "2026-12-25T15:45:20.633183+01:00",
   "last_sample_check": {
-    "at": "2026-12-25T15:43:20.632868+01:00",
+    "at": "2026-12-25T15:45:20.633183+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
