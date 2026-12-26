@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-26T16:13:31.424471+01:00",
+  "last_observed_at": "2026-12-26T16:15:31.427110+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -157,19 +157,12 @@
     },
     {
       "name": "Costa Coffee",
-      "status": "unknown",
+      "status": "open",
       "notice": "",
       "notice_transcript": [
         {
           "step": 0,
           "notices": [
-            {
-              "text": "If you have any allergies, call our baristas before placing the order please\nOK",
-              "buttons": [
-                "OK"
-              ],
-              "has_inputs": false
-            },
             {
               "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
               "buttons": [
@@ -180,14 +173,56 @@
               ],
               "has_inputs": false
             }
-          ]
+          ],
+          "action": "Reject non-essential"
+        },
+        {
+          "step": 1,
+          "notices": []
+        },
+        {
+          "step": 0,
+          "notices": [],
+          "phase": "after_add"
         }
       ],
-      "unresolved_notice": true,
-      "order_button_after_notices": false,
+      "unresolved_notice": false,
+      "order_button_after_notices": true,
       "closure_notice_only": false,
       "stale_closure_notice": false,
-      "basket_probe": {}
+      "basket_probe": {
+        "passed": true,
+        "steps": [
+          {
+            "phase": "before_item",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\n3-4-2 Offer! Buy 2 Get 1 Free on Popdots. Stock up your favourites for \u00a32.90!\nTop Selling Items\nOffers\nFestive Drinks\nCoffee\nIced Coffee\nMatcha\nRefreshers & Fruit Coolers\nHot Chocolate\nTea & Chai Latte\nFrappe\nCold Brew\nPastries\nSweets\nCakes & Muffins\nSandwiches\nSnacks\nSoft Drinks\nMerch\nAllergens Document\nTop Selling Items\nA quick look at our top sellers chosen by you!\nLatte\nOur signature blend espresso with steamed milk for a smooth and creamy coffee.\n\u00a33.80\nFlat White\nA short but intense espresso, expertly combined with sweet textured milk for a rich and velvety coffee.\n\u00a34.05\nIced Latte\nCold milk poured over ice, finished with a shot of rich espresso on topsimple and delicious!\n\u00a33.80\nCinnamon Snail\nA soft, spiral-shaped pastry swirled with cinnamon and sugar warm, sweet, and perfect for a cozy snack anytime!\nOut of stock\nBBQ Chicken & Bacon Panini\nA warm panini packed with tender BBQ chicken and crispy bacon, grilled to perfection for a smoky, flavorful bite thats sure to satisfy.\n\u00a35.10\nOffers\n3x2 in Popdots\nBuy 2, Get 1 Free on Popdots! Stock up on your favorite Popdots with our 3-for-2 offer! When you buy any two units, youll get a third one completely FREE. No code needed just add three to your cart and the discount will be automatically applied at checkout.\n\u00a33.30\nFestive Drinks\nFestive Drinks\nCaramel Nutcracker Latte\nA latte with our Caramel Nut flavour syrup topped off with Light Whip, a Salted Caramel Sauce drizzle and finished with our festive red and green sprinkle ATTENTION: This drink cannot be made dairy free, even when made with a dairy alternative, due to other ingredients containing milk\n\u00a34.90\nCaramel Nutcracker Iced Latte\nAn Iced Latte with our Carame",
+            "notices": []
+          },
+          {
+            "phase": "item_dialog",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\n3-4-2 Offer! Buy 2 Get 1 Free on Popdots. Stock up your favourites for \u00a32.90!\nTop Selling Items\nOffers\nFestive Drinks\nCoffee\nIced Coffee\nMatcha\nRefreshers & Fruit Coolers\nHot Chocolate\nTea & Chai Latte\nFrappe\nCold Brew\nPastries\nSweets\nCakes & Muffins\nSandwiches\nSnacks\nSoft Drinks\nMerch\nAllergens Document\nTop Selling Items\nA quick look at our top sellers chosen by you!\nLatte\nOur signature blend espresso with steamed milk for a smooth and creamy coffee.\n\u00a33.80\nFlat White\nA short but intense espresso, expertly combined with sweet textured milk for a rich and velvety coffee.\n\u00a34.05\nIced Latte\nCold milk poured over ice, finished with a shot of rich espresso on topsimple and delicious!\n\u00a33.80\nCinnamon Snail\nA soft, spiral-shaped pastry swirled with cinnamon and sugar warm, sweet, and perfect for a cozy snack anytime!\nOut of stock\nBBQ Chicken & Bacon Panini\nA warm panini packed with tender BBQ chicken and crispy bacon, grilled to perfection for a smoky, flavorful bite thats sure to satisfy.\n\u00a35.10\nOffers\n3x2 in Popdots\nBuy 2, Get 1 Free on Popdots! Stock up on your favorite Popdots with our 3-for-2 offer! When you buy any two units, youll get a third one completely FREE. No code needed just add three to your cart and the discount will be automatically applied at checkout.\n\u00a33.30\nFestive Drinks\nFestive Drinks\nCaramel Nutcracker Latte\nA latte with our Caramel Nut flavour syrup topped off with Light Whip, a Salted Caramel Sauce drizzle and finished with our festive red and green sprinkle ATTENTION: This drink cannot be made dairy free, even when made with a dairy alternative, due to other ingredients containing milk\n\u00a34.90\nCaramel Nutcracker Iced Latte\nAn Iced Latte with our Carame",
+            "notices": [
+              {
+                "text": "Coca Cola Pet 50\n1\nAdd to order\n\u00a32.65",
+                "buttons": [
+                  "",
+                  "",
+                  "",
+                  "Add to order\n\u00a32.65"
+                ],
+                "has_inputs": false
+              }
+            ]
+          },
+          {
+            "phase": "basket_added",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nCoca Cola Pet 50\n\u00a32.65\n1\nSubtotal\n\u00a32.65\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a35.94\nAdd special instructions\nCheckout\n3-4-2 Offer! Buy 2 Get 1 Free on Popdots. Stock up your favourites for \u00a32.90!\nTop Selling Items\nOffers\nFestive Drinks\nCoffee\nIced Coffee\nMatcha\nRefreshers & Fruit Coolers\nHot Chocolate\nTea & Chai Latte\nFrappe\nCold Brew\nPastries\nSweets\nCakes & Muffins\nSandwiches\nSnacks\nSoft Drinks\nMerch\nAllergens Document\nTop Selling Items\nA quick look at our top sellers chosen by you!\nLatte\nOur signature blend espresso with steamed milk for a smooth and creamy coffee.\n\u00a33.80\nFlat White\nA short but intense espresso, expertly combined with sweet textured milk for a rich and velvety coffee.\n\u00a34.05\nIced Latte\nCold milk poured over ice, finished with a shot of rich espresso on topsimple and delicious!\n\u00a33.80\nCinnamon Snail\nA soft, spiral-shaped pastry swirled with cinnamon and sugar warm, sweet, and perfect for a cozy snack anytime!\nOut of stock\nBBQ Chicken & Bacon Panini\nA warm panini packed with tender BBQ chicken and crispy bacon, grilled to perfection for a smoky, flavorful bite thats sure to satisfy.\n\u00a35.10\nOffers\n3x2 in Popdots\nBuy 2, Get 1 Free on Popdots! Stock up on your favorite Popdots with our 3-for-2 offer! When you buy any two units, youll get a third one completely FREE. No code needed just add three to your cart and the discount will be automatically applied at checkout.\n\u00a33.30\nFestive Drinks\nFestive Drinks\nCaramel Nutcracker Latte\nA latte with our Caramel Nut flavour syrup topped off with Light Whip, a Salted Caramel Sauce drizzle and finished with our festive red and green sprinkle ATTENTION: This drink cannot be made dairy free, even when made with a dairy alternative",
+            "notices": []
+          }
+        ],
+        "item": "Coca Cola Pet 50",
+        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
+      }
     },
     {
       "name": "Beeyo",
@@ -255,105 +290,6 @@
           }
         ],
         "item": "Coca Cola",
-        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
-      }
-    },
-    {
-      "name": "Starbucks",
-      "status": "unknown",
-      "notice": "",
-      "notice_transcript": [
-        {
-          "step": 0,
-          "notices": [
-            {
-              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
-              "buttons": [
-                "Accept all",
-                "Reject non-essential",
-                "Manage cookies",
-                ""
-              ],
-              "has_inputs": false
-            }
-          ],
-          "covered_buttons": [
-            "Reject non-essential"
-          ]
-        }
-      ],
-      "unresolved_notice": true,
-      "order_button_after_notices": false,
-      "closure_notice_only": false,
-      "stale_closure_notice": false,
-      "basket_probe": {}
-    },
-    {
-      "name": "TopDogs Gibraltar",
-      "status": "open",
-      "notice": "",
-      "notice_transcript": [
-        {
-          "step": 0,
-          "notices": [
-            {
-              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
-              "buttons": [
-                "Accept all",
-                "Reject non-essential",
-                "Manage cookies",
-                ""
-              ],
-              "has_inputs": false
-            }
-          ],
-          "action": "Reject non-essential"
-        },
-        {
-          "step": 1,
-          "notices": []
-        },
-        {
-          "step": 0,
-          "notices": [],
-          "phase": "after_add"
-        }
-      ],
-      "unresolved_notice": false,
-      "order_button_after_notices": true,
-      "closure_notice_only": false,
-      "stale_closure_notice": false,
-      "basket_probe": {
-        "passed": true,
-        "steps": [
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTreat yourself to our Pulled Dog packed with pulled pork & crispy onions. Comes with Chips.\nBuild Your Own Jacket Potato only from \u00a37!\nTop Selling Items\nHotdogs (Halal)\nSmash Burgers\nCrispy Chicken Burgers\nCroquettes\nChips\nJacket Potatoes\nDrinks\nTop Selling Items\nA quick look at our top sellers chosen by you!\nBuild Your Own Jacket Potato\nSpud with a choice of Sweet Corn, Beetroot, Carrots, Tuna, Crab Sticks, Olives, Cheese, Jalape\u00f1os, Cooked Ham.\n\u00a37.00\nClassic Dog\nHotdog, Crispy Onions and a choice of Sauce. Served with a side of chips\n\u00a34.00\nSimple Dog\nHotdog with a choice of sauce. Served with a side of chips.\n\u00a33.50\nBacon Dog\nHotdog, Bacon Bits, Crispy Onions & Baconnaise Sauce. Served with a side of chips.\n\u00a35.50\nSerrano Ham Croquette\nChoose your size\n\u00a35.00\nHotdogs (Halal)\nAll Hotdogs are served with a side of chips.\nSimple Dog\nHotdog with a choice of sauce. Served with a side of chips.\n\u00a33.50\nClassic Dog\nHotdog, Crispy Onions and a choice of Sauce. Served with a side of chips\n\u00a34.00\nCheesy Dog\nHotdog, Cheese Sauce, Mozarella & Crispy Onions and a choice of Sauce. Served with a side of chips.\n\u00a34.50\nBacon Dog\nHotdog, Bacon Bits, Crispy Onions & Baconnaise Sauce. Served with a side of chips.\n\u00a35.50\nKebab Dog\nHotdog, Chicken Kebab, Crispy Onions and a choice of Sauce. Served with a side of chips.\n\u00a35.50\nPulled Dog\nHotdog, BBQ Pulled Pork, Crispy Onions and a choice of Sauce. Served with a side of chips.\n\u00a35.50\nMexican Dog\nHotdog, Minced Pork, Chilli Tomato Salsa, Jalape\u00f1os, Crispy Onions, Sweet Corn and a choice of Sauce. Served with a side of chips.\n\u00a36.00\nChilli Cheese Dog\nHotdog, Minced Pork, Chilli Tomato Salsa, Jalape\u00f1os, Crispy Onions, Cheddar Cheese and a choice of S",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTreat yourself to our Pulled Dog packed with pulled pork & crispy onions. Comes with Chips.\nBuild Your Own Jacket Potato only from \u00a37!\nTop Selling Items\nHotdogs (Halal)\nSmash Burgers\nCrispy Chicken Burgers\nCroquettes\nChips\nJacket Potatoes\nDrinks\nTop Selling Items\nA quick look at our top sellers chosen by you!\nBuild Your Own Jacket Potato\nSpud with a choice of Sweet Corn, Beetroot, Carrots, Tuna, Crab Sticks, Olives, Cheese, Jalape\u00f1os, Cooked Ham.\n\u00a37.00\nClassic Dog\nHotdog, Crispy Onions and a choice of Sauce. Served with a side of chips\n\u00a34.00\nSimple Dog\nHotdog with a choice of sauce. Served with a side of chips.\n\u00a33.50\nBacon Dog\nHotdog, Bacon Bits, Crispy Onions & Baconnaise Sauce. Served with a side of chips.\n\u00a35.50\nSerrano Ham Croquette\nChoose your size\n\u00a35.00\nHotdogs (Halal)\nAll Hotdogs are served with a side of chips.\nSimple Dog\nHotdog with a choice of sauce. Served with a side of chips.\n\u00a33.50\nClassic Dog\nHotdog, Crispy Onions and a choice of Sauce. Served with a side of chips\n\u00a34.00\nCheesy Dog\nHotdog, Cheese Sauce, Mozarella & Crispy Onions and a choice of Sauce. Served with a side of chips.\n\u00a34.50\nBacon Dog\nHotdog, Bacon Bits, Crispy Onions & Baconnaise Sauce. Served with a side of chips.\n\u00a35.50\nKebab Dog\nHotdog, Chicken Kebab, Crispy Onions and a choice of Sauce. Served with a side of chips.\n\u00a35.50\nPulled Dog\nHotdog, BBQ Pulled Pork, Crispy Onions and a choice of Sauce. Served with a side of chips.\n\u00a35.50\nMexican Dog\nHotdog, Minced Pork, Chilli Tomato Salsa, Jalape\u00f1os, Crispy Onions, Sweet Corn and a choice of Sauce. Served with a side of chips.\n\u00a36.00\nChilli Cheese Dog\nHotdog, Minced Pork, Chilli Tomato Salsa, Jalape\u00f1os, Crispy Onions, Cheddar Cheese and a choice of S",
-            "notices": [
-              {
-                "text": "Coke\n1\nAdd to order\n\u00a31.00",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a31.00"
-                ],
-                "has_inputs": false
-              }
-            ]
-          },
-          {
-            "phase": "basket_added",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nCoke\n\u00a31.00\n1\nSubtotal\n\u00a31.00\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a34.29\nAdd special instructions\nCheckout\nTreat yourself to our Pulled Dog packed with pulled pork & crispy onions. Comes with Chips.\nBuild Your Own Jacket Potato only from \u00a37!\nTop Selling Items\nHotdogs (Halal)\nSmash Burgers\nCrispy Chicken Burgers\nCroquettes\nChips\nJacket Potatoes\nDrinks\nTop Selling Items\nA quick look at our top sellers chosen by you!\nBuild Your Own Jacket Potato\nSpud with a choice of Sweet Corn, Beetroot, Carrots, Tuna, Crab Sticks, Olives, Cheese, Jalape\u00f1os, Cooked Ham.\n\u00a37.00\nClassic Dog\nHotdog, Crispy Onions and a choice of Sauce. Served with a side of chips\n\u00a34.00\nSimple Dog\nHotdog with a choice of sauce. Served with a side of chips.\n\u00a33.50\nBacon Dog\nHotdog, Bacon Bits, Crispy Onions & Baconnaise Sauce. Served with a side of chips.\n\u00a35.50\nSerrano Ham Croquette\nChoose your size\n\u00a35.00\nHotdogs (Halal)\nAll Hotdogs are served with a side of chips.\nSimple Dog\nHotdog with a choice of sauce. Served with a side of chips.\n\u00a33.50\nClassic Dog\nHotdog, Crispy Onions and a choice of Sauce. Served with a side of chips\n\u00a34.00\nCheesy Dog\nHotdog, Cheese Sauce, Mozarella & Crispy Onions and a choice of Sauce. Served with a side of chips.\n\u00a34.50\nBacon Dog\nHotdog, Bacon Bits, Crispy Onions & Baconnaise Sauce. Served with a side of chips.\n\u00a35.50\nKebab Dog\nHotdog, Chicken Kebab, Crispy Onions and a choice of Sauce. Served with a side of chips.\n\u00a35.50\nPulled Dog\nHotdog, BBQ Pulled Pork, Crispy Onions and a choice of Sauce. Served with a side of chips.\n\u00a35.50\nMexican Dog\nHotdog, Minced Pork, Chilli Tomato Salsa, Jalape\u00f1os, Crispy Onions, Sweet Corn and a choice of Sauce. Served with a side of chips.\n\u00a36.00\nChilli Cheese Dog\nHotd",
-            "notices": []
-          }
-        ],
-        "item": "Coke",
         "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
       }
     }
@@ -862,9 +798,9 @@
   ],
   "recovery_streak": 0,
   "last_result": "open",
-  "last_confirmed_at": "2026-12-26T16:13:31.424471+01:00",
+  "last_confirmed_at": "2026-12-26T16:15:31.427110+01:00",
   "last_sample_check": {
-    "at": "2026-12-26T16:13:31.424471+01:00",
+    "at": "2026-12-26T16:15:31.427110+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
