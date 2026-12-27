@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-27T22:49:10.508816+01:00",
+  "last_observed_at": "2026-12-27T22:51:10.508660+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -156,75 +156,6 @@
       }
     },
     {
-      "name": "Smash & Stack",
-      "status": "open",
-      "notice": "",
-      "notice_transcript": [
-        {
-          "step": 0,
-          "notices": [
-            {
-              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
-              "buttons": [
-                "Accept all",
-                "Reject non-essential",
-                "Manage cookies",
-                ""
-              ],
-              "has_inputs": false
-            }
-          ],
-          "action": "Reject non-essential"
-        },
-        {
-          "step": 1,
-          "notices": []
-        },
-        {
-          "step": 0,
-          "notices": [],
-          "phase": "after_add"
-        }
-      ],
-      "unresolved_notice": false,
-      "order_button_after_notices": true,
-      "closure_notice_only": false,
-      "stale_closure_notice": false,
-      "basket_probe": {
-        "passed": true,
-        "steps": [
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nChristmas flavours, smashed into one irresistible burger! Christmas Smash Burger for \u00a314.95!\nEnjoy our new Starters! Corn dog, Pork Belly Chunks & more for \u00a39.95!\n**New Christmas Smash Burger**\nTop Selling Items\nStarters\nSmash Burgers\nChicken Burgers\nVegan & Vegetarian\nKids Menu\nSauces\nDesserts\nShakes\nDrinks\n**New Christmas Smash Burger**\nLimited Edition Christmas Smash Burger\nPrime smashed beef patty, sausage, sage & onion stuffing patty, melted cheese, crispy bacon and cranberry sauce, finished with a pig in a blanket, served with fries\n\u00a314.95\nTop Selling Items\nA quick look at our top sellers chosen by you!\nClassic Cheese & Bacon Burger\nTopped with melted American cheddar, crispy bacon, fresh lettuce, pickles, mayo, and ketchup.\n\u00a313.95\nCheeseburger & Fries\n\u00a37.50\nStack House Burger\nTriple-stacked with melted American cheddar, crispy bacon, crunchy onion rings, and signature Smash sauce.\n\u00a317.50\nNEW! Corn Dogs (4 pcs)\nFour golden-fried corn dogs with a crispy cornmeal coating, topped with ketchup, mustard sauce, and crispy onions.\n\u00a39.95\nNEW! Pork Belly Chunks\nCrispy pork belly chunks, slow-cooked for maximum flavour and served with BBQ sauce and sriracha dip.\n\u00a39.95\nStarters\nNEW! Mini Duck Spring Rolls\nServed With Hoin Sin Sauce\n\u00a39.95\nNEW! Mac & Cheese Balls\nServed With Garlic Mayo\n\u00a39.95\nNEW! Corn Dogs (4 pcs)\nFour golden-fried corn dogs with a crispy cornmeal coating, topped with ketchup, mustard sauce, and crispy onions.\n\u00a39.95\nNEW! Pork Belly Chunks\nCrispy pork belly chunks, slow-cooked for maximum flavour and served with BBQ sauce and sriracha dip.\n\u00a39.95\nBBQ American Buffalo Wings\nSmokey BBQ\n\u00a38.95\nHot & Spicy American Buffalo Wings\nHot & Spicy\n\u00a38.95\nAmerican Chicke",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nChristmas flavours, smashed into one irresistible burger! Christmas Smash Burger for \u00a314.95!\nEnjoy our new Starters! Corn dog, Pork Belly Chunks & more for \u00a39.95!\n**New Christmas Smash Burger**\nTop Selling Items\nStarters\nSmash Burgers\nChicken Burgers\nVegan & Vegetarian\nKids Menu\nSauces\nDesserts\nShakes\nDrinks\n**New Christmas Smash Burger**\nLimited Edition Christmas Smash Burger\nPrime smashed beef patty, sausage, sage & onion stuffing patty, melted cheese, crispy bacon and cranberry sauce, finished with a pig in a blanket, served with fries\n\u00a314.95\nTop Selling Items\nA quick look at our top sellers chosen by you!\nClassic Cheese & Bacon Burger\nTopped with melted American cheddar, crispy bacon, fresh lettuce, pickles, mayo, and ketchup.\n\u00a313.95\nCheeseburger & Fries\n\u00a37.50\nStack House Burger\nTriple-stacked with melted American cheddar, crispy bacon, crunchy onion rings, and signature Smash sauce.\n\u00a317.50\nNEW! Corn Dogs (4 pcs)\nFour golden-fried corn dogs with a crispy cornmeal coating, topped with ketchup, mustard sauce, and crispy onions.\n\u00a39.95\nNEW! Pork Belly Chunks\nCrispy pork belly chunks, slow-cooked for maximum flavour and served with BBQ sauce and sriracha dip.\n\u00a39.95\nStarters\nNEW! Mini Duck Spring Rolls\nServed With Hoin Sin Sauce\n\u00a39.95\nNEW! Mac & Cheese Balls\nServed With Garlic Mayo\n\u00a39.95\nNEW! Corn Dogs (4 pcs)\nFour golden-fried corn dogs with a crispy cornmeal coating, topped with ketchup, mustard sauce, and crispy onions.\n\u00a39.95\nNEW! Pork Belly Chunks\nCrispy pork belly chunks, slow-cooked for maximum flavour and served with BBQ sauce and sriracha dip.\n\u00a39.95\nBBQ American Buffalo Wings\nSmokey BBQ\n\u00a38.95\nHot & Spicy American Buffalo Wings\nHot & Spicy\n\u00a38.95\nAmerican Chicke",
-            "notices": [
-              {
-                "text": "Coke Can\n1\nAdd to order\n\u00a32.50",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a32.50"
-                ],
-                "has_inputs": false
-              }
-            ]
-          },
-          {
-            "phase": "basket_added",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nCoke Can\n\u00a32.50\n1\nSubtotal\n\u00a32.50\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a35.79\nAdd special instructions\nCheckout\nChristmas flavours, smashed into one irresistible burger! Christmas Smash Burger for \u00a314.95!\nEnjoy our new Starters! Corn dog, Pork Belly Chunks & more for \u00a39.95!\n**New Christmas Smash Burger**\nTop Selling Items\nStarters\nSmash Burgers\nChicken Burgers\nVegan & Vegetarian\nKids Menu\nSauces\nDesserts\nShakes\nDrinks\n**New Christmas Smash Burger**\nLimited Edition Christmas Smash Burger\nPrime smashed beef patty, sausage, sage & onion stuffing patty, melted cheese, crispy bacon and cranberry sauce, finished with a pig in a blanket, served with fries\n\u00a314.95\nTop Selling Items\nA quick look at our top sellers chosen by you!\nClassic Cheese & Bacon Burger\nTopped with melted American cheddar, crispy bacon, fresh lettuce, pickles, mayo, and ketchup.\n\u00a313.95\nCheeseburger & Fries\n\u00a37.50\nStack House Burger\nTriple-stacked with melted American cheddar, crispy bacon, crunchy onion rings, and signature Smash sauce.\n\u00a317.50\nNEW! Corn Dogs (4 pcs)\nFour golden-fried corn dogs with a crispy cornmeal coating, topped with ketchup, mustard sauce, and crispy onions.\n\u00a39.95\nNEW! Pork Belly Chunks\nCrispy pork belly chunks, slow-cooked for maximum flavour and served with BBQ sauce and sriracha dip.\n\u00a39.95\nStarters\nNEW! Mini Duck Spring Rolls\nServed With Hoin Sin Sauce\n\u00a39.95\nNEW! Mac & Cheese Balls\nServed With Garlic Mayo\n\u00a39.95\nNEW! Corn Dogs (4 pcs)\nFour golden-fried corn dogs with a crispy cornmeal coating, topped with ketchup, mustard sauce, and crispy onions.\n\u00a39.95\nNEW! Pork Belly Chunks\nCrispy pork belly chunks, slow-cooked for maximum flavour and served with BBQ sauce and sriracha dip.\n\u00a39.95\nBBQ American",
-            "notices": []
-          }
-        ],
-        "item": "Coke Can",
-        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
-      }
-    },
-    {
       "name": "Chinese Kitchen",
       "status": "open",
       "notice": "",
@@ -290,6 +221,75 @@
           }
         ],
         "item": "Coke",
+        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
+      }
+    },
+    {
+      "name": "Gills Indian & Italian Restaurant",
+      "status": "open",
+      "notice": "",
+      "notice_transcript": [
+        {
+          "step": 0,
+          "notices": [
+            {
+              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
+              "buttons": [
+                "Accept all",
+                "Reject non-essential",
+                "Manage cookies",
+                ""
+              ],
+              "has_inputs": false
+            }
+          ],
+          "action": "Reject non-essential"
+        },
+        {
+          "step": 1,
+          "notices": []
+        },
+        {
+          "step": 0,
+          "notices": [],
+          "phase": "after_add"
+        }
+      ],
+      "unresolved_notice": false,
+      "order_button_after_notices": true,
+      "closure_notice_only": false,
+      "stale_closure_notice": false,
+      "basket_probe": {
+        "passed": true,
+        "steps": [
+          {
+            "phase": "before_item",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nMake your Own Pasta Dish only from \u00a312.95! Pair it with one of our delicious sauces!\nEnjoy our Asian Fusion specialities from \u00a316.95!\nTop Selling Items\nSTARTERS\nSALADS\nHOMEMADE BURGERS\nPIZZA\nMAKE YOUR OWN PASTA DISH\nGILLS SPECIAL PASTA\nFISH\nGILL'S GRILL\nNOODLES\nASIAN FUISON\nINDIAN STARTERS\nINDIAN MAINS\nTANDOORI SPECIALS\nINDIAN SPECIALS\nVEGETARIAN DISHES\nKIDS MENU\nNAANS\nRICE\nSIDES\nSoft Drinks\nBeer Bottles / Cans\nCiders\nWhite Wine\nRose Wine\nRed Wine\nBubbles / Champagne\nTop Selling Items\nA quick look at our top sellers chosen by you!\nKORMA\nA very mild, creamy & coconut based dish.\n\u00a311.95\nTIKKA MASALA\nA very famous smooth and creamy dish.\n\u00a311.95\nBUTTER CHICKEN\nChicken tikka cooked in butter, cream and tomato sauce.\n\u00a311.95\nCHICKEN CHEESE TIKKA\nServed with caramelized onion.\n\u00a311.95\nTANDOORI MIXED GRILL\nServed with caramelized onion. Chicken tikka, Chicken leg, seekh kebab, lamb chop & king prawn\n\u00a329.95\nSTARTERS\nSOUP OF THE DAY\nServed with bread\n\u00a34.95\nGARLIC BREAD\n\u00a33.95\nCHEESY GARLIC BREAD\n\u00a34.50\nPROVOLONE GRILLED CHEESE\nServed with warm crusty bread\n\u00a38.95\nNACHOS\nServed with guacamole & sour cream\n\u00a38.95\nHOMEMADE HUMMUS\nServed with pitta bread\n\u00a37.95\nGAMBAS PIL PIL\nServed with bread roll\n\u00a311.95\nKING PRAWN SPINACH GRATIN\n\u00a311.95\nJUMBO CHICKEN WINGS\nToasted in spicy, mango curry or BBQ sauce, served with garlic mayo\n\u00a39.95\nSALT & PEPPER CHICKEN\nChopped Capsicums and onion cooked in Thai sauce\n\u00a39.95\nSALT & PEPPER BEEF\nChopped Capsicums and onion cooked in Thai sauce\n\u00a311.95\nSALT & PEPPER RIBS\nChopped Capsicums and onion cooked in Thai sauce\n\u00a311.95\nSALT & PEPPER KING PRAWN\nChopped Capsicums and onion cooked in Thai sauce\n\u00a311.95\nSALT & PEPPER CALAMARI\nChopped Capsicums and onion cook",
+            "notices": []
+          },
+          {
+            "phase": "item_dialog",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nMake your Own Pasta Dish only from \u00a312.95! Pair it with one of our delicious sauces!\nEnjoy our Asian Fusion specialities from \u00a316.95!\nTop Selling Items\nSTARTERS\nSALADS\nHOMEMADE BURGERS\nPIZZA\nMAKE YOUR OWN PASTA DISH\nGILLS SPECIAL PASTA\nFISH\nGILL'S GRILL\nNOODLES\nASIAN FUISON\nINDIAN STARTERS\nINDIAN MAINS\nTANDOORI SPECIALS\nINDIAN SPECIALS\nVEGETARIAN DISHES\nKIDS MENU\nNAANS\nRICE\nSIDES\nSoft Drinks\nBeer Bottles / Cans\nCiders\nWhite Wine\nRose Wine\nRed Wine\nBubbles / Champagne\nTop Selling Items\nA quick look at our top sellers chosen by you!\nKORMA\nA very mild, creamy & coconut based dish.\n\u00a311.95\nTIKKA MASALA\nA very famous smooth and creamy dish.\n\u00a311.95\nBUTTER CHICKEN\nChicken tikka cooked in butter, cream and tomato sauce.\n\u00a311.95\nCHICKEN CHEESE TIKKA\nServed with caramelized onion.\n\u00a311.95\nTANDOORI MIXED GRILL\nServed with caramelized onion. Chicken tikka, Chicken leg, seekh kebab, lamb chop & king prawn\n\u00a329.95\nSTARTERS\nSOUP OF THE DAY\nServed with bread\n\u00a34.95\nGARLIC BREAD\n\u00a33.95\nCHEESY GARLIC BREAD\n\u00a34.50\nPROVOLONE GRILLED CHEESE\nServed with warm crusty bread\n\u00a38.95\nNACHOS\nServed with guacamole & sour cream\n\u00a38.95\nHOMEMADE HUMMUS\nServed with pitta bread\n\u00a37.95\nGAMBAS PIL PIL\nServed with bread roll\n\u00a311.95\nKING PRAWN SPINACH GRATIN\n\u00a311.95\nJUMBO CHICKEN WINGS\nToasted in spicy, mango curry or BBQ sauce, served with garlic mayo\n\u00a39.95\nSALT & PEPPER CHICKEN\nChopped Capsicums and onion cooked in Thai sauce\n\u00a39.95\nSALT & PEPPER BEEF\nChopped Capsicums and onion cooked in Thai sauce\n\u00a311.95\nSALT & PEPPER RIBS\nChopped Capsicums and onion cooked in Thai sauce\n\u00a311.95\nSALT & PEPPER KING PRAWN\nChopped Capsicums and onion cooked in Thai sauce\n\u00a311.95\nSALT & PEPPER CALAMARI\nChopped Capsicums and onion cook",
+            "notices": [
+              {
+                "text": "Pepsi\n1\nAdd to order\n\u00a32.25",
+                "buttons": [
+                  "",
+                  "",
+                  "",
+                  "Add to order\n\u00a32.25"
+                ],
+                "has_inputs": false
+              }
+            ]
+          },
+          {
+            "phase": "basket_added",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nPepsi\n\u00a32.25\n1\nSubtotal\n\u00a32.25\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a35.54\nAdd special instructions\nCheckout\nMake your Own Pasta Dish only from \u00a312.95! Pair it with one of our delicious sauces!\nEnjoy our Asian Fusion specialities from \u00a316.95!\nTop Selling Items\nSTARTERS\nSALADS\nHOMEMADE BURGERS\nPIZZA\nMAKE YOUR OWN PASTA DISH\nGILLS SPECIAL PASTA\nFISH\nGILL'S GRILL\nNOODLES\nASIAN FUISON\nINDIAN STARTERS\nINDIAN MAINS\nTANDOORI SPECIALS\nINDIAN SPECIALS\nVEGETARIAN DISHES\nKIDS MENU\nNAANS\nRICE\nSIDES\nSoft Drinks\nBeer Bottles / Cans\nCiders\nWhite Wine\nRose Wine\nRed Wine\nBubbles / Champagne\nTop Selling Items\nA quick look at our top sellers chosen by you!\nKORMA\nA very mild, creamy & coconut based dish.\n\u00a311.95\nTIKKA MASALA\nA very famous smooth and creamy dish.\n\u00a311.95\nBUTTER CHICKEN\nChicken tikka cooked in butter, cream and tomato sauce.\n\u00a311.95\nCHICKEN CHEESE TIKKA\nServed with caramelized onion.\n\u00a311.95\nTANDOORI MIXED GRILL\nServed with caramelized onion. Chicken tikka, Chicken leg, seekh kebab, lamb chop & king prawn\n\u00a329.95\nSTARTERS\nSOUP OF THE DAY\nServed with bread\n\u00a34.95\nGARLIC BREAD\n\u00a33.95\nCHEESY GARLIC BREAD\n\u00a34.50\nPROVOLONE GRILLED CHEESE\nServed with warm crusty bread\n\u00a38.95\nNACHOS\nServed with guacamole & sour cream\n\u00a38.95\nHOMEMADE HUMMUS\nServed with pitta bread\n\u00a37.95\nGAMBAS PIL PIL\nServed with bread roll\n\u00a311.95\nKING PRAWN SPINACH GRATIN\n\u00a311.95\nJUMBO CHICKEN WINGS\nToasted in spicy, mango curry or BBQ sauce, served with garlic mayo\n\u00a39.95\nSALT & PEPPER CHICKEN\nChopped Capsicums and onion cooked in Thai sauce\n\u00a39.95\nSALT & PEPPER BEEF\nChopped Capsicums and onion cooked in Thai sauce\n\u00a311.95\nSALT & PEPPER RIBS\nChopped Capsicums and onion cooked in Thai sauce\n\u00a311.95\nSALT & PEPPER KING PRAWN\nChopped Capsic",
+            "notices": []
+          }
+        ],
+        "item": "Pepsi",
         "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
       }
     }
@@ -798,9 +798,9 @@
   ],
   "recovery_streak": 0,
   "last_result": "open",
-  "last_confirmed_at": "2026-12-27T22:49:10.508816+01:00",
+  "last_confirmed_at": "2026-12-27T22:51:10.508660+01:00",
   "last_sample_check": {
-    "at": "2026-12-27T22:49:10.508816+01:00",
+    "at": "2026-12-27T22:51:10.508660+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
