@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-27T14:50:14.517435+01:00",
+  "last_observed_at": "2026-12-27T14:52:14.516281+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -798,9 +798,9 @@
   ],
   "recovery_streak": 0,
   "last_result": "open",
-  "last_confirmed_at": "2026-12-27T14:50:14.517435+01:00",
+  "last_confirmed_at": "2026-12-27T14:52:14.516281+01:00",
   "last_sample_check": {
-    "at": "2026-12-27T14:50:14.517435+01:00",
+    "at": "2026-12-27T14:52:14.516281+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
