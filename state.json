@@ -1,8 +1,8 @@
 {
-  "status": "closed",
-  "since": "2026-12-28T20:35:12.009312+01:00",
-  "alerted": true,
-  "notice": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.",
+  "status": "open",
+  "since": "2026-12-28T20:53:12.010580+01:00",
+  "alerted": false,
+  "notice": "",
   "last_checked_date": "2026-12-28",
   "applied_recoveries": [
     "2026-09-25-missed-closure-reopening",
@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-28T20:51:12.008477+01:00",
+  "last_observed_at": "2026-12-28T20:53:12.010580+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -295,11 +295,6 @@
     }
   ],
   "notification_receipts": [
-    {
-      "id": "2026-12-25T21:18:08.586461+01:00:closed",
-      "subject": "Hungry Monkey is STILL not taking orders (21:18)",
-      "delivered_at": "2026-12-25T21:18:42.157662+01:00"
-    },
     {
       "id": "2026-12-25T21:20:08.586249+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (21:20)",
@@ -794,21 +789,22 @@
       "id": "2026-12-28T20:51:12.008477+01:00:closed",
       "subject": "Hungry Monkey: 20:51 check unconfirmed - last confirmed not taking orders at 20:49",
       "delivered_at": "2026-12-28T20:52:03.714671+01:00"
+    },
+    {
+      "id": "2026-12-28T20:53:12.010580+01:00:open",
+      "subject": "Hungry Monkey is taking orders again (20:53) - basket test passed",
+      "delivered_at": "2026-12-28T20:54:02.256920+01:00"
     }
   ],
-  "recovery_streak": 1,
+  "recovery_streak": 0,
   "last_result": "open",
-  "last_confirmed_at": "2026-12-28T20:49:12.008123+01:00",
+  "last_confirmed_at": "2026-12-28T20:53:12.010580+01:00",
   "last_sample_check": {
-    "at": "2026-12-28T20:51:12.008477+01:00",
+    "at": "2026-12-28T20:53:12.010580+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
   "ops_notification_receipts": [
-    {
-      "id": "2026-12-07T18:42:59.684950+01:00:open",
-      "delivered_at": "2026-12-07T18:44:06.555071+01:00"
-    },
     {
       "id": "2026-12-07T19:34:59.686278+01:00:closed",
       "delivered_at": "2026-12-07T19:35:36.274326+01:00"
@@ -1204,7 +1200,10 @@
     {
       "id": "2026-12-28T20:35:12.009312+01:00:closed",
       "delivered_at": "2026-12-28T20:35:47.332581+01:00"
+    },
+    {
+      "id": "2026-12-28T20:53:12.010580+01:00:open",
+      "delivered_at": "2026-12-28T20:54:02.399119+01:00"
     }
-  ],
-  "recovery_candidate_at": "2026-12-28T20:51:12.008477+01:00"
+  ]
 }
