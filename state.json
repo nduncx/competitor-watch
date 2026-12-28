@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-28T20:15:12.011150+01:00",
+  "last_observed_at": "2026-12-28T20:17:12.005493+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -226,6 +226,81 @@
     },
     {
       "name": "Boss Kitchen",
+      "status": "unknown",
+      "notice": "",
+      "notice_transcript": [
+        {
+          "step": 0,
+          "notices": [
+            {
+              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
+              "buttons": [
+                "Accept all",
+                "Reject non-essential",
+                "Manage cookies",
+                ""
+              ],
+              "has_inputs": false
+            }
+          ],
+          "action": "Reject non-essential"
+        },
+        {
+          "step": 1,
+          "notices": []
+        },
+        {
+          "step": 0,
+          "notices": [
+            {
+              "text": "Coke 330ml\n1\nAdd to order\n\u00a32.35",
+              "buttons": [
+                "",
+                "",
+                "",
+                "Add to order\n\u00a32.35"
+              ],
+              "has_inputs": false
+            }
+          ],
+          "phase": "after_add"
+        }
+      ],
+      "unresolved_notice": false,
+      "order_button_after_notices": true,
+      "closure_notice_only": false,
+      "stale_closure_notice": false,
+      "basket_probe": {
+        "passed": false,
+        "steps": [
+          {
+            "phase": "before_item",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nExperience a boxed selection of Salt 'n' Pepper dishes with our Mixed Sharing Boxes from \u00a320!\nTreat yourself to our incredible BBQ Pulled Pork Burger, comes with homemade chips only from \u00a313.95!\nSpice up your day with our Salt n Pepper Spice Bags from just \u00a35.95! Packed with crispy bites!\nTop Selling Items\nNEW! Salt 'n' Pepper Spice Bags\nOur Classic Salt 'n' Pepper Dishes\nSalt 'n' Pepper Wrap & Burger Bun\nButties\nStarters\nMains\nSandwiches, Wraps & Baguettes\nBeef Burgers\nChicken Burgers\nPulled Pork & Lamb Burgers\nFish & Vegan Burgers\nBuild Your Own BOSS Burger\nSides\nKids Meals\nSoft Drinks\nBeers & Ciders\nWines\nSunday Roast\nTop Selling Items\nA quick look at our top sellers chosen by you!\nClassic Boss Cheeseburger\nHomemade beef patty, melted cheddar cheese, lettuce, tomato, red onion and gherkin. Comes with homemade chips.\n\u00a313.95\nDevils Tower Burger\nHomemade beef patty, lettuce, tomato, red onion, jalape\u00f1os, melted cheddar cheese and our own spicy BBQ sauce. Comes with homemade chips.\n\u00a313.95\nHot\nThe Hen House Crispy Battered Chicken Burger\nHomemade chicken patty, lettuce, tomato, red onion, melted cheddar cheese, and sweet chilli sauce. Comes with homemade chips.\n\u00a313.95\nNew! Salt n Pepper Crunchy Punchy Prawns\nChoose from Starter and Main Dish size\n\u00a39.95\nSmoky BBQ Rack of Ribs\nTender, slow-cooked honey glazed ribs in a rich smoky BBQ sauce. Served with chips\n\u00a313.95\nNEW! Salt 'n' Pepper Spice Bags\nSalt n Pepper Chicken Spice Bag\nStir-fried chicken strips and chips with a fragrant mix of chilli, peppers, onions, and our signature salt n pepper seasoning. Served with side of our chip shop curry sauce.\n\u00a38.95\nSalt n Pepper Chicken Sharing Spice Bag\nStir-fried chicken strips ",
+            "notices": []
+          },
+          {
+            "phase": "item_dialog",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nExperience a boxed selection of Salt 'n' Pepper dishes with our Mixed Sharing Boxes from \u00a320!\nTreat yourself to our incredible BBQ Pulled Pork Burger, comes with homemade chips only from \u00a313.95!\nSpice up your day with our Salt n Pepper Spice Bags from just \u00a35.95! Packed with crispy bites!\nTop Selling Items\nNEW! Salt 'n' Pepper Spice Bags\nOur Classic Salt 'n' Pepper Dishes\nSalt 'n' Pepper Wrap & Burger Bun\nButties\nStarters\nMains\nSandwiches, Wraps & Baguettes\nBeef Burgers\nChicken Burgers\nPulled Pork & Lamb Burgers\nFish & Vegan Burgers\nBuild Your Own BOSS Burger\nSides\nKids Meals\nSoft Drinks\nBeers & Ciders\nWines\nSunday Roast\nTop Selling Items\nA quick look at our top sellers chosen by you!\nClassic Boss Cheeseburger\nHomemade beef patty, melted cheddar cheese, lettuce, tomato, red onion and gherkin. Comes with homemade chips.\n\u00a313.95\nDevils Tower Burger\nHomemade beef patty, lettuce, tomato, red onion, jalape\u00f1os, melted cheddar cheese and our own spicy BBQ sauce. Comes with homemade chips.\n\u00a313.95\nHot\nThe Hen House Crispy Battered Chicken Burger\nHomemade chicken patty, lettuce, tomato, red onion, melted cheddar cheese, and sweet chilli sauce. Comes with homemade chips.\n\u00a313.95\nNew! Salt n Pepper Crunchy Punchy Prawns\nChoose from Starter and Main Dish size\n\u00a39.95\nSmoky BBQ Rack of Ribs\nTender, slow-cooked honey glazed ribs in a rich smoky BBQ sauce. Served with chips\n\u00a313.95\nNEW! Salt 'n' Pepper Spice Bags\nSalt n Pepper Chicken Spice Bag\nStir-fried chicken strips and chips with a fragrant mix of chilli, peppers, onions, and our signature salt n pepper seasoning. Served with side of our chip shop curry sauce.\n\u00a38.95\nSalt n Pepper Chicken Sharing Spice Bag\nStir-fried chicken strips ",
+            "notices": [
+              {
+                "text": "Coke 330ml\n1\nAdd to order\n\u00a32.35",
+                "buttons": [
+                  "",
+                  "",
+                  "",
+                  "Add to order\n\u00a32.35"
+                ],
+                "has_inputs": false
+              }
+            ]
+          }
+        ],
+        "item": "Coke 330ml",
+        "reason": "notices or ordering unavailable after adding"
+      }
+    },
+    {
+      "name": "Pizza Express",
       "status": "open",
       "notice": "",
       "notice_transcript": [
@@ -264,20 +339,46 @@
         "steps": [
           {
             "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nExperience a boxed selection of Salt 'n' Pepper dishes with our Mixed Sharing Boxes from \u00a320!\nTreat yourself to our incredible BBQ Pulled Pork Burger, comes with homemade chips only from \u00a313.95!\nSpice up your day with our Salt n Pepper Spice Bags from just \u00a35.95! Packed with crispy bites!\nTop Selling Items\nNEW! Salt 'n' Pepper Spice Bags\nOur Classic Salt 'n' Pepper Dishes\nSalt 'n' Pepper Wrap & Burger Bun\nButties\nStarters\nMains\nSandwiches, Wraps & Baguettes\nBeef Burgers\nChicken Burgers\nPulled Pork & Lamb Burgers\nFish & Vegan Burgers\nBuild Your Own BOSS Burger\nSides\nKids Meals\nSoft Drinks\nBeers & Ciders\nWines\nSunday Roast\nTop Selling Items\nA quick look at our top sellers chosen by you!\nClassic Boss Cheeseburger\nHomemade beef patty, melted cheddar cheese, lettuce, tomato, red onion and gherkin. Comes with homemade chips.\n\u00a313.95\nDevils Tower Burger\nHomemade beef patty, lettuce, tomato, red onion, jalape\u00f1os, melted cheddar cheese and our own spicy BBQ sauce. Comes with homemade chips.\n\u00a313.95\nHot\nThe Hen House Crispy Battered Chicken Burger\nHomemade chicken patty, lettuce, tomato, red onion, melted cheddar cheese, and sweet chilli sauce. Comes with homemade chips.\n\u00a313.95\nNew! Salt n Pepper Crunchy Punchy Prawns\nChoose from Starter and Main Dish size\n\u00a39.95\nSmoky BBQ Rack of Ribs\nTender, slow-cooked honey glazed ribs in a rich smoky BBQ sauce. Served with chips\n\u00a313.95\nNEW! Salt 'n' Pepper Spice Bags\nSalt n Pepper Chicken Spice Bag\nStir-fried chicken strips and chips with a fragrant mix of chilli, peppers, onions, and our signature salt n pepper seasoning. Served with side of our chip shop curry sauce.\n\u00a38.95\nSalt n Pepper Chicken Sharing Spice Bag\nStir-fried chicken strips ",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nCraving something tasty? Grab our famous Dough Balls like hot honey or 'nduja for \u00a37.50!\nLegendary & loaded with flavour - Leggera Pizzas with the iconic salad-filled centre from \u00a314.45!\nTop Selling Items\nStarters & Sides\nDough Balls\nClassic Pizzas\n13 inch Large Classic Pizzas\nRomana Pizzas\nCalzone & Calabrese Pizza\nLeggera Pizzas\nSalads\nPastas\nKids Piccolo menu\nDips\nDesserts\nSoft Drinks\nBeer & Cider\nRed Wines\nWhite Wines\nRose Wines\nProsecco & Champagne\nTop Selling Items\nA quick look at our top sellers chosen by you!\nMargherita Classic\nMozzarella, Tomato. The hero here is our passata. Its been lovingly made using 100% Italian tomatoes by the Greci family in Parma since 1987. Truly the taste of PizzaExpress\n\u00a311.45\nVegetarian\nDough Balls 'Pizza Express' (v)\nWith our famous garlic butter. Freshly made daily using creamy butter and whole crushed garlic\n\u00a35.95\nVegetarian\nAmerican Classic\nOn the menu since day one with the finest pepperoni, mozzarella and tomato\n\u00a313.45\nCrispy Chicken Buddha Bowl\nMixed grains, roasted and baby tomatoes, spinach, rocket with balsamic dressing and spiced toasted seeds with warm breaded chicken breast\n\u00a313.95\nStarters & Sides\nMarinated Green Olives\n\u00a32.95\nGluten FreeVeganVegetarian\nGordal premium Green Olives\n\u00a33.95\nGluten FreeVeganVegetarian\nSundried Tomatoes\nMarinated in sunflower oil and herbs, packed with flavour\n\u00a33.95\nGluten FreeVeganVegetarian\nNew! Meatballs Al Forno\nBeef meatballs baked in a spiced bolognese sauce, chilli flakes & parsley served with dough sticks\n\u00a38.25\nGarlic Mushrooms (v) ask for (Ve)\nSucculent mushrooms, baked with herbs and plenty of garlic, topped with parsley and fresh goats cheese, drizzled with sweet balsamic syrup.",
             "notices": []
           },
           {
             "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nExperience a boxed selection of Salt 'n' Pepper dishes with our Mixed Sharing Boxes from \u00a320!\nTreat yourself to our incredible BBQ Pulled Pork Burger, comes with homemade chips only from \u00a313.95!\nSpice up your day with our Salt n Pepper Spice Bags from just \u00a35.95! Packed with crispy bites!\nTop Selling Items\nNEW! Salt 'n' Pepper Spice Bags\nOur Classic Salt 'n' Pepper Dishes\nSalt 'n' Pepper Wrap & Burger Bun\nButties\nStarters\nMains\nSandwiches, Wraps & Baguettes\nBeef Burgers\nChicken Burgers\nPulled Pork & Lamb Burgers\nFish & Vegan Burgers\nBuild Your Own BOSS Burger\nSides\nKids Meals\nSoft Drinks\nBeers & Ciders\nWines\nSunday Roast\nTop Selling Items\nA quick look at our top sellers chosen by you!\nClassic Boss Cheeseburger\nHomemade beef patty, melted cheddar cheese, lettuce, tomato, red onion and gherkin. Comes with homemade chips.\n\u00a313.95\nDevils Tower Burger\nHomemade beef patty, lettuce, tomato, red onion, jalape\u00f1os, melted cheddar cheese and our own spicy BBQ sauce. Comes with homemade chips.\n\u00a313.95\nHot\nThe Hen House Crispy Battered Chicken Burger\nHomemade chicken patty, lettuce, tomato, red onion, melted cheddar cheese, and sweet chilli sauce. Comes with homemade chips.\n\u00a313.95\nNew! Salt n Pepper Crunchy Punchy Prawns\nChoose from Starter and Main Dish size\n\u00a39.95\nSmoky BBQ Rack of Ribs\nTender, slow-cooked honey glazed ribs in a rich smoky BBQ sauce. Served with chips\n\u00a313.95\nNEW! Salt 'n' Pepper Spice Bags\nSalt n Pepper Chicken Spice Bag\nStir-fried chicken strips and chips with a fragrant mix of chilli, peppers, onions, and our signature salt n pepper seasoning. Served with side of our chip shop curry sauce.\n\u00a38.95\nSalt n Pepper Chicken Sharing Spice Bag\nStir-fried chicken strips ",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nCraving something tasty? Grab our famous Dough Balls like hot honey or 'nduja for \u00a37.50!\nLegendary & loaded with flavour - Leggera Pizzas with the iconic salad-filled centre from \u00a314.45!\nTop Selling Items\nStarters & Sides\nDough Balls\nClassic Pizzas\n13 inch Large Classic Pizzas\nRomana Pizzas\nCalzone & Calabrese Pizza\nLeggera Pizzas\nSalads\nPastas\nKids Piccolo menu\nDips\nDesserts\nSoft Drinks\nBeer & Cider\nRed Wines\nWhite Wines\nRose Wines\nProsecco & Champagne\nTop Selling Items\nA quick look at our top sellers chosen by you!\nMargherita Classic\nMozzarella, Tomato. The hero here is our passata. Its been lovingly made using 100% Italian tomatoes by the Greci family in Parma since 1987. Truly the taste of PizzaExpress\n\u00a311.45\nVegetarian\nDough Balls 'Pizza Express' (v)\nWith our famous garlic butter. Freshly made daily using creamy butter and whole crushed garlic\n\u00a35.95\nVegetarian\nAmerican Classic\nOn the menu since day one with the finest pepperoni, mozzarella and tomato\n\u00a313.45\nCrispy Chicken Buddha Bowl\nMixed grains, roasted and baby tomatoes, spinach, rocket with balsamic dressing and spiced toasted seeds with warm breaded chicken breast\n\u00a313.95\nStarters & Sides\nMarinated Green Olives\n\u00a32.95\nGluten FreeVeganVegetarian\nGordal premium Green Olives\n\u00a33.95\nGluten FreeVeganVegetarian\nSundried Tomatoes\nMarinated in sunflower oil and herbs, packed with flavour\n\u00a33.95\nGluten FreeVeganVegetarian\nNew! Meatballs Al Forno\nBeef meatballs baked in a spiced bolognese sauce, chilli flakes & parsley served with dough sticks\n\u00a38.25\nGarlic Mushrooms (v) ask for (Ve)\nSucculent mushrooms, baked with herbs and plenty of garlic, topped with parsley and fresh goats cheese, drizzled with sweet balsamic syrup.",
             "notices": [
               {
-                "text": "Coke 330ml\n1\nAdd to order\n\u00a32.35",
+                "text": "Margherita Classic\n\nMozzarella, Tomato. The hero here is our passata. Its been lovingly made using 100% Italian tomatoes by the Greci family in Parma since 1987. Truly the taste of PizzaExpress\n\nVegetarian\nWould you like Classic or Gluten Free Base?\nSelect 1 option\nAdd Classic Base\nAdd Gluten Free Base\nMozzarella Or Vegan Cheese?\nSelect 1 option\nMozzarella\nVegan Cheese\nNo Cheese\nWould you like some Extras?\nExtra Pepperoni\n\u00a32.50\nExtra Cooked Ham\n\u00a32.50\nExtra Pancetta\n\u00a31.50\nExtra Pancetta Lardons\n\u00a31.50\nExtra Chicken\n\u00a32.50\nExtra Pollo Forza Chicken\n\u00a32.50\nExtra 'Nduja\n\u00a31.50\nExtra Calabrese Sausage\n\u00a31.50\nExtra Sloppy Giussepe mix\n\u00a31.50\nExtra Tuna\n\u00a32.50\nExtra Anchovies\n\u00a32.50\nExtra Black Olives\n\u00a31.50\nExtra Capers\n\u00a31.50\nExtra Sweet Red Pepper\n\u00a31.50\nExtra Yellow Pepper\n\u00a31.50\nExtra Roasted Red & Yellow Pepper\n\u00a31.50\nExtra Peppadew\n\u00a31.50\nExtra Jalape\u00f1os\n\u00a31.50\nExtra Fresh Parsley\n\u00a31.50\nExtra Fresh Basil\n\u00a31.50\nExtra Spinach\n\u00a31.50\nExtra Baby Spinach\n\u00a31.50\nExtra Cos Lettuce\n\u00a31.50\nExtra Rocket\n\u00a31.50\nExtra Mix Leaves\n\u00a31.50\nExtra Red Onion\n\u00a31.50\nExtra Caramelised Onion\n\u00a31.50\nExtra Chargrilled Vegetables\n\u00a31.50\nExtra Sundried Tomatoes\n\u00a31.50\nExtra Mushrooms\n\u00a31.50\nExtra Artichokes\n\u00a31.50\nExtra Courgettes\n\u00a31.50\nExtra Cherry Tomatoes\n\u00a31.50\nExtra Marinated Cherry Tomatoes\n\u00a31.50\nExtra Beef Tomatoes\n\u00a31.50\nExtra Bruschetta Mix\n\u00a31.50\nExtra Cucumber\n\u00a31.50\nExtra Avocado\n\u00a31.50\nExtra Egg\n\u00a31.50\nExtra Boiled Egg\n\u00a31.50\nExtra Mozzarella\n\u00a32.50\nExtra Fresh Mozzarella\n\u00a32.50\nExtra Vegan Mozzarella\n\u00a32.50\nExtra Parmesan\n\u00a31.50\nExtra Goat Cheese\n\u00a31.50\n1\nAdd to order\n\u00a311.45",
                 "buttons": [
                   "",
                   "",
                   "",
-                  "Add to order\n\u00a32.35"
+                  "Add to order\n\u00a311.45"
+                ],
+                "has_inputs": false
+              }
+            ]
+          },
+          {
+            "phase": "skip_item",
+            "item": "Margherita Classic",
+            "reason": "pre-order or required choices or disabled add"
+          },
+          {
+            "phase": "before_item",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nCraving something tasty? Grab our famous Dough Balls like hot honey or 'nduja for \u00a37.50!\nLegendary & loaded with flavour - Leggera Pizzas with the iconic salad-filled centre from \u00a314.45!\nTop Selling Items\nStarters & Sides\nDough Balls\nClassic Pizzas\n13 inch Large Classic Pizzas\nRomana Pizzas\nCalzone & Calabrese Pizza\nLeggera Pizzas\nSalads\nPastas\nKids Piccolo menu\nDips\nDesserts\nSoft Drinks\nBeer & Cider\nRed Wines\nWhite Wines\nRose Wines\nProsecco & Champagne\nTop Selling Items\nA quick look at our top sellers chosen by you!\nMargherita Classic\nMozzarella, Tomato. The hero here is our passata. Its been lovingly made using 100% Italian tomatoes by the Greci family in Parma since 1987. Truly the taste of PizzaExpress\n\u00a311.45\nVegetarian\nDough Balls 'Pizza Express' (v)\nWith our famous garlic butter. Freshly made daily using creamy butter and whole crushed garlic\n\u00a35.95\nVegetarian\nAmerican Classic\nOn the menu since day one with the finest pepperoni, mozzarella and tomato\n\u00a313.45\nCrispy Chicken Buddha Bowl\nMixed grains, roasted and baby tomatoes, spinach, rocket with balsamic dressing and spiced toasted seeds with warm breaded chicken breast\n\u00a313.95\nStarters & Sides\nMarinated Green Olives\n\u00a32.95\nGluten FreeVeganVegetarian\nGordal premium Green Olives\n\u00a33.95\nGluten FreeVeganVegetarian\nSundried Tomatoes\nMarinated in sunflower oil and herbs, packed with flavour\n\u00a33.95\nGluten FreeVeganVegetarian\nNew! Meatballs Al Forno\nBeef meatballs baked in a spiced bolognese sauce, chilli flakes & parsley served with dough sticks\n\u00a38.25\nGarlic Mushrooms (v) ask for (Ve)\nSucculent mushrooms, baked with herbs and plenty of garlic, topped with parsley and fresh goats cheese, drizzled with sweet balsamic syrup.",
+            "notices": []
+          },
+          {
+            "phase": "item_dialog",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nCraving something tasty? Grab our famous Dough Balls like hot honey or 'nduja for \u00a37.50!\nLegendary & loaded with flavour - Leggera Pizzas with the iconic salad-filled centre from \u00a314.45!\nTop Selling Items\nStarters & Sides\nDough Balls\nClassic Pizzas\n13 inch Large Classic Pizzas\nRomana Pizzas\nCalzone & Calabrese Pizza\nLeggera Pizzas\nSalads\nPastas\nKids Piccolo menu\nDips\nDesserts\nSoft Drinks\nBeer & Cider\nRed Wines\nWhite Wines\nRose Wines\nProsecco & Champagne\nTop Selling Items\nA quick look at our top sellers chosen by you!\nMargherita Classic\nMozzarella, Tomato. The hero here is our passata. Its been lovingly made using 100% Italian tomatoes by the Greci family in Parma since 1987. Truly the taste of PizzaExpress\n\u00a311.45\nVegetarian\nDough Balls 'Pizza Express' (v)\nWith our famous garlic butter. Freshly made daily using creamy butter and whole crushed garlic\n\u00a35.95\nVegetarian\nAmerican Classic\nOn the menu since day one with the finest pepperoni, mozzarella and tomato\n\u00a313.45\nCrispy Chicken Buddha Bowl\nMixed grains, roasted and baby tomatoes, spinach, rocket with balsamic dressing and spiced toasted seeds with warm breaded chicken breast\n\u00a313.95\nStarters & Sides\nMarinated Green Olives\n\u00a32.95\nGluten FreeVeganVegetarian\nGordal premium Green Olives\n\u00a33.95\nGluten FreeVeganVegetarian\nSundried Tomatoes\nMarinated in sunflower oil and herbs, packed with flavour\n\u00a33.95\nGluten FreeVeganVegetarian\nNew! Meatballs Al Forno\nBeef meatballs baked in a spiced bolognese sauce, chilli flakes & parsley served with dough sticks\n\u00a38.25\nGarlic Mushrooms (v) ask for (Ve)\nSucculent mushrooms, baked with herbs and plenty of garlic, topped with parsley and fresh goats cheese, drizzled with sweet balsamic syrup.",
+            "notices": [
+              {
+                "text": "Dough Balls 'Pizza Express' (v)\n\nWith our famous garlic butter. Freshly made daily using creamy butter and whole crushed garlic\n\nVegetarian\nWould you like Gluten Free Dough Balls?\nSelect up to 1 option\nYes, add Gluten Free\n1\nAdd to order\n\u00a35.95",
+                "buttons": [
+                  "",
+                  "",
+                  "",
+                  "Add to order\n\u00a35.95"
                 ],
                 "has_inputs": false
               }
@@ -285,11 +386,11 @@
           },
           {
             "phase": "basket_added",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nCoke 330ml\n\u00a32.35\n1\nSubtotal\n\u00a32.35\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a35.64\nAdd special instructions\nCheckout\nExperience a boxed selection of Salt 'n' Pepper dishes with our Mixed Sharing Boxes from \u00a320!\nTreat yourself to our incredible BBQ Pulled Pork Burger, comes with homemade chips only from \u00a313.95!\nSpice up your day with our Salt n Pepper Spice Bags from just \u00a35.95! Packed with crispy bites!\nTop Selling Items\nNEW! Salt 'n' Pepper Spice Bags\nOur Classic Salt 'n' Pepper Dishes\nSalt 'n' Pepper Wrap & Burger Bun\nButties\nStarters\nMains\nSandwiches, Wraps & Baguettes\nBeef Burgers\nChicken Burgers\nPulled Pork & Lamb Burgers\nFish & Vegan Burgers\nBuild Your Own BOSS Burger\nSides\nKids Meals\nSoft Drinks\nBeers & Ciders\nWines\nSunday Roast\nTop Selling Items\nA quick look at our top sellers chosen by you!\nClassic Boss Cheeseburger\nHomemade beef patty, melted cheddar cheese, lettuce, tomato, red onion and gherkin. Comes with homemade chips.\n\u00a313.95\nDevils Tower Burger\nHomemade beef patty, lettuce, tomato, red onion, jalape\u00f1os, melted cheddar cheese and our own spicy BBQ sauce. Comes with homemade chips.\n\u00a313.95\nHot\nThe Hen House Crispy Battered Chicken Burger\nHomemade chicken patty, lettuce, tomato, red onion, melted cheddar cheese, and sweet chilli sauce. Comes with homemade chips.\n\u00a313.95\nNew! Salt n Pepper Crunchy Punchy Prawns\nChoose from Starter and Main Dish size\n\u00a39.95\nSmoky BBQ Rack of Ribs\nTender, slow-cooked honey glazed ribs in a rich smoky BBQ sauce. Served with chips\n\u00a313.95\nNEW! Salt 'n' Pepper Spice Bags\nSalt n Pepper Chicken Spice Bag\nStir-fried chicken strips and chips with a fragrant mix of chilli, peppers, onions, and our signature salt n pepper seasoning. Served with side ",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nDough Balls 'Pizza Express' (v)\n\u00a35.95\n1\nSubtotal\n\u00a35.95\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a39.24\nAdd special instructions\nCheckout\nCraving something tasty? Grab our famous Dough Balls like hot honey or 'nduja for \u00a37.50!\nLegendary & loaded with flavour - Leggera Pizzas with the iconic salad-filled centre from \u00a314.45!\nTop Selling Items\nStarters & Sides\nDough Balls\nClassic Pizzas\n13 inch Large Classic Pizzas\nRomana Pizzas\nCalzone & Calabrese Pizza\nLeggera Pizzas\nSalads\nPastas\nKids Piccolo menu\nDips\nDesserts\nSoft Drinks\nBeer & Cider\nRed Wines\nWhite Wines\nRose Wines\nProsecco & Champagne\nTop Selling Items\nA quick look at our top sellers chosen by you!\nMargherita Classic\nMozzarella, Tomato. The hero here is our passata. Its been lovingly made using 100% Italian tomatoes by the Greci family in Parma since 1987. Truly the taste of PizzaExpress\n\u00a311.45\nVegetarian\n1\nDough Balls 'Pizza Express' (v)\nWith our famous garlic butter. Freshly made daily using creamy butter and whole crushed garlic\n\u00a35.95\nVegetarian\nAmerican Classic\nOn the menu since day one with the finest pepperoni, mozzarella and tomato\n\u00a313.45\nCrispy Chicken Buddha Bowl\nMixed grains, roasted and baby tomatoes, spinach, rocket with balsamic dressing and spiced toasted seeds with warm breaded chicken breast\n\u00a313.95\nStarters & Sides\nMarinated Green Olives\n\u00a32.95\nGluten FreeVeganVegetarian\nGordal premium Green Olives\n\u00a33.95\nGluten FreeVeganVegetarian\nSundried Tomatoes\nMarinated in sunflower oil and herbs, packed with flavour\n\u00a33.95\nGluten FreeVeganVegetarian\nNew! Meatballs Al Forno\nBeef meatballs baked in a spiced bolognese sauce, chilli flakes & parsley served with dough sticks\n\u00a38.25\nGarlic Mushrooms (v) ask for (Ve)\nSucculent mush",
             "notices": []
           }
         ],
-        "item": "Coke 330ml",
+        "item": "Dough Balls 'Pizza Express' (v)",
         "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
       }
     }
@@ -798,9 +899,9 @@
   ],
   "recovery_streak": 0,
   "last_result": "open",
-  "last_confirmed_at": "2026-12-28T20:15:12.011150+01:00",
+  "last_confirmed_at": "2026-12-28T20:17:12.005493+01:00",
   "last_sample_check": {
-    "at": "2026-12-28T20:15:12.011150+01:00",
+    "at": "2026-12-28T20:17:12.005493+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
