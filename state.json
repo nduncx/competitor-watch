@@ -126,11 +126,6 @@
   ],
   "notification_receipts": [
     {
-      "id": "2026-12-25T20:03:20.650064+01:00:closed",
-      "subject": "Hungry Monkey is STILL not taking orders (20:03)",
-      "delivered_at": "2026-12-25T20:03:52.997536+01:00"
-    },
-    {
       "id": "2026-12-25T20:05:20.650182+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (20:05)",
       "delivered_at": "2026-12-25T20:05:52.774871+01:00"
@@ -624,14 +619,42 @@
       "id": "2026-12-28T19:23:12.006693+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (19:23)",
       "delivered_at": "2026-12-28T19:23:49.809599+01:00"
+    },
+    {
+      "id": "monitor:2026-12-28T19:25:11.940401+01:00:failed",
+      "subject": "Competitor Watch: monitoring problem",
+      "delivered_at": "2026-12-28T19:26:34.597025+01:00"
     }
   ],
   "recovery_streak": 0,
   "last_result": "closed",
   "last_confirmed_at": "2026-12-28T19:23:12.006693+01:00",
   "last_sample_check": {
-    "at": "2026-12-28T19:23:12.006693+01:00",
-    "eligible": true
+    "at": "2026-12-28T19:25:12.001829+01:00",
+    "eligible": false,
+    "exclusions_confirmed": false,
+    "venues": [
+      {
+        "name": "Essaouira",
+        "status": "unknown"
+      },
+      {
+        "name": "Grocers Choice",
+        "status": "unknown"
+      },
+      {
+        "name": "Royal Calpe",
+        "status": "open"
+      },
+      {
+        "name": "Starbucks",
+        "status": "open"
+      },
+      {
+        "name": "The Star Bar",
+        "status": "open"
+      }
+    ]
   },
   "pending_ops_notifications": [],
   "ops_notification_receipts": [
