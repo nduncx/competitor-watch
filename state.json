@@ -861,7 +861,7 @@
   "last_result": "open",
   "last_confirmed_at": "2026-12-28T22:59:12.017677+01:00",
   "last_sample_check": {
-    "at": "2026-12-28T23:05:12.017996+01:00",
+    "at": "2026-12-28T23:07:12.017785+01:00",
     "eligible": false,
     "exclusions_confirmed": true,
     "venues": [
@@ -874,6 +874,10 @@
         "status": "venue_closed"
       },
       {
+        "name": "AquaTerra",
+        "status": "venue_closed"
+      },
+      {
         "name": "BABA",
         "status": "venue_closed"
       },
@@ -883,10 +887,6 @@
       },
       {
         "name": "Birdie Cafe",
-        "status": "venue_closed"
-      },
-      {
-        "name": "Bivoo",
         "status": "venue_closed"
       }
     ]
