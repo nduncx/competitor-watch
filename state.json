@@ -357,11 +357,6 @@
   ],
   "notification_receipts": [
     {
-      "id": "2026-12-25T21:20:08.586249+01:00:closed",
-      "subject": "Hungry Monkey is STILL not taking orders (21:20)",
-      "delivered_at": "2026-12-25T21:20:42.450189+01:00"
-    },
-    {
       "id": "2026-12-25T21:22:08.586387+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (21:22)",
       "delivered_at": "2026-12-25T21:22:41.979320+01:00"
@@ -855,14 +850,46 @@
       "id": "2026-12-28T20:53:12.010580+01:00:open",
       "subject": "Hungry Monkey is taking orders again (20:53) - basket test passed",
       "delivered_at": "2026-12-28T20:54:02.256920+01:00"
+    },
+    {
+      "id": "monitor:2026-12-28T23:01:11.955216+01:00:no_samples",
+      "subject": "Competitor Watch: no suitable stores available to test",
+      "delivered_at": "2026-12-28T23:02:37.872352+01:00"
     }
   ],
   "recovery_streak": 0,
   "last_result": "open",
   "last_confirmed_at": "2026-12-28T22:59:12.017677+01:00",
   "last_sample_check": {
-    "at": "2026-12-28T22:59:12.017677+01:00",
-    "eligible": true
+    "at": "2026-12-28T23:01:12.017511+01:00",
+    "eligible": false,
+    "exclusions_confirmed": true,
+    "venues": [
+      {
+        "name": "Essaouira",
+        "status": "venue_closed"
+      },
+      {
+        "name": "4 Stagioni",
+        "status": "venue_closed"
+      },
+      {
+        "name": "BABA",
+        "status": "venue_closed"
+      },
+      {
+        "name": "Babu Takeaway & Restaurant 1947",
+        "status": "venue_closed"
+      },
+      {
+        "name": "Birdie Cafe",
+        "status": "venue_closed"
+      },
+      {
+        "name": "Bivoo",
+        "status": "venue_closed"
+      }
+    ]
   },
   "pending_ops_notifications": [],
   "ops_notification_receipts": [
