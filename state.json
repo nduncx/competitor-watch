@@ -2,7 +2,7 @@
   "status": "open",
   "since": "2026-12-29T20:07:31.098311+01:00",
   "alerted": false,
-  "notice": "Everyone is a Hungry Monkey today! To avoid delays and to maintain optimal service, we will resume our deliveries at 20:05pm. Our apologies for the inconvenience caused.",
+  "notice": "",
   "last_checked_date": "2026-12-29",
   "applied_recoveries": [
     "2026-09-25-missed-closure-reopening",
@@ -10,23 +10,16 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-29T20:11:31.104058+01:00",
+  "last_observed_at": "2026-12-29T20:13:31.104757+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
       "status": "open",
-      "notice": "Everyone is a Hungry Monkey today! To avoid delays and to maintain optimal service, we will resume our deliveries at 20:05pm. Our apologies for the inconvenience caused.",
+      "notice": "",
       "notice_transcript": [
         {
           "step": 0,
           "notices": [
-            {
-              "text": "Everyone is a Hungry Monkey today! To avoid delays and to maintain optimal service, we will resume our deliveries at 20:05pm. Our apologies for the inconvenience caused.\nOK",
-              "buttons": [
-                "OK"
-              ],
-              "has_inputs": false
-            },
             {
               "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
               "buttons": [
@@ -42,19 +35,6 @@
         },
         {
           "step": 1,
-          "notices": [
-            {
-              "text": "Everyone is a Hungry Monkey today! To avoid delays and to maintain optimal service, we will resume our deliveries at 20:05pm. Our apologies for the inconvenience caused.\nOK",
-              "buttons": [
-                "OK"
-              ],
-              "has_inputs": false
-            }
-          ],
-          "action": "OK"
-        },
-        {
-          "step": 2,
           "notices": []
         },
         {
@@ -65,8 +45,8 @@
       ],
       "unresolved_notice": false,
       "order_button_after_notices": true,
-      "closure_notice_only": true,
-      "stale_closure_notice": true,
+      "closure_notice_only": false,
+      "stale_closure_notice": false,
       "basket_probe": {
         "passed": true,
         "steps": [
@@ -172,24 +152,17 @@
           }
         ],
         "item": "Southern Fried Chicken Strips",
-        "reason": "item appeared in fresh basket despite earlier dismissed closure notice; no current refusal or pre-order"
+        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
       }
     },
     {
       "name": "OAKBERRY",
       "status": "open",
-      "notice": "Everyone is a Hungry Monkey today! To avoid delays and to maintain optimal service, we will resume our deliveries at 20:05pm. Our apologies for the inconvenience caused.",
+      "notice": "",
       "notice_transcript": [
         {
           "step": 0,
           "notices": [
-            {
-              "text": "Everyone is a Hungry Monkey today! To avoid delays and to maintain optimal service, we will resume our deliveries at 20:05pm. Our apologies for the inconvenience caused.\nOK",
-              "buttons": [
-                "OK"
-              ],
-              "has_inputs": false
-            },
             {
               "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
               "buttons": [
@@ -205,19 +178,6 @@
         },
         {
           "step": 1,
-          "notices": [
-            {
-              "text": "Everyone is a Hungry Monkey today! To avoid delays and to maintain optimal service, we will resume our deliveries at 20:05pm. Our apologies for the inconvenience caused.\nOK",
-              "buttons": [
-                "OK"
-              ],
-              "has_inputs": false
-            }
-          ],
-          "action": "OK"
-        },
-        {
-          "step": 2,
           "notices": []
         },
         {
@@ -228,8 +188,8 @@
       ],
       "unresolved_notice": false,
       "order_button_after_notices": true,
-      "closure_notice_only": true,
-      "stale_closure_notice": true,
+      "closure_notice_only": false,
+      "stale_closure_notice": false,
       "basket_probe": {
         "passed": true,
         "steps": [
@@ -261,24 +221,17 @@
           }
         ],
         "item": "Classic Bowl (350ml)",
-        "reason": "item appeared in fresh basket despite earlier dismissed closure notice; no current refusal or pre-order"
+        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
       }
     },
     {
       "name": "The Star Bar",
       "status": "open",
-      "notice": "Everyone is a Hungry Monkey today! To avoid delays and to maintain optimal service, we will resume our deliveries at 20:05pm. Our apologies for the inconvenience caused.",
+      "notice": "",
       "notice_transcript": [
         {
           "step": 0,
           "notices": [
-            {
-              "text": "Everyone is a Hungry Monkey today! To avoid delays and to maintain optimal service, we will resume our deliveries at 20:05pm. Our apologies for the inconvenience caused.\nOK",
-              "buttons": [
-                "OK"
-              ],
-              "has_inputs": false
-            },
             {
               "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
               "buttons": [
@@ -294,19 +247,6 @@
         },
         {
           "step": 1,
-          "notices": [
-            {
-              "text": "Everyone is a Hungry Monkey today! To avoid delays and to maintain optimal service, we will resume our deliveries at 20:05pm. Our apologies for the inconvenience caused.\nOK",
-              "buttons": [
-                "OK"
-              ],
-              "has_inputs": false
-            }
-          ],
-          "action": "OK"
-        },
-        {
-          "step": 2,
           "notices": []
         },
         {
@@ -317,8 +257,8 @@
       ],
       "unresolved_notice": false,
       "order_button_after_notices": true,
-      "closure_notice_only": true,
-      "stale_closure_notice": true,
+      "closure_notice_only": false,
+      "stale_closure_notice": false,
       "basket_probe": {
         "passed": true,
         "steps": [
@@ -350,7 +290,7 @@
           }
         ],
         "item": "Coke 33cl",
-        "reason": "item appeared in fresh basket despite earlier dismissed closure notice; no current refusal or pre-order"
+        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
       }
     }
   ],
@@ -858,9 +798,9 @@
   ],
   "recovery_streak": 0,
   "last_result": "open",
-  "last_confirmed_at": "2026-12-29T20:11:31.104058+01:00",
+  "last_confirmed_at": "2026-12-29T20:13:31.104757+01:00",
   "last_sample_check": {
-    "at": "2026-12-29T20:11:31.104058+01:00",
+    "at": "2026-12-29T20:13:31.104757+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
