@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-29T17:25:01.127623+01:00",
+  "last_observed_at": "2026-12-29T17:27:01.127350+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -226,81 +226,6 @@
     },
     {
       "name": "Costa Coffee",
-      "status": "unknown",
-      "notice": "",
-      "notice_transcript": [
-        {
-          "step": 0,
-          "notices": [
-            {
-              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
-              "buttons": [
-                "Accept all",
-                "Reject non-essential",
-                "Manage cookies",
-                ""
-              ],
-              "has_inputs": false
-            }
-          ],
-          "action": "Reject non-essential"
-        },
-        {
-          "step": 1,
-          "notices": []
-        },
-        {
-          "step": 0,
-          "notices": [
-            {
-              "text": "Coca Cola Pet 50\n1\nAdd to order\n\u00a32.65",
-              "buttons": [
-                "",
-                "",
-                "",
-                "Add to order\n\u00a32.65"
-              ],
-              "has_inputs": false
-            }
-          ],
-          "phase": "after_add"
-        }
-      ],
-      "unresolved_notice": false,
-      "order_button_after_notices": true,
-      "closure_notice_only": false,
-      "stale_closure_notice": false,
-      "basket_probe": {
-        "passed": false,
-        "steps": [
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\n3-4-2 Offer! Buy 2 Get 1 Free on Popdots. Stock up your favourites for \u00a32.90!\nTop Selling Items\nOffers\nFestive Drinks\nCoffee\nIced Coffee\nMatcha\nRefreshers & Fruit Coolers\nHot Chocolate\nTea & Chai Latte\nFrappe\nCold Brew\nPastries\nSweets\nCakes & Muffins\nSandwiches\nSnacks\nSoft Drinks\nMerch\nAllergens Document\nTop Selling Items\nA quick look at our top sellers chosen by you!\nLatte\nOur signature blend espresso with steamed milk for a smooth and creamy coffee.\n\u00a33.80\nFlat White\nA short but intense espresso, expertly combined with sweet textured milk for a rich and velvety coffee.\n\u00a34.05\nIced Latte\nCold milk poured over ice, finished with a shot of rich espresso on topsimple and delicious!\n\u00a33.80\nCinnamon Snail\nA soft, spiral-shaped pastry swirled with cinnamon and sugar warm, sweet, and perfect for a cozy snack anytime!\nOut of stock\nBBQ Chicken & Bacon Panini\nA warm panini packed with tender BBQ chicken and crispy bacon, grilled to perfection for a smoky, flavorful bite thats sure to satisfy.\nOut of stock\nOffers\n3x2 in Popdots\nBuy 2, Get 1 Free on Popdots! Stock up on your favorite Popdots with our 3-for-2 offer! When you buy any two units, youll get a third one completely FREE. No code needed just add three to your cart and the discount will be automatically applied at checkout.\n\u00a33.30\nFestive Drinks\nFestive Drinks\nCaramel Nutcracker Latte\nA latte with our Caramel Nut flavour syrup topped off with Light Whip, a Salted Caramel Sauce drizzle and finished with our festive red and green sprinkle ATTENTION: This drink cannot be made dairy free, even when made with a dairy alternative, due to other ingredients containing milk\n\u00a34.90\nCaramel Nutcracker Iced Latte\nAn Iced Latte with our",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\n3-4-2 Offer! Buy 2 Get 1 Free on Popdots. Stock up your favourites for \u00a32.90!\nTop Selling Items\nOffers\nFestive Drinks\nCoffee\nIced Coffee\nMatcha\nRefreshers & Fruit Coolers\nHot Chocolate\nTea & Chai Latte\nFrappe\nCold Brew\nPastries\nSweets\nCakes & Muffins\nSandwiches\nSnacks\nSoft Drinks\nMerch\nAllergens Document\nTop Selling Items\nA quick look at our top sellers chosen by you!\nLatte\nOur signature blend espresso with steamed milk for a smooth and creamy coffee.\n\u00a33.80\nFlat White\nA short but intense espresso, expertly combined with sweet textured milk for a rich and velvety coffee.\n\u00a34.05\nIced Latte\nCold milk poured over ice, finished with a shot of rich espresso on topsimple and delicious!\n\u00a33.80\nCinnamon Snail\nA soft, spiral-shaped pastry swirled with cinnamon and sugar warm, sweet, and perfect for a cozy snack anytime!\nOut of stock\nBBQ Chicken & Bacon Panini\nA warm panini packed with tender BBQ chicken and crispy bacon, grilled to perfection for a smoky, flavorful bite thats sure to satisfy.\nOut of stock\nOffers\n3x2 in Popdots\nBuy 2, Get 1 Free on Popdots! Stock up on your favorite Popdots with our 3-for-2 offer! When you buy any two units, youll get a third one completely FREE. No code needed just add three to your cart and the discount will be automatically applied at checkout.\n\u00a33.30\nFestive Drinks\nFestive Drinks\nCaramel Nutcracker Latte\nA latte with our Caramel Nut flavour syrup topped off with Light Whip, a Salted Caramel Sauce drizzle and finished with our festive red and green sprinkle ATTENTION: This drink cannot be made dairy free, even when made with a dairy alternative, due to other ingredients containing milk\n\u00a34.90\nCaramel Nutcracker Iced Latte\nAn Iced Latte with our",
-            "notices": [
-              {
-                "text": "Coca Cola Pet 50\n1\nAdd to order\n\u00a32.65",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a32.65"
-                ],
-                "has_inputs": false
-              }
-            ]
-          }
-        ],
-        "item": "Coca Cola Pet 50",
-        "reason": "notices or ordering unavailable after adding"
-      }
-    },
-    {
-      "name": "Piece Of Cake",
       "status": "open",
       "notice": "",
       "notice_transcript": [
@@ -339,20 +264,20 @@
         "steps": [
           {
             "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nEnjoy our Novelty Cakes: Barbie, Stitch & more design (Pre-order 3 working days) from \u00a372!\nDon't miss out our Vegan Treats: Vegan Peanut Butter Chocolate Brownie & more only for \u00a34.20!\nChristmas & New years Selection\nTop Selling Items\nCupcakes\nBrownies, Brookies, Muffins and Cake Loaves\nCookies\nGift Options\nVegan Range\nGluten Free. Made in Gluten environment- prepared separately not be suitable for severe allergies.\nParty Range (Pre-order only)\nTreat Selection Box\nHot Chocolate Bombes\nSpecial Dietary Cupcakes (Pre-order 24hrs)\nCounter Cake Pre Order (3 working days notice)\nNovelty Cakes Pre Order (3 working days notice)\nCake Candles & Toppers\nDrinks\nChristmas & New years Selection\nGuylian Chocolate Cupcake\n\u00a34.30\nBailey's Cupcake\nChocolate Cupcake soaked in Baileys syrup, filled with chocolate ganache and topped with a whipped cream cheese flavoured with Bailey's cream. Decorated with gold decorations and chocolate stars.\n\u00a34.30\nTurron Cupcake\n\u00a34.30\nNuts\nCarrot Festive decorated loaf\nServes 12 Available to buy now\n\u00a328.80\nLuxury Pan de Nuez (Date & walnut loaf) whole\n\u00a320.00\nNuts\nMini Pan Dulces\nPack of 4 mini pan dulces (120g each)\u00a0 packed with mixed fruit, hazelnuts, brazil nuts, almonds and pine nuts.\n\u00a312.00\nNuts\nLuxury Pan Dulce\n560g packed with\u00a0mixed fruit, hazelnuts, brazil nuts, almonds and pine nuts.\n\u00a312.60\nNuts\nPeanut Butter Mantecados\nPack of 12\n\u00a312.00\nPeanuts\nTop Selling Items\nA quick look at our top sellers chosen by you!\nRed Velvet & White Chocolate Chip Cookies\n\u00a33.00\nCupcakes\nLemon Cheesecake Cupcake.\nLuxury Range. Lemon Sponge cupcake filled with lemon curd, topped with Cream cheese frosting, lemon sauce and a lemon sugar sweet.\n\u00a34.20\nLindt Lindor Cupcake",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\n3-4-2 Offer! Buy 2 Get 1 Free on Popdots. Stock up your favourites for \u00a32.90!\nTop Selling Items\nOffers\nFestive Drinks\nCoffee\nIced Coffee\nMatcha\nRefreshers & Fruit Coolers\nHot Chocolate\nTea & Chai Latte\nFrappe\nCold Brew\nPastries\nSweets\nCakes & Muffins\nSandwiches\nSnacks\nSoft Drinks\nMerch\nAllergens Document\nTop Selling Items\nA quick look at our top sellers chosen by you!\nLatte\nOur signature blend espresso with steamed milk for a smooth and creamy coffee.\n\u00a33.80\nFlat White\nA short but intense espresso, expertly combined with sweet textured milk for a rich and velvety coffee.\n\u00a34.05\nIced Latte\nCold milk poured over ice, finished with a shot of rich espresso on topsimple and delicious!\n\u00a33.80\nCinnamon Snail\nA soft, spiral-shaped pastry swirled with cinnamon and sugar warm, sweet, and perfect for a cozy snack anytime!\nOut of stock\nBBQ Chicken & Bacon Panini\nA warm panini packed with tender BBQ chicken and crispy bacon, grilled to perfection for a smoky, flavorful bite thats sure to satisfy.\nOut of stock\nOffers\n3x2 in Popdots\nBuy 2, Get 1 Free on Popdots! Stock up on your favorite Popdots with our 3-for-2 offer! When you buy any two units, youll get a third one completely FREE. No code needed just add three to your cart and the discount will be automatically applied at checkout.\n\u00a33.30\nFestive Drinks\nFestive Drinks\nCaramel Nutcracker Latte\nA latte with our Caramel Nut flavour syrup topped off with Light Whip, a Salted Caramel Sauce drizzle and finished with our festive red and green sprinkle ATTENTION: This drink cannot be made dairy free, even when made with a dairy alternative, due to other ingredients containing milk\n\u00a34.90\nCaramel Nutcracker Iced Latte\nAn Iced Latte with our",
             "notices": []
           },
           {
             "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nEnjoy our Novelty Cakes: Barbie, Stitch & more design (Pre-order 3 working days) from \u00a372!\nDon't miss out our Vegan Treats: Vegan Peanut Butter Chocolate Brownie & more only for \u00a34.20!\nChristmas & New years Selection\nTop Selling Items\nCupcakes\nBrownies, Brookies, Muffins and Cake Loaves\nCookies\nGift Options\nVegan Range\nGluten Free. Made in Gluten environment- prepared separately not be suitable for severe allergies.\nParty Range (Pre-order only)\nTreat Selection Box\nHot Chocolate Bombes\nSpecial Dietary Cupcakes (Pre-order 24hrs)\nCounter Cake Pre Order (3 working days notice)\nNovelty Cakes Pre Order (3 working days notice)\nCake Candles & Toppers\nDrinks\nChristmas & New years Selection\nGuylian Chocolate Cupcake\n\u00a34.30\nBailey's Cupcake\nChocolate Cupcake soaked in Baileys syrup, filled with chocolate ganache and topped with a whipped cream cheese flavoured with Bailey's cream. Decorated with gold decorations and chocolate stars.\n\u00a34.30\nTurron Cupcake\n\u00a34.30\nNuts\nCarrot Festive decorated loaf\nServes 12 Available to buy now\n\u00a328.80\nLuxury Pan de Nuez (Date & walnut loaf) whole\n\u00a320.00\nNuts\nMini Pan Dulces\nPack of 4 mini pan dulces (120g each)\u00a0 packed with mixed fruit, hazelnuts, brazil nuts, almonds and pine nuts.\n\u00a312.00\nNuts\nLuxury Pan Dulce\n560g packed with\u00a0mixed fruit, hazelnuts, brazil nuts, almonds and pine nuts.\n\u00a312.60\nNuts\nPeanut Butter Mantecados\nPack of 12\n\u00a312.00\nPeanuts\nTop Selling Items\nA quick look at our top sellers chosen by you!\nRed Velvet & White Chocolate Chip Cookies\n\u00a33.00\nCupcakes\nLemon Cheesecake Cupcake.\nLuxury Range. Lemon Sponge cupcake filled with lemon curd, topped with Cream cheese frosting, lemon sauce and a lemon sugar sweet.\n\u00a34.20\nLindt Lindor Cupcake",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\n3-4-2 Offer! Buy 2 Get 1 Free on Popdots. Stock up your favourites for \u00a32.90!\nTop Selling Items\nOffers\nFestive Drinks\nCoffee\nIced Coffee\nMatcha\nRefreshers & Fruit Coolers\nHot Chocolate\nTea & Chai Latte\nFrappe\nCold Brew\nPastries\nSweets\nCakes & Muffins\nSandwiches\nSnacks\nSoft Drinks\nMerch\nAllergens Document\nTop Selling Items\nA quick look at our top sellers chosen by you!\nLatte\nOur signature blend espresso with steamed milk for a smooth and creamy coffee.\n\u00a33.80\nFlat White\nA short but intense espresso, expertly combined with sweet textured milk for a rich and velvety coffee.\n\u00a34.05\nIced Latte\nCold milk poured over ice, finished with a shot of rich espresso on topsimple and delicious!\n\u00a33.80\nCinnamon Snail\nA soft, spiral-shaped pastry swirled with cinnamon and sugar warm, sweet, and perfect for a cozy snack anytime!\nOut of stock\nBBQ Chicken & Bacon Panini\nA warm panini packed with tender BBQ chicken and crispy bacon, grilled to perfection for a smoky, flavorful bite thats sure to satisfy.\nOut of stock\nOffers\n3x2 in Popdots\nBuy 2, Get 1 Free on Popdots! Stock up on your favorite Popdots with our 3-for-2 offer! When you buy any two units, youll get a third one completely FREE. No code needed just add three to your cart and the discount will be automatically applied at checkout.\n\u00a33.30\nFestive Drinks\nFestive Drinks\nCaramel Nutcracker Latte\nA latte with our Caramel Nut flavour syrup topped off with Light Whip, a Salted Caramel Sauce drizzle and finished with our festive red and green sprinkle ATTENTION: This drink cannot be made dairy free, even when made with a dairy alternative, due to other ingredients containing milk\n\u00a34.90\nCaramel Nutcracker Iced Latte\nAn Iced Latte with our",
             "notices": [
               {
-                "text": "Pepsi Can\n1\nAdd to order\n\u00a31.70",
+                "text": "Coca Cola Pet 50\n1\nAdd to order\n\u00a32.65",
                 "buttons": [
                   "",
                   "",
                   "",
-                  "Add to order\n\u00a31.70"
+                  "Add to order\n\u00a32.65"
                 ],
                 "has_inputs": false
               }
@@ -360,11 +285,11 @@
           },
           {
             "phase": "basket_added",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nPepsi Can\n\u00a31.70\n1\nSubtotal\n\u00a31.70\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a34.99\nAdd special instructions\nCheckout\nEnjoy our Novelty Cakes: Barbie, Stitch & more design (Pre-order 3 working days) from \u00a372!\nDon't miss out our Vegan Treats: Vegan Peanut Butter Chocolate Brownie & more only for \u00a34.20!\nChristmas & New years Selection\nTop Selling Items\nCupcakes\nBrownies, Brookies, Muffins and Cake Loaves\nCookies\nGift Options\nVegan Range\nGluten Free. Made in Gluten environment- prepared separately not be suitable for severe allergies.\nParty Range (Pre-order only)\nTreat Selection Box\nHot Chocolate Bombes\nSpecial Dietary Cupcakes (Pre-order 24hrs)\nCounter Cake Pre Order (3 working days notice)\nNovelty Cakes Pre Order (3 working days notice)\nCake Candles & Toppers\nDrinks\nChristmas & New years Selection\nGuylian Chocolate Cupcake\n\u00a34.30\nBailey's Cupcake\nChocolate Cupcake soaked in Baileys syrup, filled with chocolate ganache and topped with a whipped cream cheese flavoured with Bailey's cream. Decorated with gold decorations and chocolate stars.\n\u00a34.30\nTurron Cupcake\n\u00a34.30\nNuts\nCarrot Festive decorated loaf\nServes 12 Available to buy now\n\u00a328.80\nLuxury Pan de Nuez (Date & walnut loaf) whole\n\u00a320.00\nNuts\nMini Pan Dulces\nPack of 4 mini pan dulces (120g each)\u00a0 packed with mixed fruit, hazelnuts, brazil nuts, almonds and pine nuts.\n\u00a312.00\nNuts\nLuxury Pan Dulce\n560g packed with\u00a0mixed fruit, hazelnuts, brazil nuts, almonds and pine nuts.\n\u00a312.60\nNuts\nPeanut Butter Mantecados\nPack of 12\n\u00a312.00\nPeanuts\nTop Selling Items\nA quick look at our top sellers chosen by you!\nRed Velvet & White Chocolate Chip Cookies\n\u00a33.00\nCupcakes\nLemon Cheesecake Cupcake.\nLuxury Range. Lemon Sponge cupcake filled with lemon cur",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nCoca Cola Pet 50\n\u00a32.65\n1\nSubtotal\n\u00a32.65\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a35.94\nAdd special instructions\nCheckout\n3-4-2 Offer! Buy 2 Get 1 Free on Popdots. Stock up your favourites for \u00a32.90!\nTop Selling Items\nOffers\nFestive Drinks\nCoffee\nIced Coffee\nMatcha\nRefreshers & Fruit Coolers\nHot Chocolate\nTea & Chai Latte\nFrappe\nCold Brew\nPastries\nSweets\nCakes & Muffins\nSandwiches\nSnacks\nSoft Drinks\nMerch\nAllergens Document\nTop Selling Items\nA quick look at our top sellers chosen by you!\nLatte\nOur signature blend espresso with steamed milk for a smooth and creamy coffee.\n\u00a33.80\nFlat White\nA short but intense espresso, expertly combined with sweet textured milk for a rich and velvety coffee.\n\u00a34.05\nIced Latte\nCold milk poured over ice, finished with a shot of rich espresso on topsimple and delicious!\n\u00a33.80\nCinnamon Snail\nA soft, spiral-shaped pastry swirled with cinnamon and sugar warm, sweet, and perfect for a cozy snack anytime!\nOut of stock\nBBQ Chicken & Bacon Panini\nA warm panini packed with tender BBQ chicken and crispy bacon, grilled to perfection for a smoky, flavorful bite thats sure to satisfy.\nOut of stock\nOffers\n3x2 in Popdots\nBuy 2, Get 1 Free on Popdots! Stock up on your favorite Popdots with our 3-for-2 offer! When you buy any two units, youll get a third one completely FREE. No code needed just add three to your cart and the discount will be automatically applied at checkout.\n\u00a33.30\nFestive Drinks\nFestive Drinks\nCaramel Nutcracker Latte\nA latte with our Caramel Nut flavour syrup topped off with Light Whip, a Salted Caramel Sauce drizzle and finished with our festive red and green sprinkle ATTENTION: This drink cannot be made dairy free, even when made with a dairy alte",
             "notices": []
           }
         ],
-        "item": "Pepsi Can",
+        "item": "Coca Cola Pet 50",
         "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
       }
     }
@@ -873,9 +798,9 @@
   ],
   "recovery_streak": 0,
   "last_result": "open",
-  "last_confirmed_at": "2026-12-29T17:25:01.127623+01:00",
+  "last_confirmed_at": "2026-12-29T17:27:01.127350+01:00",
   "last_sample_check": {
-    "at": "2026-12-29T17:25:01.127623+01:00",
+    "at": "2026-12-29T17:27:01.127350+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
