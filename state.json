@@ -126,11 +126,6 @@
   ],
   "notification_receipts": [
     {
-      "id": "2026-12-25T21:58:08.588900+01:00:closed",
-      "subject": "Hungry Monkey is STILL not taking orders (21:58)",
-      "delivered_at": "2026-12-25T21:58:42.101419+01:00"
-    },
-    {
       "id": "2026-12-25T22:00:08.589404+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (22:00)",
       "delivered_at": "2026-12-25T22:00:42.355921+01:00"
@@ -624,14 +619,38 @@
       "id": "2026-12-30T19:33:15.728866+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (19:33)",
       "delivered_at": "2026-12-30T19:33:51.921471+01:00"
+    },
+    {
+      "id": "monitor:2026-12-30T19:35:15.671003+01:00:failed",
+      "subject": "Competitor Watch: monitoring problem",
+      "delivered_at": "2026-12-30T19:36:13.577705+01:00"
     }
   ],
   "recovery_streak": 0,
   "last_result": "closed",
   "last_confirmed_at": "2026-12-30T19:33:15.728866+01:00",
   "last_sample_check": {
-    "at": "2026-12-30T19:33:15.728866+01:00",
-    "eligible": true
+    "at": "2026-12-30T19:35:15.729920+01:00",
+    "eligible": false,
+    "exclusions_confirmed": false,
+    "venues": [
+      {
+        "name": "Essaouira",
+        "status": "closed"
+      },
+      {
+        "name": "TopDogs Gibraltar",
+        "status": "unknown"
+      },
+      {
+        "name": "Candy Castle",
+        "status": "open"
+      },
+      {
+        "name": "Royal Calpe",
+        "status": "open"
+      }
+    ]
   },
   "pending_ops_notifications": [],
   "ops_notification_receipts": [
