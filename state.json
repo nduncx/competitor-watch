@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-30T21:13:53.381305+01:00",
+  "last_observed_at": "2026-12-30T21:15:53.381518+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -156,75 +156,6 @@
       }
     },
     {
-      "name": "Wagamama",
-      "status": "open",
-      "notice": "",
-      "notice_transcript": [
-        {
-          "step": 0,
-          "notices": [
-            {
-              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
-              "buttons": [
-                "Accept all",
-                "Reject non-essential",
-                "Manage cookies",
-                ""
-              ],
-              "has_inputs": false
-            }
-          ],
-          "action": "Reject non-essential"
-        },
-        {
-          "step": 1,
-          "notices": []
-        },
-        {
-          "step": 0,
-          "notices": [],
-          "phase": "after_add"
-        }
-      ],
-      "unresolved_notice": false,
-      "order_button_after_notices": true,
-      "closure_notice_only": false,
-      "stale_closure_notice": false,
-      "basket_probe": {
-        "passed": true,
-        "steps": [
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nIndulge in Chicken Katsu Curry: Crispy panko-coated chicken, curry sauce, rice & salad just \u00a316.90!\nEnjoy our Ramen noodles in different flavours from \u00a315.80!\nTop Selling Items\n**new** fresh juices\nbao buns\ngyoza\nsmall plates big flavour\nlighter bites\niconic curries\ndonburi rice bowls\nramen\nteppanyaki\nvibrant salads\nvegan mains\nchopsticks + napkins\nkids\nextras\nextra sauces\ndesserts\nsoft drinks\nbeer + cider\nred wine\nwhite wine\nrose wine\nsparkling wine\nTop Selling Items\nA quick look at our top sellers chosen by you!\n71 | chicken katsu curry\npanko. sticky white rice. katsu curry sauce. dressed salad. japanese pickles\n\u00a316.90\n113 | korean barbecue brisket bao buns\ntwo fluffy, pillowy buns. beef brisket. fresh asian slaw. sriracha vegan mayo\n\u00a39.20\n89 | grilled duck donburi\nteriyaki sauce. carrots. mangetout. sweet potato. cucumber. onion. fried egg. kimchee. sticky white rice\n\u00a319.90\n20 | grilled chicken ramen\nmarinated chicken. grilled noodles. rich chicken broth. seasonal greens. menma. spring onion\n\u00a315.80\n30 | tantanmen beef brisket ramen\nramen noodles. extra rich chicken broth. menma. kimchee. spring onion. coriander. chilli oil. tea-stained egg\n\u00a318.80\n**new** fresh juices\nnutrient powerhouses squeezed and freshly poured\n06 | kick start\nstrawberry. apple. mint. lemon\n\u00a37.20\nVeganVegetarian\n05 | high five\nmelon. pineapple. lemon. apple. orange juice\n\u00a37.20\nVegetarian\n08 | tropical\nmango. apple. orange juice\n\u00a37.20\n13 | repair\nkale. apple. lime. pear\n\u00a37.20\nVegan\n02 | fruit\napple. orange. passion fruit\n\u00a37.20\n10 | blueberry spice\nblueberry, apple and carrot with a taste of ginger\n\u00a37.20\nVegan\n11 | positive\npineapple. lime. spinach. cucumber. apple\n\u00a37.20\nVegan\n14 | power\nspinac",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nIndulge in Chicken Katsu Curry: Crispy panko-coated chicken, curry sauce, rice & salad just \u00a316.90!\nEnjoy our Ramen noodles in different flavours from \u00a315.80!\nTop Selling Items\n**new** fresh juices\nbao buns\ngyoza\nsmall plates big flavour\nlighter bites\niconic curries\ndonburi rice bowls\nramen\nteppanyaki\nvibrant salads\nvegan mains\nchopsticks + napkins\nkids\nextras\nextra sauces\ndesserts\nsoft drinks\nbeer + cider\nred wine\nwhite wine\nrose wine\nsparkling wine\nTop Selling Items\nA quick look at our top sellers chosen by you!\n71 | chicken katsu curry\npanko. sticky white rice. katsu curry sauce. dressed salad. japanese pickles\n\u00a316.90\n113 | korean barbecue brisket bao buns\ntwo fluffy, pillowy buns. beef brisket. fresh asian slaw. sriracha vegan mayo\n\u00a39.20\n89 | grilled duck donburi\nteriyaki sauce. carrots. mangetout. sweet potato. cucumber. onion. fried egg. kimchee. sticky white rice\n\u00a319.90\n20 | grilled chicken ramen\nmarinated chicken. grilled noodles. rich chicken broth. seasonal greens. menma. spring onion\n\u00a315.80\n30 | tantanmen beef brisket ramen\nramen noodles. extra rich chicken broth. menma. kimchee. spring onion. coriander. chilli oil. tea-stained egg\n\u00a318.80\n**new** fresh juices\nnutrient powerhouses squeezed and freshly poured\n06 | kick start\nstrawberry. apple. mint. lemon\n\u00a37.20\nVeganVegetarian\n05 | high five\nmelon. pineapple. lemon. apple. orange juice\n\u00a37.20\nVegetarian\n08 | tropical\nmango. apple. orange juice\n\u00a37.20\n13 | repair\nkale. apple. lime. pear\n\u00a37.20\nVegan\n02 | fruit\napple. orange. passion fruit\n\u00a37.20\n10 | blueberry spice\nblueberry, apple and carrot with a taste of ginger\n\u00a37.20\nVegan\n11 | positive\npineapple. lime. spinach. cucumber. apple\n\u00a37.20\nVegan\n14 | power\nspinac",
-            "notices": [
-              {
-                "text": "7705 | coke\n\n330ml\n\n1\nAdd to order\n\u00a32.95",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a32.95"
-                ],
-                "has_inputs": false
-              }
-            ]
-          },
-          {
-            "phase": "basket_added",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\n7705 | coke\n\u00a32.95\n1\nSubtotal\n\u00a32.95\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a36.24\nAdd special instructions\nCheckout\nIndulge in Chicken Katsu Curry: Crispy panko-coated chicken, curry sauce, rice & salad just \u00a316.90!\nEnjoy our Ramen noodles in different flavours from \u00a315.80!\nTop Selling Items\n**new** fresh juices\nbao buns\ngyoza\nsmall plates big flavour\nlighter bites\niconic curries\ndonburi rice bowls\nramen\nteppanyaki\nvibrant salads\nvegan mains\nchopsticks + napkins\nkids\nextras\nextra sauces\ndesserts\nsoft drinks\nbeer + cider\nred wine\nwhite wine\nrose wine\nsparkling wine\nTop Selling Items\nA quick look at our top sellers chosen by you!\n71 | chicken katsu curry\npanko. sticky white rice. katsu curry sauce. dressed salad. japanese pickles\n\u00a316.90\n113 | korean barbecue brisket bao buns\ntwo fluffy, pillowy buns. beef brisket. fresh asian slaw. sriracha vegan mayo\n\u00a39.20\n89 | grilled duck donburi\nteriyaki sauce. carrots. mangetout. sweet potato. cucumber. onion. fried egg. kimchee. sticky white rice\n\u00a319.90\n20 | grilled chicken ramen\nmarinated chicken. grilled noodles. rich chicken broth. seasonal greens. menma. spring onion\n\u00a315.80\n30 | tantanmen beef brisket ramen\nramen noodles. extra rich chicken broth. menma. kimchee. spring onion. coriander. chilli oil. tea-stained egg\n\u00a318.80\n**new** fresh juices\nnutrient powerhouses squeezed and freshly poured\n06 | kick start\nstrawberry. apple. mint. lemon\n\u00a37.20\nVeganVegetarian\n05 | high five\nmelon. pineapple. lemon. apple. orange juice\n\u00a37.20\nVegetarian\n08 | tropical\nmango. apple. orange juice\n\u00a37.20\n13 | repair\nkale. apple. lime. pear\n\u00a37.20\nVegan\n02 | fruit\napple. orange. passion fruit\n\u00a37.20\n10 | blueberry spice\nblueberry, apple and carrot with a taste of g",
-            "notices": []
-          }
-        ],
-        "item": "7705 | coke",
-        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
-      }
-    },
-    {
       "name": "Vinopolis Gastrobar",
       "status": "open",
       "notice": "",
@@ -290,6 +221,75 @@
           }
         ],
         "item": "Pepsi",
+        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
+      }
+    },
+    {
+      "name": "Burger King",
+      "status": "open",
+      "notice": "",
+      "notice_transcript": [
+        {
+          "step": 0,
+          "notices": [
+            {
+              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
+              "buttons": [
+                "Accept all",
+                "Reject non-essential",
+                "Manage cookies",
+                ""
+              ],
+              "has_inputs": false
+            }
+          ],
+          "action": "Reject non-essential"
+        },
+        {
+          "step": 1,
+          "notices": []
+        },
+        {
+          "step": 0,
+          "notices": [],
+          "phase": "after_add"
+        }
+      ],
+      "unresolved_notice": false,
+      "order_button_after_notices": true,
+      "closure_notice_only": false,
+      "stale_closure_notice": false,
+      "basket_probe": {
+        "passed": true,
+        "steps": [
+          {
+            "phase": "before_item",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nGreat news for little foodies! Kid Meals are \u00a35.30 - tasty bites at a tastier price!\nTreat yourself to our NEW Bacon Pop burgers from \u00a311.46!\nTop Selling Items\nSpecial Offers! Medium Meal Deals from \u00a35.40!\nSpecial Offers! 2x Meals + Kids meal for \u00a315!!\nNEW!\nVeggie and Plant Based\nFlame Grilled Burger Meals\nFlame Grilled Burgers (BURGER ONLY)\nCrispy & Tender Chicken Meals\nCrispy & Tender Chicken Burgers (BURGER ONLY)\nKing Junior Meals\nSalads\nSides & Snacks\nDips & Sauces\nDrinks\nBeers\nTop Selling Items\nA quick look at our top sellers chosen by you!\nBacon Pop Burger\nWhopper patty, Butter bacon sauce, Bacon slices, Cheese slices, in a Bacon topped bun. + a small bag of popcorn.\n\u00a311.46\nDouble BACON POP Served with Chips and Drink\nLarge Meal! 2x whopper patties, butter bacon sauce, Bacon slices, Cheese slices, in a Bacon topped bun. + a small bag of popcorn.\n\u00a316.75\nCHICKEN KRISPPER WHITE BBQ BACON Served with Chips and Drink\nLarge Meal, cheese, bacon, white bbq sauce and bbq sauce\n\u00a313.15\nWHOPPER Served with Chips and Drink\nLarger Meal, Mayonnaise, Lettuce, Tomato, Onion, Pickle and ketchup.\n\u00a312.44\nDOUBLE CHEESE BACON XXL Served with Chips and Drink\nLarger Meal, Ketchup, Mustard, Pickle, cheese and bacon.\n\u00a315.55\nSpecial Offers! Medium Meal Deals from \u00a35.40!\nCHICKEN BURGER MEDIUM MEAL Served with Chips and Drink\nThe chicken burger is a mighty tasty chicken patty on a toasted sesame bun, topped with fresh lettuce and creamy mayonnaise.\n\u00a35.40\nCHEESEBURGER MEDIUM MEAL with Chips and Drink\nMedium Meal. Made from 100% beef topped with a slice of cheese, pickles, ketchup and mustard all wrapped up in a sesame seed bun.\n\u00a35.40\nCRISPY CHICKEN MEDIUM MEAL Served with Chips and Drink\nM",
+            "notices": []
+          },
+          {
+            "phase": "item_dialog",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nGreat news for little foodies! Kid Meals are \u00a35.30 - tasty bites at a tastier price!\nTreat yourself to our NEW Bacon Pop burgers from \u00a311.46!\nTop Selling Items\nSpecial Offers! Medium Meal Deals from \u00a35.40!\nSpecial Offers! 2x Meals + Kids meal for \u00a315!!\nNEW!\nVeggie and Plant Based\nFlame Grilled Burger Meals\nFlame Grilled Burgers (BURGER ONLY)\nCrispy & Tender Chicken Meals\nCrispy & Tender Chicken Burgers (BURGER ONLY)\nKing Junior Meals\nSalads\nSides & Snacks\nDips & Sauces\nDrinks\nBeers\nTop Selling Items\nA quick look at our top sellers chosen by you!\nBacon Pop Burger\nWhopper patty, Butter bacon sauce, Bacon slices, Cheese slices, in a Bacon topped bun. + a small bag of popcorn.\n\u00a311.46\nDouble BACON POP Served with Chips and Drink\nLarge Meal! 2x whopper patties, butter bacon sauce, Bacon slices, Cheese slices, in a Bacon topped bun. + a small bag of popcorn.\n\u00a316.75\nCHICKEN KRISPPER WHITE BBQ BACON Served with Chips and Drink\nLarge Meal, cheese, bacon, white bbq sauce and bbq sauce\n\u00a313.15\nWHOPPER Served with Chips and Drink\nLarger Meal, Mayonnaise, Lettuce, Tomato, Onion, Pickle and ketchup.\n\u00a312.44\nDOUBLE CHEESE BACON XXL Served with Chips and Drink\nLarger Meal, Ketchup, Mustard, Pickle, cheese and bacon.\n\u00a315.55\nSpecial Offers! Medium Meal Deals from \u00a35.40!\nCHICKEN BURGER MEDIUM MEAL Served with Chips and Drink\nThe chicken burger is a mighty tasty chicken patty on a toasted sesame bun, topped with fresh lettuce and creamy mayonnaise.\n\u00a35.40\nCHEESEBURGER MEDIUM MEAL with Chips and Drink\nMedium Meal. Made from 100% beef topped with a slice of cheese, pickles, ketchup and mustard all wrapped up in a sesame seed bun.\n\u00a35.40\nCRISPY CHICKEN MEDIUM MEAL Served with Chips and Drink\nM",
+            "notices": [
+              {
+                "text": "Coke\n1\nAdd to order\n\u00a33.30",
+                "buttons": [
+                  "",
+                  "",
+                  "",
+                  "Add to order\n\u00a33.30"
+                ],
+                "has_inputs": false
+              }
+            ]
+          },
+          {
+            "phase": "basket_added",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nCoke\n\u00a33.30\n1\nSubtotal\n\u00a33.30\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a36.59\nAdd special instructions\nCheckout\nGreat news for little foodies! Kid Meals are \u00a35.30 - tasty bites at a tastier price!\nTreat yourself to our NEW Bacon Pop burgers from \u00a311.46!\nTop Selling Items\nSpecial Offers! Medium Meal Deals from \u00a35.40!\nSpecial Offers! 2x Meals + Kids meal for \u00a315!!\nNEW!\nVeggie and Plant Based\nFlame Grilled Burger Meals\nFlame Grilled Burgers (BURGER ONLY)\nCrispy & Tender Chicken Meals\nCrispy & Tender Chicken Burgers (BURGER ONLY)\nKing Junior Meals\nSalads\nSides & Snacks\nDips & Sauces\nDrinks\nBeers\nTop Selling Items\nA quick look at our top sellers chosen by you!\nBacon Pop Burger\nWhopper patty, Butter bacon sauce, Bacon slices, Cheese slices, in a Bacon topped bun. + a small bag of popcorn.\n\u00a311.46\nDouble BACON POP Served with Chips and Drink\nLarge Meal! 2x whopper patties, butter bacon sauce, Bacon slices, Cheese slices, in a Bacon topped bun. + a small bag of popcorn.\n\u00a316.75\nCHICKEN KRISPPER WHITE BBQ BACON Served with Chips and Drink\nLarge Meal, cheese, bacon, white bbq sauce and bbq sauce\n\u00a313.15\nWHOPPER Served with Chips and Drink\nLarger Meal, Mayonnaise, Lettuce, Tomato, Onion, Pickle and ketchup.\n\u00a312.44\nDOUBLE CHEESE BACON XXL Served with Chips and Drink\nLarger Meal, Ketchup, Mustard, Pickle, cheese and bacon.\n\u00a315.55\nSpecial Offers! Medium Meal Deals from \u00a35.40!\nCHICKEN BURGER MEDIUM MEAL Served with Chips and Drink\nThe chicken burger is a mighty tasty chicken patty on a toasted sesame bun, topped with fresh lettuce and creamy mayonnaise.\n\u00a35.40\nCHEESEBURGER MEDIUM MEAL with Chips and Drink\nMedium Meal. Made from 100% beef topped with a slice of cheese, pickles, ketchup and mustard all",
+            "notices": []
+          }
+        ],
+        "item": "Coke",
         "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
       }
     }
@@ -798,9 +798,9 @@
   ],
   "recovery_streak": 0,
   "last_result": "open",
-  "last_confirmed_at": "2026-12-30T21:13:53.381305+01:00",
+  "last_confirmed_at": "2026-12-30T21:15:53.381518+01:00",
   "last_sample_check": {
-    "at": "2026-12-30T21:13:53.381305+01:00",
+    "at": "2026-12-30T21:15:53.381518+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
