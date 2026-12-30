@@ -126,11 +126,6 @@
   ],
   "notification_receipts": [
     {
-      "id": "2026-12-25T22:46:08.592671+01:00:closed",
-      "subject": "Hungry Monkey is STILL not taking orders (22:46)",
-      "delivered_at": "2026-12-25T22:46:41.901549+01:00"
-    },
-    {
       "id": "2026-12-25T22:48:08.594010+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (22:48)",
       "delivered_at": "2026-12-25T22:48:42.610028+01:00"
@@ -624,14 +619,26 @@
       "id": "2026-12-30T20:57:53.380788+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (20:57)",
       "delivered_at": "2026-12-30T20:58:29.629434+01:00"
+    },
+    {
+      "id": "monitor:2026-12-30T20:59:53.324319+01:00:failed",
+      "subject": "Competitor Watch: monitoring problem",
+      "delivered_at": "2026-12-30T21:00:36.094843+01:00"
     }
   ],
   "recovery_streak": 0,
   "last_result": "closed",
   "last_confirmed_at": "2026-12-30T20:57:53.380788+01:00",
   "last_sample_check": {
-    "at": "2026-12-30T20:57:53.380788+01:00",
-    "eligible": true
+    "at": "2026-12-30T20:59:53.380762+01:00",
+    "eligible": false,
+    "exclusions_confirmed": false,
+    "venues": [
+      {
+        "name": "Essaouira",
+        "status": "closed"
+      }
+    ]
   },
   "pending_ops_notifications": [],
   "ops_notification_receipts": [
