@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-30T20:57:53.380788+01:00",
+  "last_observed_at": "2026-12-30T21:01:53.383787+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -50,7 +50,7 @@
       "basket_probe": {}
     },
     {
-      "name": "Boss Kitchen",
+      "name": "Ramsons Supermarket",
       "status": "closed",
       "notice": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.",
       "notice_transcript": [
@@ -87,7 +87,7 @@
       "basket_probe": {}
     },
     {
-      "name": "Mac & Wings by PizzaExpress",
+      "name": "Wagamama",
       "status": "closed",
       "notice": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.",
       "notice_transcript": [
@@ -125,16 +125,6 @@
     }
   ],
   "notification_receipts": [
-    {
-      "id": "2026-12-25T22:48:08.594010+01:00:closed",
-      "subject": "Hungry Monkey is STILL not taking orders (22:48)",
-      "delivered_at": "2026-12-25T22:48:42.610028+01:00"
-    },
-    {
-      "id": "2026-12-25T22:50:08.593054+01:00:closed",
-      "subject": "Hungry Monkey is STILL not taking orders (22:50)",
-      "delivered_at": "2026-12-25T22:50:42.109671+01:00"
-    },
     {
       "id": "2026-12-25T22:52:08.593102+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (22:52)",
@@ -624,21 +614,24 @@
       "id": "monitor:2026-12-30T20:59:53.324319+01:00:failed",
       "subject": "Competitor Watch: monitoring problem",
       "delivered_at": "2026-12-30T21:00:36.094843+01:00"
+    },
+    {
+      "id": "2026-12-30T21:01:53.383787+01:00:closed",
+      "subject": "Hungry Monkey is STILL not taking orders (21:01)",
+      "delivered_at": "2026-12-30T21:02:28.640243+01:00"
+    },
+    {
+      "id": "monitor:2026-12-30T21:01:53.324576+01:00:restored",
+      "subject": "Competitor Watch: monitoring restored",
+      "delivered_at": "2026-12-30T21:02:28.818861+01:00"
     }
   ],
   "recovery_streak": 0,
   "last_result": "closed",
-  "last_confirmed_at": "2026-12-30T20:57:53.380788+01:00",
+  "last_confirmed_at": "2026-12-30T21:01:53.383787+01:00",
   "last_sample_check": {
-    "at": "2026-12-30T20:59:53.380762+01:00",
-    "eligible": false,
-    "exclusions_confirmed": false,
-    "venues": [
-      {
-        "name": "Essaouira",
-        "status": "closed"
-      }
-    ]
+    "at": "2026-12-30T21:01:53.383787+01:00",
+    "eligible": true
   },
   "pending_ops_notifications": [],
   "ops_notification_receipts": [
