@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-30T20:29:15.732613+01:00",
+  "last_observed_at": "2026-12-30T20:31:15.737814+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -156,75 +156,6 @@
       }
     },
     {
-      "name": "OAKBERRY",
-      "status": "open",
-      "notice": "",
-      "notice_transcript": [
-        {
-          "step": 0,
-          "notices": [
-            {
-              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
-              "buttons": [
-                "Accept all",
-                "Reject non-essential",
-                "Manage cookies",
-                ""
-              ],
-              "has_inputs": false
-            }
-          ],
-          "action": "Reject non-essential"
-        },
-        {
-          "step": 1,
-          "notices": []
-        },
-        {
-          "step": 0,
-          "notices": [],
-          "phase": "after_add"
-        }
-      ],
-      "unresolved_notice": false,
-      "order_button_after_notices": true,
-      "closure_notice_only": false,
-      "stale_closure_notice": false,
-      "basket_probe": {
-        "passed": true,
-        "steps": [
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nCreate your perfect blend with Acai Smoothies - Build Your Own from just \u00a310.70!\nExplore our Signature Bowls! Fuel up with our Tiger Bowls and more from only \u00a314.50!\nTop Selling Items\nAcai Bowls (Build Your Own)\nSignature Bowls\nAcai Smoothies (Build Your Own)\nSignature Smoothies (500ml)\nOAK Products\nP\nProtein Shakes\nTop Selling Items\nA quick look at our top sellers chosen by you!\nClassic Bowl (350ml)\nYour CLASSIC is custom made, so please pick unlimited toppings of your preference. For the CLASSIC size (350ml), we suggest up to 5 toppings for a perfect Acai/Toppings ratio.\n\u00a311.90\nWorks Bowl (500ml)\nYour WORKS is custom made, so please pick unlimited toppings of your preference. For the WORKS size (500ml), we suggest up to 6 toppings for a perfect Acai/Toppings ratio.\n\u00a315.90\nThe OAK Bowl (650ml)\nYour OAK is custom made, so please pick unlimited toppings of your preference. For the OAK size (650ml), we suggest up to 7 toppings for a perfect Acai/Toppings ratio.\n\u00a318.90\nPistachio Bowl (500ml)\nA rich and nutty twist a\u00e7a\u00ed with chia pudding, strawberries, granola and a smooth pistachio cream.\nOut of stock\nThe One Bowl (270ml)\nYour ONE bowl is custom made, so please pick the toppings of your preference. For the ONE size (270ml), you can choose 3 toppings for a perfect Acai/Toppings ratio.\n\u00a310.50\nAcai Bowls (Build Your Own)\nBuild your own acai bowl\nThe One Bowl (270ml)\nYour ONE bowl is custom made, so please pick the toppings of your preference. For the ONE size (270ml), you can choose 3 toppings for a perfect Acai/Toppings ratio.\n\u00a310.50\nClassic Bowl (350ml)\nYour CLASSIC is custom made, so please pick unlimited toppings of your preference. For the CLASSIC size (350ml), we su",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nCreate your perfect blend with Acai Smoothies - Build Your Own from just \u00a310.70!\nExplore our Signature Bowls! Fuel up with our Tiger Bowls and more from only \u00a314.50!\nTop Selling Items\nAcai Bowls (Build Your Own)\nSignature Bowls\nAcai Smoothies (Build Your Own)\nSignature Smoothies (500ml)\nOAK Products\nP\nProtein Shakes\nTop Selling Items\nA quick look at our top sellers chosen by you!\nClassic Bowl (350ml)\nYour CLASSIC is custom made, so please pick unlimited toppings of your preference. For the CLASSIC size (350ml), we suggest up to 5 toppings for a perfect Acai/Toppings ratio.\n\u00a311.90\nWorks Bowl (500ml)\nYour WORKS is custom made, so please pick unlimited toppings of your preference. For the WORKS size (500ml), we suggest up to 6 toppings for a perfect Acai/Toppings ratio.\n\u00a315.90\nThe OAK Bowl (650ml)\nYour OAK is custom made, so please pick unlimited toppings of your preference. For the OAK size (650ml), we suggest up to 7 toppings for a perfect Acai/Toppings ratio.\n\u00a318.90\nPistachio Bowl (500ml)\nA rich and nutty twist a\u00e7a\u00ed with chia pudding, strawberries, granola and a smooth pistachio cream.\nOut of stock\nThe One Bowl (270ml)\nYour ONE bowl is custom made, so please pick the toppings of your preference. For the ONE size (270ml), you can choose 3 toppings for a perfect Acai/Toppings ratio.\n\u00a310.50\nAcai Bowls (Build Your Own)\nBuild your own acai bowl\nThe One Bowl (270ml)\nYour ONE bowl is custom made, so please pick the toppings of your preference. For the ONE size (270ml), you can choose 3 toppings for a perfect Acai/Toppings ratio.\n\u00a310.50\nClassic Bowl (350ml)\nYour CLASSIC is custom made, so please pick unlimited toppings of your preference. For the CLASSIC size (350ml), we su",
-            "notices": [
-              {
-                "text": "Classic Bowl (350ml)\n\nYour CLASSIC is custom made, so please pick unlimited toppings of your preference. For the CLASSIC size (350ml), we suggest up to 5 toppings for a perfect Acai/Toppings ratio.\n\nFruits\nSelect up to 9 options\n0/9\nBanana\nKiwi\nChopped Dates\nOut of stock\nMango Puree\nStrawberries\nGoji Berries\nBlueberries\n\u00a31.20\nRaspberries\n\u00a31.20\nPassion Fruit\n\u00a31.20\nNuts & Seeds\nSelect up to 5 options\n0/5\nPumpkin Seeds\nHemp Seeds\nSliced Almonds\nPa\u00e7oca Zero\nOut of stock\nCreamy\nSelect up to 9 options\n0/9\nCondensed Milk\nOut of stock\nPowdered Milk\nPeanut Butter\nAlmond Butter\n\u00a31.20\nChia Pudding\nOut of stock\nNatural Yoghurt\nPistachio Cream\nOut of stock\nHazelnut Choco Cream\nOut of stock\nHoney\nCrunchy\nSelect up to 6 options\n0/6\nGranola\nGranola Signature\nSweet Toasted Coconut Chips\n\u00a31.20\nCacao Nibs\nOut of stock\nOAK Boosters\nSelect up to 3 options\n0/3\nWhey Protein\nOut of stock\nVegan Protein\n\u00a32.50\nCollagen\n\u00a32.50\n1\nAdd to order\n\u00a311.90",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a311.90"
-                ],
-                "has_inputs": false
-              }
-            ]
-          },
-          {
-            "phase": "basket_added",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nClassic Bowl (350ml)\n\u00a311.90\n1\nSubtotal\n\u00a311.90\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a315.19\nAdd special instructions\nCheckout\nCreate your perfect blend with Acai Smoothies - Build Your Own from just \u00a310.70!\nExplore our Signature Bowls! Fuel up with our Tiger Bowls and more from only \u00a314.50!\nTop Selling Items\nAcai Bowls (Build Your Own)\nSignature Bowls\nAcai Smoothies (Build Your Own)\nSignature Smoothies (500ml)\nOAK Products\nP\nProtein Shakes\nTop Selling Items\nA quick look at our top sellers chosen by you!\n1\nClassic Bowl (350ml)\nYour CLASSIC is custom made, so please pick unlimited toppings of your preference. For the CLASSIC size (350ml), we suggest up to 5 toppings for a perfect Acai/Toppings ratio.\n\u00a311.90\nWorks Bowl (500ml)\nYour WORKS is custom made, so please pick unlimited toppings of your preference. For the WORKS size (500ml), we suggest up to 6 toppings for a perfect Acai/Toppings ratio.\n\u00a315.90\nThe OAK Bowl (650ml)\nYour OAK is custom made, so please pick unlimited toppings of your preference. For the OAK size (650ml), we suggest up to 7 toppings for a perfect Acai/Toppings ratio.\n\u00a318.90\nPistachio Bowl (500ml)\nA rich and nutty twist a\u00e7a\u00ed with chia pudding, strawberries, granola and a smooth pistachio cream.\nOut of stock\nThe One Bowl (270ml)\nYour ONE bowl is custom made, so please pick the toppings of your preference. For the ONE size (270ml), you can choose 3 toppings for a perfect Acai/Toppings ratio.\n\u00a310.50\nAcai Bowls (Build Your Own)\nBuild your own acai bowl\nThe One Bowl (270ml)\nYour ONE bowl is custom made, so please pick the toppings of your preference. For the ONE size (270ml), you can choose 3 toppings for a perfect Acai/Toppings ratio.\n\u00a310.50\n1\nClassic Bowl (350ml)",
-            "notices": []
-          }
-        ],
-        "item": "Classic Bowl (350ml)",
-        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
-      }
-    },
-    {
       "name": "Boss Kitchen",
       "status": "open",
       "notice": "",
@@ -290,6 +221,295 @@
           }
         ],
         "item": "Coke 330ml",
+        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
+      }
+    },
+    {
+      "name": "Mac & Wings by PizzaExpress",
+      "status": "unknown",
+      "notice": "",
+      "notice_transcript": [
+        {
+          "step": 0,
+          "notices": [
+            {
+              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
+              "buttons": [
+                "Accept all",
+                "Reject non-essential",
+                "Manage cookies",
+                ""
+              ],
+              "has_inputs": false
+            }
+          ],
+          "action": "Reject non-essential"
+        },
+        {
+          "step": 1,
+          "notices": []
+        }
+      ],
+      "unresolved_notice": false,
+      "order_button_after_notices": true,
+      "closure_notice_only": false,
+      "stale_closure_notice": false,
+      "basket_probe": {
+        "passed": false,
+        "steps": [
+          {
+            "phase": "before_item",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nCraving some crunch? Choose 5 or 10 Breadcrumb-coated Chicken Tenders with dip from \u00a37.50!\nIrresistible oven-baked Wings, topped with fresh parsley only from \u00a38.50!\nTop Selling Items\nMac & Wings\nLoaded Mac & Cheese\nChicken Wings\nButtermilk Chicken Tenders\nPotato Bites\nSides\nDips\nSoft Drinks\nDesserts\nBeer & Cider\nRed Wines\nWhite Wines\nRose Wines\nProsecco & Champagne\nTop Selling Items\nA quick look at our top sellers chosen by you!\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\n5 Chicken Tenders\n\u00a37.50\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\n6 Hot Honey Wings\nThe Hot & Sweet Ones - Drizzled with Hot Honey\n\u00a38.50\nGluten Free\nMac & Wings\nThe clue is in the name\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\nLoaded Mac & Cheese\nMac oozing with mozzarella, Cheddar & Gran Milano cheese sauce, garlic oil & crispy breadcrumbs\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\nNduja Mac\nThe Spicy Sausage One - Our Classic Mac with plenty of hot Nduja\n\u00a312.20\nMushroom Mac\nThe Shroomy & Gooey One - Chock-full of chestnut mushrooms\n\u00a312.20\nVegetarian\nChicken Wings\nIrresistible oven-baked wings, topped with fresh parsley\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\n12 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a313.75\nGluten Free",
+            "notices": []
+          },
+          {
+            "phase": "item_dialog",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nCraving some crunch? Choose 5 or 10 Breadcrumb-coated Chicken Tenders with dip from \u00a37.50!\nIrresistible oven-baked Wings, topped with fresh parsley only from \u00a38.50!\nTop Selling Items\nMac & Wings\nLoaded Mac & Cheese\nChicken Wings\nButtermilk Chicken Tenders\nPotato Bites\nSides\nDips\nSoft Drinks\nDesserts\nBeer & Cider\nRed Wines\nWhite Wines\nRose Wines\nProsecco & Champagne\nTop Selling Items\nA quick look at our top sellers chosen by you!\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\n5 Chicken Tenders\n\u00a37.50\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\n6 Hot Honey Wings\nThe Hot & Sweet Ones - Drizzled with Hot Honey\n\u00a38.50\nGluten Free\nMac & Wings\nThe clue is in the name\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\nLoaded Mac & Cheese\nMac oozing with mozzarella, Cheddar & Gran Milano cheese sauce, garlic oil & crispy breadcrumbs\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\nNduja Mac\nThe Spicy Sausage One - Our Classic Mac with plenty of hot Nduja\n\u00a312.20\nMushroom Mac\nThe Shroomy & Gooey One - Chock-full of chestnut mushrooms\n\u00a312.20\nVegetarian\nChicken Wings\nIrresistible oven-baked wings, topped with fresh parsley\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\n12 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a313.75\nGluten Free",
+            "notices": [
+              {
+                "text": "Classic Mac\n\nThe Cheesy & Crispy One - All. The. Cheese.\n\nVegetarian\nChoose your Pasta\nSelect 1 option\nClassic Mac\n1118 kcal\nClassic Mac - Gluten-Free Fusilli\n1076 kcal\n1\nAdd to order\n\u00a311.65",
+                "buttons": [
+                  "",
+                  "",
+                  "",
+                  "Add to order\n\u00a311.65"
+                ],
+                "has_inputs": false
+              }
+            ]
+          },
+          {
+            "phase": "skip_item",
+            "item": "Classic Mac",
+            "reason": "pre-order or required choices or disabled add"
+          },
+          {
+            "phase": "before_item",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nCraving some crunch? Choose 5 or 10 Breadcrumb-coated Chicken Tenders with dip from \u00a37.50!\nIrresistible oven-baked Wings, topped with fresh parsley only from \u00a38.50!\nTop Selling Items\nMac & Wings\nLoaded Mac & Cheese\nChicken Wings\nButtermilk Chicken Tenders\nPotato Bites\nSides\nDips\nSoft Drinks\nDesserts\nBeer & Cider\nRed Wines\nWhite Wines\nRose Wines\nProsecco & Champagne\nTop Selling Items\nA quick look at our top sellers chosen by you!\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\n5 Chicken Tenders\n\u00a37.50\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\n6 Hot Honey Wings\nThe Hot & Sweet Ones - Drizzled with Hot Honey\n\u00a38.50\nGluten Free\nMac & Wings\nThe clue is in the name\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\nLoaded Mac & Cheese\nMac oozing with mozzarella, Cheddar & Gran Milano cheese sauce, garlic oil & crispy breadcrumbs\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\nNduja Mac\nThe Spicy Sausage One - Our Classic Mac with plenty of hot Nduja\n\u00a312.20\nMushroom Mac\nThe Shroomy & Gooey One - Chock-full of chestnut mushrooms\n\u00a312.20\nVegetarian\nChicken Wings\nIrresistible oven-baked wings, topped with fresh parsley\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\n12 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a313.75\nGluten Free",
+            "notices": []
+          },
+          {
+            "phase": "item_dialog",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nCraving some crunch? Choose 5 or 10 Breadcrumb-coated Chicken Tenders with dip from \u00a37.50!\nIrresistible oven-baked Wings, topped with fresh parsley only from \u00a38.50!\nTop Selling Items\nMac & Wings\nLoaded Mac & Cheese\nChicken Wings\nButtermilk Chicken Tenders\nPotato Bites\nSides\nDips\nSoft Drinks\nDesserts\nBeer & Cider\nRed Wines\nWhite Wines\nRose Wines\nProsecco & Champagne\nTop Selling Items\nA quick look at our top sellers chosen by you!\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\n5 Chicken Tenders\n\u00a37.50\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\n6 Hot Honey Wings\nThe Hot & Sweet Ones - Drizzled with Hot Honey\n\u00a38.50\nGluten Free\nMac & Wings\nThe clue is in the name\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\nLoaded Mac & Cheese\nMac oozing with mozzarella, Cheddar & Gran Milano cheese sauce, garlic oil & crispy breadcrumbs\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\nNduja Mac\nThe Spicy Sausage One - Our Classic Mac with plenty of hot Nduja\n\u00a312.20\nMushroom Mac\nThe Shroomy & Gooey One - Chock-full of chestnut mushrooms\n\u00a312.20\nVegetarian\nChicken Wings\nIrresistible oven-baked wings, topped with fresh parsley\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\n12 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a313.75\nGluten Free",
+            "notices": [
+              {
+                "text": "Pepperoni & Jalape\u00f1o Mac\n\nThe Fiery & Smoky One - Packing heat\u200b\n\nChoose your Pasta\nSelect 1 option\nPepperoni & Jalape\u00f1o \u200bMac\n1220 kcal\nPepperoni & Jalape\u00f1o Mac - Gluten-Free Fusilli\n1178 kcal\n1\nAdd to order\n\u00a312.20",
+                "buttons": [
+                  "",
+                  "",
+                  "",
+                  "Add to order\n\u00a312.20"
+                ],
+                "has_inputs": false
+              }
+            ]
+          },
+          {
+            "phase": "skip_item",
+            "item": "Pepperoni & Jalape\u00f1o Mac",
+            "reason": "pre-order or required choices or disabled add"
+          },
+          {
+            "phase": "before_item",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nCraving some crunch? Choose 5 or 10 Breadcrumb-coated Chicken Tenders with dip from \u00a37.50!\nIrresistible oven-baked Wings, topped with fresh parsley only from \u00a38.50!\nTop Selling Items\nMac & Wings\nLoaded Mac & Cheese\nChicken Wings\nButtermilk Chicken Tenders\nPotato Bites\nSides\nDips\nSoft Drinks\nDesserts\nBeer & Cider\nRed Wines\nWhite Wines\nRose Wines\nProsecco & Champagne\nTop Selling Items\nA quick look at our top sellers chosen by you!\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\n5 Chicken Tenders\n\u00a37.50\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\n6 Hot Honey Wings\nThe Hot & Sweet Ones - Drizzled with Hot Honey\n\u00a38.50\nGluten Free\nMac & Wings\nThe clue is in the name\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\nLoaded Mac & Cheese\nMac oozing with mozzarella, Cheddar & Gran Milano cheese sauce, garlic oil & crispy breadcrumbs\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\nNduja Mac\nThe Spicy Sausage One - Our Classic Mac with plenty of hot Nduja\n\u00a312.20\nMushroom Mac\nThe Shroomy & Gooey One - Chock-full of chestnut mushrooms\n\u00a312.20\nVegetarian\nChicken Wings\nIrresistible oven-baked wings, topped with fresh parsley\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\n12 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a313.75\nGluten Free",
+            "notices": []
+          },
+          {
+            "phase": "item_dialog",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nCraving some crunch? Choose 5 or 10 Breadcrumb-coated Chicken Tenders with dip from \u00a37.50!\nIrresistible oven-baked Wings, topped with fresh parsley only from \u00a38.50!\nTop Selling Items\nMac & Wings\nLoaded Mac & Cheese\nChicken Wings\nButtermilk Chicken Tenders\nPotato Bites\nSides\nDips\nSoft Drinks\nDesserts\nBeer & Cider\nRed Wines\nWhite Wines\nRose Wines\nProsecco & Champagne\nTop Selling Items\nA quick look at our top sellers chosen by you!\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\n5 Chicken Tenders\n\u00a37.50\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\n6 Hot Honey Wings\nThe Hot & Sweet Ones - Drizzled with Hot Honey\n\u00a38.50\nGluten Free\nMac & Wings\nThe clue is in the name\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\nLoaded Mac & Cheese\nMac oozing with mozzarella, Cheddar & Gran Milano cheese sauce, garlic oil & crispy breadcrumbs\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\nNduja Mac\nThe Spicy Sausage One - Our Classic Mac with plenty of hot Nduja\n\u00a312.20\nMushroom Mac\nThe Shroomy & Gooey One - Chock-full of chestnut mushrooms\n\u00a312.20\nVegetarian\nChicken Wings\nIrresistible oven-baked wings, topped with fresh parsley\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\n12 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a313.75\nGluten Free",
+            "notices": [
+              {
+                "text": "5 Chicken Tenders\n\n363 kcal\n\nChoose your Dip\nSelect 1 option\nAdd Sweet & Smokey BBQ Dip\n44 kcal\nAdd Spicy Tomato & Chilli Dip\n36 kcal\nAdd Garlic & Herb Dip\n197 kcal\nAdd Pesto Dip\nNo Dip\n1\nAdd to order\n\u00a37.50",
+                "buttons": [
+                  "",
+                  "",
+                  "",
+                  "Add to order\n\u00a37.50"
+                ],
+                "has_inputs": false
+              }
+            ]
+          },
+          {
+            "phase": "skip_item",
+            "item": "5 Chicken Tenders",
+            "reason": "pre-order or required choices or disabled add"
+          },
+          {
+            "phase": "before_item",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nCraving some crunch? Choose 5 or 10 Breadcrumb-coated Chicken Tenders with dip from \u00a37.50!\nIrresistible oven-baked Wings, topped with fresh parsley only from \u00a38.50!\nTop Selling Items\nMac & Wings\nLoaded Mac & Cheese\nChicken Wings\nButtermilk Chicken Tenders\nPotato Bites\nSides\nDips\nSoft Drinks\nDesserts\nBeer & Cider\nRed Wines\nWhite Wines\nRose Wines\nProsecco & Champagne\nTop Selling Items\nA quick look at our top sellers chosen by you!\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\n5 Chicken Tenders\n\u00a37.50\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\n6 Hot Honey Wings\nThe Hot & Sweet Ones - Drizzled with Hot Honey\n\u00a38.50\nGluten Free\nMac & Wings\nThe clue is in the name\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\nLoaded Mac & Cheese\nMac oozing with mozzarella, Cheddar & Gran Milano cheese sauce, garlic oil & crispy breadcrumbs\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\nNduja Mac\nThe Spicy Sausage One - Our Classic Mac with plenty of hot Nduja\n\u00a312.20\nMushroom Mac\nThe Shroomy & Gooey One - Chock-full of chestnut mushrooms\n\u00a312.20\nVegetarian\nChicken Wings\nIrresistible oven-baked wings, topped with fresh parsley\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\n12 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a313.75\nGluten Free",
+            "notices": []
+          },
+          {
+            "phase": "item_dialog",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nCraving some crunch? Choose 5 or 10 Breadcrumb-coated Chicken Tenders with dip from \u00a37.50!\nIrresistible oven-baked Wings, topped with fresh parsley only from \u00a38.50!\nTop Selling Items\nMac & Wings\nLoaded Mac & Cheese\nChicken Wings\nButtermilk Chicken Tenders\nPotato Bites\nSides\nDips\nSoft Drinks\nDesserts\nBeer & Cider\nRed Wines\nWhite Wines\nRose Wines\nProsecco & Champagne\nTop Selling Items\nA quick look at our top sellers chosen by you!\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\n5 Chicken Tenders\n\u00a37.50\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\n6 Hot Honey Wings\nThe Hot & Sweet Ones - Drizzled with Hot Honey\n\u00a38.50\nGluten Free\nMac & Wings\nThe clue is in the name\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\nLoaded Mac & Cheese\nMac oozing with mozzarella, Cheddar & Gran Milano cheese sauce, garlic oil & crispy breadcrumbs\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\nNduja Mac\nThe Spicy Sausage One - Our Classic Mac with plenty of hot Nduja\n\u00a312.20\nMushroom Mac\nThe Shroomy & Gooey One - Chock-full of chestnut mushrooms\n\u00a312.20\nVegetarian\nChicken Wings\nIrresistible oven-baked wings, topped with fresh parsley\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\n12 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a313.75\nGluten Free",
+            "notices": [
+              {
+                "text": "Truffle Mac\n\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\nChoose your Pasta\nSelect 1 option\nTruffle \u200bMac\nTruffle Mac - Gluten-Free Fusilli\n1\nAdd to order\n\u00a312.20",
+                "buttons": [
+                  "",
+                  "",
+                  "",
+                  "Add to order\n\u00a312.20"
+                ],
+                "has_inputs": false
+              }
+            ]
+          },
+          {
+            "phase": "skip_item",
+            "item": "Truffle Mac",
+            "reason": "pre-order or required choices or disabled add"
+          },
+          {
+            "phase": "before_item",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nCraving some crunch? Choose 5 or 10 Breadcrumb-coated Chicken Tenders with dip from \u00a37.50!\nIrresistible oven-baked Wings, topped with fresh parsley only from \u00a38.50!\nTop Selling Items\nMac & Wings\nLoaded Mac & Cheese\nChicken Wings\nButtermilk Chicken Tenders\nPotato Bites\nSides\nDips\nSoft Drinks\nDesserts\nBeer & Cider\nRed Wines\nWhite Wines\nRose Wines\nProsecco & Champagne\nTop Selling Items\nA quick look at our top sellers chosen by you!\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\n5 Chicken Tenders\n\u00a37.50\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\n6 Hot Honey Wings\nThe Hot & Sweet Ones - Drizzled with Hot Honey\n\u00a38.50\nGluten Free\nMac & Wings\nThe clue is in the name\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\nLoaded Mac & Cheese\nMac oozing with mozzarella, Cheddar & Gran Milano cheese sauce, garlic oil & crispy breadcrumbs\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\nNduja Mac\nThe Spicy Sausage One - Our Classic Mac with plenty of hot Nduja\n\u00a312.20\nMushroom Mac\nThe Shroomy & Gooey One - Chock-full of chestnut mushrooms\n\u00a312.20\nVegetarian\nChicken Wings\nIrresistible oven-baked wings, topped with fresh parsley\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\n12 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a313.75\nGluten Free",
+            "notices": []
+          },
+          {
+            "phase": "item_dialog",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nCraving some crunch? Choose 5 or 10 Breadcrumb-coated Chicken Tenders with dip from \u00a37.50!\nIrresistible oven-baked Wings, topped with fresh parsley only from \u00a38.50!\nTop Selling Items\nMac & Wings\nLoaded Mac & Cheese\nChicken Wings\nButtermilk Chicken Tenders\nPotato Bites\nSides\nDips\nSoft Drinks\nDesserts\nBeer & Cider\nRed Wines\nWhite Wines\nRose Wines\nProsecco & Champagne\nTop Selling Items\nA quick look at our top sellers chosen by you!\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\n5 Chicken Tenders\n\u00a37.50\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\n6 Hot Honey Wings\nThe Hot & Sweet Ones - Drizzled with Hot Honey\n\u00a38.50\nGluten Free\nMac & Wings\nThe clue is in the name\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\nLoaded Mac & Cheese\nMac oozing with mozzarella, Cheddar & Gran Milano cheese sauce, garlic oil & crispy breadcrumbs\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\nNduja Mac\nThe Spicy Sausage One - Our Classic Mac with plenty of hot Nduja\n\u00a312.20\nMushroom Mac\nThe Shroomy & Gooey One - Chock-full of chestnut mushrooms\n\u00a312.20\nVegetarian\nChicken Wings\nIrresistible oven-baked wings, topped with fresh parsley\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\n12 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a313.75\nGluten Free",
+            "notices": [
+              {
+                "text": "6 Hot Honey Wings\n\nThe Hot & Sweet Ones - Drizzled with Hot Honey586 kcal\n\nGluten Free\nChoose your Dip\nSelect 1 option\nAdd Sweet & Smokey BBQ Dip\n44 kcal\nAdd Spicy Tomato & Chilli Dip\n36 kcal\nAdd Garlic & Herb Dip\n197 kcal\nAdd Pesto Dip\nNo Dip\n1\nAdd to order\n\u00a38.50",
+                "buttons": [
+                  "",
+                  "",
+                  "",
+                  "Add to order\n\u00a38.50"
+                ],
+                "has_inputs": false
+              }
+            ]
+          },
+          {
+            "phase": "skip_item",
+            "item": "6 Hot Honey Wings",
+            "reason": "pre-order or required choices or disabled add"
+          },
+          {
+            "phase": "before_item",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nCraving some crunch? Choose 5 or 10 Breadcrumb-coated Chicken Tenders with dip from \u00a37.50!\nIrresistible oven-baked Wings, topped with fresh parsley only from \u00a38.50!\nTop Selling Items\nMac & Wings\nLoaded Mac & Cheese\nChicken Wings\nButtermilk Chicken Tenders\nPotato Bites\nSides\nDips\nSoft Drinks\nDesserts\nBeer & Cider\nRed Wines\nWhite Wines\nRose Wines\nProsecco & Champagne\nTop Selling Items\nA quick look at our top sellers chosen by you!\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\n5 Chicken Tenders\n\u00a37.50\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\n6 Hot Honey Wings\nThe Hot & Sweet Ones - Drizzled with Hot Honey\n\u00a38.50\nGluten Free\nMac & Wings\nThe clue is in the name\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\nLoaded Mac & Cheese\nMac oozing with mozzarella, Cheddar & Gran Milano cheese sauce, garlic oil & crispy breadcrumbs\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\nNduja Mac\nThe Spicy Sausage One - Our Classic Mac with plenty of hot Nduja\n\u00a312.20\nMushroom Mac\nThe Shroomy & Gooey One - Chock-full of chestnut mushrooms\n\u00a312.20\nVegetarian\nChicken Wings\nIrresistible oven-baked wings, topped with fresh parsley\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\n12 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a313.75\nGluten Free",
+            "notices": []
+          },
+          {
+            "phase": "item_dialog",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nCraving some crunch? Choose 5 or 10 Breadcrumb-coated Chicken Tenders with dip from \u00a37.50!\nIrresistible oven-baked Wings, topped with fresh parsley only from \u00a38.50!\nTop Selling Items\nMac & Wings\nLoaded Mac & Cheese\nChicken Wings\nButtermilk Chicken Tenders\nPotato Bites\nSides\nDips\nSoft Drinks\nDesserts\nBeer & Cider\nRed Wines\nWhite Wines\nRose Wines\nProsecco & Champagne\nTop Selling Items\nA quick look at our top sellers chosen by you!\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\n5 Chicken Tenders\n\u00a37.50\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\n6 Hot Honey Wings\nThe Hot & Sweet Ones - Drizzled with Hot Honey\n\u00a38.50\nGluten Free\nMac & Wings\nThe clue is in the name\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\nLoaded Mac & Cheese\nMac oozing with mozzarella, Cheddar & Gran Milano cheese sauce, garlic oil & crispy breadcrumbs\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\nNduja Mac\nThe Spicy Sausage One - Our Classic Mac with plenty of hot Nduja\n\u00a312.20\nMushroom Mac\nThe Shroomy & Gooey One - Chock-full of chestnut mushrooms\n\u00a312.20\nVegetarian\nChicken Wings\nIrresistible oven-baked wings, topped with fresh parsley\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\n12 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a313.75\nGluten Free",
+            "notices": [
+              {
+                "text": "6 BBQ Wings\n\nThe Saucy & Sticky Ones - Drenched in BBQ sauce532 kcal\n\nGluten Free\nChoose your Dip\nSelect 1 option\nAdd Sweet & Smokey BBQ Dip\n44 kcal\nAdd Spicy Tomato & Chilli Dip\n36 kcal\nAdd Garlic & Herb Dip\n197 kcal\nAdd Pesto Dip\nNo Dip\n1\nAdd to order\n\u00a38.50",
+                "buttons": [
+                  "",
+                  "",
+                  "",
+                  "Add to order\n\u00a38.50"
+                ],
+                "has_inputs": false
+              }
+            ]
+          },
+          {
+            "phase": "skip_item",
+            "item": "6 BBQ Wings",
+            "reason": "pre-order or required choices or disabled add"
+          }
+        ],
+        "item": null,
+        "reason": "no eligible simple item or addition to basket could not be verified"
+      }
+    },
+    {
+      "name": "Pizza Express",
+      "status": "open",
+      "notice": "",
+      "notice_transcript": [
+        {
+          "step": 0,
+          "notices": [
+            {
+              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
+              "buttons": [
+                "Accept all",
+                "Reject non-essential",
+                "Manage cookies",
+                ""
+              ],
+              "has_inputs": false
+            }
+          ],
+          "action": "Reject non-essential"
+        },
+        {
+          "step": 1,
+          "notices": []
+        },
+        {
+          "step": 0,
+          "notices": [],
+          "phase": "after_add"
+        }
+      ],
+      "unresolved_notice": false,
+      "order_button_after_notices": true,
+      "closure_notice_only": false,
+      "stale_closure_notice": false,
+      "basket_probe": {
+        "passed": true,
+        "steps": [
+          {
+            "phase": "before_item",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nCraving something tasty? Grab our famous Dough Balls like hot honey or 'nduja for \u00a37.50!\nLegendary & loaded with flavour - Leggera Pizzas with the iconic salad-filled centre from \u00a314.45!\nTop Selling Items\nStarters & Sides\nDough Balls\nClassic Pizzas\n13 inch Large Classic Pizzas\nRomana Pizzas\nCalzone & Calabrese Pizza\nLeggera Pizzas\nSalads\nPastas\nKids Piccolo menu\nDips\nDesserts\nSoft Drinks\nBeer & Cider\nRed Wines\nWhite Wines\nRose Wines\nProsecco & Champagne\nTop Selling Items\nA quick look at our top sellers chosen by you!\nMargherita Classic\nMozzarella, Tomato. The hero here is our passata. Its been lovingly made using 100% Italian tomatoes by the Greci family in Parma since 1987. Truly the taste of PizzaExpress\n\u00a311.45\nVegetarian\nDough Balls 'Pizza Express' (v)\nWith our famous garlic butter. Freshly made daily using creamy butter and whole crushed garlic\n\u00a35.95\nVegetarian\nAmerican Classic\nOn the menu since day one with the finest pepperoni, mozzarella and tomato\n\u00a313.45\nCrispy Chicken Buddha Bowl\nMixed grains, roasted and baby tomatoes, spinach, rocket with balsamic dressing and spiced toasted seeds with warm breaded chicken breast\n\u00a313.95\nStarters & Sides\nMarinated Green Olives\n\u00a32.95\nGluten FreeVeganVegetarian\nGordal premium Green Olives\n\u00a33.95\nGluten FreeVeganVegetarian\nSundried Tomatoes\nMarinated in sunflower oil and herbs, packed with flavour\n\u00a33.95\nGluten FreeVeganVegetarian\nNew! Meatballs Al Forno\nBeef meatballs baked in a spiced bolognese sauce, chilli flakes & parsley served with dough sticks\n\u00a38.25\nGarlic Mushrooms (v) ask for (Ve)\nSucculent mushrooms, baked with herbs and plenty of garlic, topped with parsley and fresh goats cheese, drizzled with sweet balsamic syrup.",
+            "notices": []
+          },
+          {
+            "phase": "item_dialog",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nCraving something tasty? Grab our famous Dough Balls like hot honey or 'nduja for \u00a37.50!\nLegendary & loaded with flavour - Leggera Pizzas with the iconic salad-filled centre from \u00a314.45!\nTop Selling Items\nStarters & Sides\nDough Balls\nClassic Pizzas\n13 inch Large Classic Pizzas\nRomana Pizzas\nCalzone & Calabrese Pizza\nLeggera Pizzas\nSalads\nPastas\nKids Piccolo menu\nDips\nDesserts\nSoft Drinks\nBeer & Cider\nRed Wines\nWhite Wines\nRose Wines\nProsecco & Champagne\nTop Selling Items\nA quick look at our top sellers chosen by you!\nMargherita Classic\nMozzarella, Tomato. The hero here is our passata. Its been lovingly made using 100% Italian tomatoes by the Greci family in Parma since 1987. Truly the taste of PizzaExpress\n\u00a311.45\nVegetarian\nDough Balls 'Pizza Express' (v)\nWith our famous garlic butter. Freshly made daily using creamy butter and whole crushed garlic\n\u00a35.95\nVegetarian\nAmerican Classic\nOn the menu since day one with the finest pepperoni, mozzarella and tomato\n\u00a313.45\nCrispy Chicken Buddha Bowl\nMixed grains, roasted and baby tomatoes, spinach, rocket with balsamic dressing and spiced toasted seeds with warm breaded chicken breast\n\u00a313.95\nStarters & Sides\nMarinated Green Olives\n\u00a32.95\nGluten FreeVeganVegetarian\nGordal premium Green Olives\n\u00a33.95\nGluten FreeVeganVegetarian\nSundried Tomatoes\nMarinated in sunflower oil and herbs, packed with flavour\n\u00a33.95\nGluten FreeVeganVegetarian\nNew! Meatballs Al Forno\nBeef meatballs baked in a spiced bolognese sauce, chilli flakes & parsley served with dough sticks\n\u00a38.25\nGarlic Mushrooms (v) ask for (Ve)\nSucculent mushrooms, baked with herbs and plenty of garlic, topped with parsley and fresh goats cheese, drizzled with sweet balsamic syrup.",
+            "notices": [
+              {
+                "text": "Margherita Classic\n\nMozzarella, Tomato. The hero here is our passata. Its been lovingly made using 100% Italian tomatoes by the Greci family in Parma since 1987. Truly the taste of PizzaExpress\n\nVegetarian\nWould you like Classic or Gluten Free Base?\nSelect 1 option\nAdd Classic Base\nAdd Gluten Free Base\nMozzarella Or Vegan Cheese?\nSelect 1 option\nMozzarella\nVegan Cheese\nNo Cheese\nWould you like some Extras?\nExtra Pepperoni\n\u00a32.50\nExtra Cooked Ham\n\u00a32.50\nExtra Pancetta\n\u00a31.50\nExtra Pancetta Lardons\n\u00a31.50\nExtra Chicken\n\u00a32.50\nExtra Pollo Forza Chicken\n\u00a32.50\nExtra 'Nduja\n\u00a31.50\nExtra Calabrese Sausage\n\u00a31.50\nExtra Sloppy Giussepe mix\n\u00a31.50\nExtra Tuna\n\u00a32.50\nExtra Anchovies\n\u00a32.50\nExtra Black Olives\n\u00a31.50\nExtra Capers\n\u00a31.50\nExtra Sweet Red Pepper\n\u00a31.50\nExtra Yellow Pepper\n\u00a31.50\nExtra Roasted Red & Yellow Pepper\n\u00a31.50\nExtra Peppadew\n\u00a31.50\nExtra Jalape\u00f1os\n\u00a31.50\nExtra Fresh Parsley\n\u00a31.50\nExtra Fresh Basil\n\u00a31.50\nExtra Spinach\n\u00a31.50\nExtra Baby Spinach\n\u00a31.50\nExtra Cos Lettuce\n\u00a31.50\nExtra Rocket\n\u00a31.50\nExtra Mix Leaves\n\u00a31.50\nExtra Red Onion\n\u00a31.50\nExtra Caramelised Onion\n\u00a31.50\nExtra Chargrilled Vegetables\n\u00a31.50\nExtra Sundried Tomatoes\n\u00a31.50\nExtra Mushrooms\n\u00a31.50\nExtra Artichokes\n\u00a31.50\nExtra Courgettes\n\u00a31.50\nExtra Cherry Tomatoes\n\u00a31.50\nExtra Marinated Cherry Tomatoes\n\u00a31.50\nExtra Beef Tomatoes\n\u00a31.50\nExtra Bruschetta Mix\n\u00a31.50\nExtra Cucumber\n\u00a31.50\nExtra Avocado\n\u00a31.50\nExtra Egg\n\u00a31.50\nExtra Boiled Egg\n\u00a31.50\nExtra Mozzarella\n\u00a32.50\nExtra Fresh Mozzarella\n\u00a32.50\nExtra Vegan Mozzarella\n\u00a32.50\nExtra Parmesan\n\u00a31.50\nExtra Goat Cheese\n\u00a31.50\n1\nAdd to order\n\u00a311.45",
+                "buttons": [
+                  "",
+                  "",
+                  "",
+                  "Add to order\n\u00a311.45"
+                ],
+                "has_inputs": false
+              }
+            ]
+          },
+          {
+            "phase": "skip_item",
+            "item": "Margherita Classic",
+            "reason": "pre-order or required choices or disabled add"
+          },
+          {
+            "phase": "before_item",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nCraving something tasty? Grab our famous Dough Balls like hot honey or 'nduja for \u00a37.50!\nLegendary & loaded with flavour - Leggera Pizzas with the iconic salad-filled centre from \u00a314.45!\nTop Selling Items\nStarters & Sides\nDough Balls\nClassic Pizzas\n13 inch Large Classic Pizzas\nRomana Pizzas\nCalzone & Calabrese Pizza\nLeggera Pizzas\nSalads\nPastas\nKids Piccolo menu\nDips\nDesserts\nSoft Drinks\nBeer & Cider\nRed Wines\nWhite Wines\nRose Wines\nProsecco & Champagne\nTop Selling Items\nA quick look at our top sellers chosen by you!\nMargherita Classic\nMozzarella, Tomato. The hero here is our passata. Its been lovingly made using 100% Italian tomatoes by the Greci family in Parma since 1987. Truly the taste of PizzaExpress\n\u00a311.45\nVegetarian\nDough Balls 'Pizza Express' (v)\nWith our famous garlic butter. Freshly made daily using creamy butter and whole crushed garlic\n\u00a35.95\nVegetarian\nAmerican Classic\nOn the menu since day one with the finest pepperoni, mozzarella and tomato\n\u00a313.45\nCrispy Chicken Buddha Bowl\nMixed grains, roasted and baby tomatoes, spinach, rocket with balsamic dressing and spiced toasted seeds with warm breaded chicken breast\n\u00a313.95\nStarters & Sides\nMarinated Green Olives\n\u00a32.95\nGluten FreeVeganVegetarian\nGordal premium Green Olives\n\u00a33.95\nGluten FreeVeganVegetarian\nSundried Tomatoes\nMarinated in sunflower oil and herbs, packed with flavour\n\u00a33.95\nGluten FreeVeganVegetarian\nNew! Meatballs Al Forno\nBeef meatballs baked in a spiced bolognese sauce, chilli flakes & parsley served with dough sticks\n\u00a38.25\nGarlic Mushrooms (v) ask for (Ve)\nSucculent mushrooms, baked with herbs and plenty of garlic, topped with parsley and fresh goats cheese, drizzled with sweet balsamic syrup.",
+            "notices": []
+          },
+          {
+            "phase": "item_dialog",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nCraving something tasty? Grab our famous Dough Balls like hot honey or 'nduja for \u00a37.50!\nLegendary & loaded with flavour - Leggera Pizzas with the iconic salad-filled centre from \u00a314.45!\nTop Selling Items\nStarters & Sides\nDough Balls\nClassic Pizzas\n13 inch Large Classic Pizzas\nRomana Pizzas\nCalzone & Calabrese Pizza\nLeggera Pizzas\nSalads\nPastas\nKids Piccolo menu\nDips\nDesserts\nSoft Drinks\nBeer & Cider\nRed Wines\nWhite Wines\nRose Wines\nProsecco & Champagne\nTop Selling Items\nA quick look at our top sellers chosen by you!\nMargherita Classic\nMozzarella, Tomato. The hero here is our passata. Its been lovingly made using 100% Italian tomatoes by the Greci family in Parma since 1987. Truly the taste of PizzaExpress\n\u00a311.45\nVegetarian\nDough Balls 'Pizza Express' (v)\nWith our famous garlic butter. Freshly made daily using creamy butter and whole crushed garlic\n\u00a35.95\nVegetarian\nAmerican Classic\nOn the menu since day one with the finest pepperoni, mozzarella and tomato\n\u00a313.45\nCrispy Chicken Buddha Bowl\nMixed grains, roasted and baby tomatoes, spinach, rocket with balsamic dressing and spiced toasted seeds with warm breaded chicken breast\n\u00a313.95\nStarters & Sides\nMarinated Green Olives\n\u00a32.95\nGluten FreeVeganVegetarian\nGordal premium Green Olives\n\u00a33.95\nGluten FreeVeganVegetarian\nSundried Tomatoes\nMarinated in sunflower oil and herbs, packed with flavour\n\u00a33.95\nGluten FreeVeganVegetarian\nNew! Meatballs Al Forno\nBeef meatballs baked in a spiced bolognese sauce, chilli flakes & parsley served with dough sticks\n\u00a38.25\nGarlic Mushrooms (v) ask for (Ve)\nSucculent mushrooms, baked with herbs and plenty of garlic, topped with parsley and fresh goats cheese, drizzled with sweet balsamic syrup.",
+            "notices": [
+              {
+                "text": "Dough Balls 'Pizza Express' (v)\n\nWith our famous garlic butter. Freshly made daily using creamy butter and whole crushed garlic\n\nVegetarian\nWould you like Gluten Free Dough Balls?\nSelect up to 1 option\nYes, add Gluten Free\n1\nAdd to order\n\u00a35.95",
+                "buttons": [
+                  "",
+                  "",
+                  "",
+                  "Add to order\n\u00a35.95"
+                ],
+                "has_inputs": false
+              }
+            ]
+          },
+          {
+            "phase": "basket_added",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nDough Balls 'Pizza Express' (v)\n\u00a35.95\n1\nSubtotal\n\u00a35.95\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a39.24\nAdd special instructions\nCheckout\nCraving something tasty? Grab our famous Dough Balls like hot honey or 'nduja for \u00a37.50!\nLegendary & loaded with flavour - Leggera Pizzas with the iconic salad-filled centre from \u00a314.45!\nTop Selling Items\nStarters & Sides\nDough Balls\nClassic Pizzas\n13 inch Large Classic Pizzas\nRomana Pizzas\nCalzone & Calabrese Pizza\nLeggera Pizzas\nSalads\nPastas\nKids Piccolo menu\nDips\nDesserts\nSoft Drinks\nBeer & Cider\nRed Wines\nWhite Wines\nRose Wines\nProsecco & Champagne\nTop Selling Items\nA quick look at our top sellers chosen by you!\nMargherita Classic\nMozzarella, Tomato. The hero here is our passata. Its been lovingly made using 100% Italian tomatoes by the Greci family in Parma since 1987. Truly the taste of PizzaExpress\n\u00a311.45\nVegetarian\n1\nDough Balls 'Pizza Express' (v)\nWith our famous garlic butter. Freshly made daily using creamy butter and whole crushed garlic\n\u00a35.95\nVegetarian\nAmerican Classic\nOn the menu since day one with the finest pepperoni, mozzarella and tomato\n\u00a313.45\nCrispy Chicken Buddha Bowl\nMixed grains, roasted and baby tomatoes, spinach, rocket with balsamic dressing and spiced toasted seeds with warm breaded chicken breast\n\u00a313.95\nStarters & Sides\nMarinated Green Olives\n\u00a32.95\nGluten FreeVeganVegetarian\nGordal premium Green Olives\n\u00a33.95\nGluten FreeVeganVegetarian\nSundried Tomatoes\nMarinated in sunflower oil and herbs, packed with flavour\n\u00a33.95\nGluten FreeVeganVegetarian\nNew! Meatballs Al Forno\nBeef meatballs baked in a spiced bolognese sauce, chilli flakes & parsley served with dough sticks\n\u00a38.25\nGarlic Mushrooms (v) ask for (Ve)\nSucculent mush",
+            "notices": []
+          }
+        ],
+        "item": "Dough Balls 'Pizza Express' (v)",
         "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
       }
     }
@@ -798,9 +1018,9 @@
   ],
   "recovery_streak": 0,
   "last_result": "open",
-  "last_confirmed_at": "2026-12-30T20:29:15.732613+01:00",
+  "last_confirmed_at": "2026-12-30T20:31:15.737814+01:00",
   "last_sample_check": {
-    "at": "2026-12-30T20:29:15.732613+01:00",
+    "at": "2026-12-30T20:31:15.737814+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
