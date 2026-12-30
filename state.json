@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-30T16:57:15.719644+01:00",
+  "last_observed_at": "2026-12-30T16:59:15.723623+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -226,6 +226,81 @@
     },
     {
       "name": "Cafe Louis",
+      "status": "unknown",
+      "notice": "",
+      "notice_transcript": [
+        {
+          "step": 0,
+          "notices": [
+            {
+              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
+              "buttons": [
+                "Accept all",
+                "Reject non-essential",
+                "Manage cookies",
+                ""
+              ],
+              "has_inputs": false
+            }
+          ],
+          "action": "Reject non-essential"
+        },
+        {
+          "step": 1,
+          "notices": []
+        },
+        {
+          "step": 0,
+          "notices": [
+            {
+              "text": "Coke\n\nCan\n\n1\nAdd to order\n\u00a32.30",
+              "buttons": [
+                "",
+                "",
+                "",
+                "Add to order\n\u00a32.30"
+              ],
+              "has_inputs": false
+            }
+          ],
+          "phase": "after_add"
+        }
+      ],
+      "unresolved_notice": false,
+      "order_button_after_notices": true,
+      "closure_notice_only": false,
+      "stale_closure_notice": false,
+      "basket_probe": {
+        "passed": false,
+        "steps": [
+          {
+            "phase": "before_item",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nDon't miss out our End of the Day Mystery Boxes from just \u00a35 - surprise yourself with a great deal!\nCraving something sweet? Treat yourself to our Waffles, doughnuts & more only from \u00a32.50!\nTop Selling Items\nSalads\nBreads\nCoffee & Tea\nLunch Sandwiches\nCakes & Desserts\nEnd of the Day Mystery Boxes\nBreakfast Menu\nViennoiserie & Danish Pastry\nTea\nJuices\nWines\nSoft Drinks\nCoffee & Tea (Delta Go-Chill)\nWater\nBeers & Ciders\nSparkling Wine\nWaffles & Other Sweets\nTop Selling Items\nA quick look at our top sellers chosen by you!\nPlain Croissant\n\u00a32.95\nCiabatta\n\u00a30.90\nClub Sandwich\nChicken breast, bacon, lettuce, tomato slice, mayonnaise\n\u00a36.30\nPlain Sourdough 1kg\n\u00a36.75\nCinnamon Rolls\n\u00a33.95\nSalads\nCaesar salad\nlettuce, chicken, bacon, parmesan cheese, crutons & caesar dressing\n\u00a37.65\nGreek Yogurt & Granola\n\u00a34.35\nChia Pudding\n\u00a34.35\nTuna salad\nlettuce, tuna, boiled egg, cucumber, onion, cherry tomatoes & olive oil dressing\n\u00a37.10\nBreads\nFocaccia\n\u00a33.00\nPlain Sourdough 1kg\n\u00a36.75\nCiabatta\n\u00a30.90\nMultiseed bread\nbread loaf with pumpkin seed, chia seed, oats, sesame seed, sunflower seed, flax seed.\n\u00a34.70\nWholemeal Sourdough\nOut of stock\nRye Bread\n80% Rye flour bread\nOut of stock\nMulti-Seeds Campagne\n\u00a33.50\nCoffee & Tea\nEspresso\nSmall Size\n\u00a32.40\nDouble Espresso\nMedium Size\n\u00a32.85\nCortado\n\u00a33.10\nAmericano\n\u00a32.60\nFlat White\n\u00a33.40\nCappuccino\n\u00a32.90\nHot Chocolate\n\u00a33.90\nWhite Coffee\n\u00a32.90\nLatte\n\u00a32.90\nCaf\u00e9 Mocha\n\u00a33.40\nCoffee syrup\nAdd your fav syrup in your coffee!\n\u00a30.90\nLunch Sandwiches\nThe Norwegian\nSmoked salmon, dill cream cheese, pickles, capers, red onion, rocket, baguette\n\u00a37.50\nTuna salad\nTuna, boiled egg, salad cress, mayonnaise, Dijon mustard, red onion, sandwich.\n\u00a36.20\nThe New Yorker\nPastram",
+            "notices": []
+          },
+          {
+            "phase": "item_dialog",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nDon't miss out our End of the Day Mystery Boxes from just \u00a35 - surprise yourself with a great deal!\nCraving something sweet? Treat yourself to our Waffles, doughnuts & more only from \u00a32.50!\nTop Selling Items\nSalads\nBreads\nCoffee & Tea\nLunch Sandwiches\nCakes & Desserts\nEnd of the Day Mystery Boxes\nBreakfast Menu\nViennoiserie & Danish Pastry\nTea\nJuices\nWines\nSoft Drinks\nCoffee & Tea (Delta Go-Chill)\nWater\nBeers & Ciders\nSparkling Wine\nWaffles & Other Sweets\nTop Selling Items\nA quick look at our top sellers chosen by you!\nPlain Croissant\n\u00a32.95\nCiabatta\n\u00a30.90\nClub Sandwich\nChicken breast, bacon, lettuce, tomato slice, mayonnaise\n\u00a36.30\nPlain Sourdough 1kg\n\u00a36.75\nCinnamon Rolls\n\u00a33.95\nSalads\nCaesar salad\nlettuce, chicken, bacon, parmesan cheese, crutons & caesar dressing\n\u00a37.65\nGreek Yogurt & Granola\n\u00a34.35\nChia Pudding\n\u00a34.35\nTuna salad\nlettuce, tuna, boiled egg, cucumber, onion, cherry tomatoes & olive oil dressing\n\u00a37.10\nBreads\nFocaccia\n\u00a33.00\nPlain Sourdough 1kg\n\u00a36.75\nCiabatta\n\u00a30.90\nMultiseed bread\nbread loaf with pumpkin seed, chia seed, oats, sesame seed, sunflower seed, flax seed.\n\u00a34.70\nWholemeal Sourdough\nOut of stock\nRye Bread\n80% Rye flour bread\nOut of stock\nMulti-Seeds Campagne\n\u00a33.50\nCoffee & Tea\nEspresso\nSmall Size\n\u00a32.40\nDouble Espresso\nMedium Size\n\u00a32.85\nCortado\n\u00a33.10\nAmericano\n\u00a32.60\nFlat White\n\u00a33.40\nCappuccino\n\u00a32.90\nHot Chocolate\n\u00a33.90\nWhite Coffee\n\u00a32.90\nLatte\n\u00a32.90\nCaf\u00e9 Mocha\n\u00a33.40\nCoffee syrup\nAdd your fav syrup in your coffee!\n\u00a30.90\nLunch Sandwiches\nThe Norwegian\nSmoked salmon, dill cream cheese, pickles, capers, red onion, rocket, baguette\n\u00a37.50\nTuna salad\nTuna, boiled egg, salad cress, mayonnaise, Dijon mustard, red onion, sandwich.\n\u00a36.20\nThe New Yorker\nPastram",
+            "notices": [
+              {
+                "text": "Coke\n\nCan\n\n1\nAdd to order\n\u00a32.30",
+                "buttons": [
+                  "",
+                  "",
+                  "",
+                  "Add to order\n\u00a32.30"
+                ],
+                "has_inputs": false
+              }
+            ]
+          }
+        ],
+        "item": "Coke",
+        "reason": "notices or ordering unavailable after adding"
+      }
+    },
+    {
+      "name": "Costa Coffee",
       "status": "open",
       "notice": "",
       "notice_transcript": [
@@ -264,20 +339,20 @@
         "steps": [
           {
             "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nDon't miss out our End of the Day Mystery Boxes from just \u00a35 - surprise yourself with a great deal!\nCraving something sweet? Treat yourself to our Waffles, doughnuts & more only from \u00a32.50!\nTop Selling Items\nSalads\nBreads\nCoffee & Tea\nLunch Sandwiches\nCakes & Desserts\nEnd of the Day Mystery Boxes\nBreakfast Menu\nViennoiserie & Danish Pastry\nTea\nJuices\nWines\nSoft Drinks\nCoffee & Tea (Delta Go-Chill)\nWater\nBeers & Ciders\nSparkling Wine\nWaffles & Other Sweets\nTop Selling Items\nA quick look at our top sellers chosen by you!\nPlain Croissant\n\u00a32.95\nCiabatta\n\u00a30.90\nClub Sandwich\nChicken breast, bacon, lettuce, tomato slice, mayonnaise\n\u00a36.30\nPlain Sourdough 1kg\n\u00a36.75\nCinnamon Rolls\n\u00a33.95\nSalads\nCaesar salad\nlettuce, chicken, bacon, parmesan cheese, crutons & caesar dressing\n\u00a37.65\nGreek Yogurt & Granola\n\u00a34.35\nChia Pudding\n\u00a34.35\nTuna salad\nlettuce, tuna, boiled egg, cucumber, onion, cherry tomatoes & olive oil dressing\n\u00a37.10\nBreads\nFocaccia\n\u00a33.00\nPlain Sourdough 1kg\n\u00a36.75\nCiabatta\n\u00a30.90\nMultiseed bread\nbread loaf with pumpkin seed, chia seed, oats, sesame seed, sunflower seed, flax seed.\n\u00a34.70\nWholemeal Sourdough\nOut of stock\nRye Bread\n80% Rye flour bread\nOut of stock\nMulti-Seeds Campagne\n\u00a33.50\nCoffee & Tea\nEspresso\nSmall Size\n\u00a32.40\nDouble Espresso\nMedium Size\n\u00a32.85\nCortado\n\u00a33.10\nAmericano\n\u00a32.60\nFlat White\n\u00a33.40\nCappuccino\n\u00a32.90\nHot Chocolate\n\u00a33.90\nWhite Coffee\n\u00a32.90\nLatte\n\u00a32.90\nCaf\u00e9 Mocha\n\u00a33.40\nCoffee syrup\nAdd your fav syrup in your coffee!\n\u00a30.90\nLunch Sandwiches\nThe Norwegian\nSmoked salmon, dill cream cheese, pickles, capers, red onion, rocket, baguette\n\u00a37.50\nTuna salad\nTuna, boiled egg, salad cress, mayonnaise, Dijon mustard, red onion, sandwich.\n\u00a36.20\nThe New Yorker\nPastram",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\n3-4-2 Offer! Buy 2 Get 1 Free on Popdots. Stock up your favourites for \u00a32.90!\nTop Selling Items\nOffers\nFestive Drinks\nCoffee\nIced Coffee\nMatcha\nRefreshers & Fruit Coolers\nHot Chocolate\nTea & Chai Latte\nFrappe\nCold Brew\nPastries\nSweets\nCakes & Muffins\nSandwiches\nSnacks\nSoft Drinks\nMerch\nAllergens Document\nTop Selling Items\nA quick look at our top sellers chosen by you!\nLatte\nOur signature blend espresso with steamed milk for a smooth and creamy coffee.\n\u00a33.80\nFlat White\nA short but intense espresso, expertly combined with sweet textured milk for a rich and velvety coffee.\n\u00a34.05\nIced Latte\nCold milk poured over ice, finished with a shot of rich espresso on topsimple and delicious!\n\u00a33.80\nCinnamon Snail\nA soft, spiral-shaped pastry swirled with cinnamon and sugar warm, sweet, and perfect for a cozy snack anytime!\nOut of stock\nBBQ Chicken & Bacon Panini\nA warm panini packed with tender BBQ chicken and crispy bacon, grilled to perfection for a smoky, flavorful bite thats sure to satisfy.\nOut of stock\nOffers\n3x2 in Popdots\nBuy 2, Get 1 Free on Popdots! Stock up on your favorite Popdots with our 3-for-2 offer! When you buy any two units, youll get a third one completely FREE. No code needed just add three to your cart and the discount will be automatically applied at checkout.\n\u00a33.30\nFestive Drinks\nFestive Drinks\nCaramel Nutcracker Latte\nA latte with our Caramel Nut flavour syrup topped off with Light Whip, a Salted Caramel Sauce drizzle and finished with our festive red and green sprinkle ATTENTION: This drink cannot be made dairy free, even when made with a dairy alternative, due to other ingredients containing milk\n\u00a34.90\nCaramel Nutcracker Iced Latte\nAn Iced Latte with our",
             "notices": []
           },
           {
             "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nDon't miss out our End of the Day Mystery Boxes from just \u00a35 - surprise yourself with a great deal!\nCraving something sweet? Treat yourself to our Waffles, doughnuts & more only from \u00a32.50!\nTop Selling Items\nSalads\nBreads\nCoffee & Tea\nLunch Sandwiches\nCakes & Desserts\nEnd of the Day Mystery Boxes\nBreakfast Menu\nViennoiserie & Danish Pastry\nTea\nJuices\nWines\nSoft Drinks\nCoffee & Tea (Delta Go-Chill)\nWater\nBeers & Ciders\nSparkling Wine\nWaffles & Other Sweets\nTop Selling Items\nA quick look at our top sellers chosen by you!\nPlain Croissant\n\u00a32.95\nCiabatta\n\u00a30.90\nClub Sandwich\nChicken breast, bacon, lettuce, tomato slice, mayonnaise\n\u00a36.30\nPlain Sourdough 1kg\n\u00a36.75\nCinnamon Rolls\n\u00a33.95\nSalads\nCaesar salad\nlettuce, chicken, bacon, parmesan cheese, crutons & caesar dressing\n\u00a37.65\nGreek Yogurt & Granola\n\u00a34.35\nChia Pudding\n\u00a34.35\nTuna salad\nlettuce, tuna, boiled egg, cucumber, onion, cherry tomatoes & olive oil dressing\n\u00a37.10\nBreads\nFocaccia\n\u00a33.00\nPlain Sourdough 1kg\n\u00a36.75\nCiabatta\n\u00a30.90\nMultiseed bread\nbread loaf with pumpkin seed, chia seed, oats, sesame seed, sunflower seed, flax seed.\n\u00a34.70\nWholemeal Sourdough\nOut of stock\nRye Bread\n80% Rye flour bread\nOut of stock\nMulti-Seeds Campagne\n\u00a33.50\nCoffee & Tea\nEspresso\nSmall Size\n\u00a32.40\nDouble Espresso\nMedium Size\n\u00a32.85\nCortado\n\u00a33.10\nAmericano\n\u00a32.60\nFlat White\n\u00a33.40\nCappuccino\n\u00a32.90\nHot Chocolate\n\u00a33.90\nWhite Coffee\n\u00a32.90\nLatte\n\u00a32.90\nCaf\u00e9 Mocha\n\u00a33.40\nCoffee syrup\nAdd your fav syrup in your coffee!\n\u00a30.90\nLunch Sandwiches\nThe Norwegian\nSmoked salmon, dill cream cheese, pickles, capers, red onion, rocket, baguette\n\u00a37.50\nTuna salad\nTuna, boiled egg, salad cress, mayonnaise, Dijon mustard, red onion, sandwich.\n\u00a36.20\nThe New Yorker\nPastram",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\n3-4-2 Offer! Buy 2 Get 1 Free on Popdots. Stock up your favourites for \u00a32.90!\nTop Selling Items\nOffers\nFestive Drinks\nCoffee\nIced Coffee\nMatcha\nRefreshers & Fruit Coolers\nHot Chocolate\nTea & Chai Latte\nFrappe\nCold Brew\nPastries\nSweets\nCakes & Muffins\nSandwiches\nSnacks\nSoft Drinks\nMerch\nAllergens Document\nTop Selling Items\nA quick look at our top sellers chosen by you!\nLatte\nOur signature blend espresso with steamed milk for a smooth and creamy coffee.\n\u00a33.80\nFlat White\nA short but intense espresso, expertly combined with sweet textured milk for a rich and velvety coffee.\n\u00a34.05\nIced Latte\nCold milk poured over ice, finished with a shot of rich espresso on topsimple and delicious!\n\u00a33.80\nCinnamon Snail\nA soft, spiral-shaped pastry swirled with cinnamon and sugar warm, sweet, and perfect for a cozy snack anytime!\nOut of stock\nBBQ Chicken & Bacon Panini\nA warm panini packed with tender BBQ chicken and crispy bacon, grilled to perfection for a smoky, flavorful bite thats sure to satisfy.\nOut of stock\nOffers\n3x2 in Popdots\nBuy 2, Get 1 Free on Popdots! Stock up on your favorite Popdots with our 3-for-2 offer! When you buy any two units, youll get a third one completely FREE. No code needed just add three to your cart and the discount will be automatically applied at checkout.\n\u00a33.30\nFestive Drinks\nFestive Drinks\nCaramel Nutcracker Latte\nA latte with our Caramel Nut flavour syrup topped off with Light Whip, a Salted Caramel Sauce drizzle and finished with our festive red and green sprinkle ATTENTION: This drink cannot be made dairy free, even when made with a dairy alternative, due to other ingredients containing milk\n\u00a34.90\nCaramel Nutcracker Iced Latte\nAn Iced Latte with our",
             "notices": [
               {
-                "text": "Coke\n\nCan\n\n1\nAdd to order\n\u00a32.30",
+                "text": "Coca Cola Pet 50\n1\nAdd to order\n\u00a32.65",
                 "buttons": [
                   "",
                   "",
                   "",
-                  "Add to order\n\u00a32.30"
+                  "Add to order\n\u00a32.65"
                 ],
                 "has_inputs": false
               }
@@ -285,11 +360,11 @@
           },
           {
             "phase": "basket_added",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nCoke\n\u00a32.30\n1\nSubtotal\n\u00a32.30\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a35.59\nAdd special instructions\nCheckout\nDon't miss out our End of the Day Mystery Boxes from just \u00a35 - surprise yourself with a great deal!\nCraving something sweet? Treat yourself to our Waffles, doughnuts & more only from \u00a32.50!\nTop Selling Items\nSalads\nBreads\nCoffee & Tea\nLunch Sandwiches\nCakes & Desserts\nEnd of the Day Mystery Boxes\nBreakfast Menu\nViennoiserie & Danish Pastry\nTea\nJuices\nWines\nSoft Drinks\nCoffee & Tea (Delta Go-Chill)\nWater\nBeers & Ciders\nSparkling Wine\nWaffles & Other Sweets\nTop Selling Items\nA quick look at our top sellers chosen by you!\nPlain Croissant\n\u00a32.95\nCiabatta\n\u00a30.90\nClub Sandwich\nChicken breast, bacon, lettuce, tomato slice, mayonnaise\n\u00a36.30\nPlain Sourdough 1kg\n\u00a36.75\nCinnamon Rolls\n\u00a33.95\nSalads\nCaesar salad\nlettuce, chicken, bacon, parmesan cheese, crutons & caesar dressing\n\u00a37.65\nGreek Yogurt & Granola\n\u00a34.35\nChia Pudding\n\u00a34.35\nTuna salad\nlettuce, tuna, boiled egg, cucumber, onion, cherry tomatoes & olive oil dressing\n\u00a37.10\nBreads\nFocaccia\n\u00a33.00\nPlain Sourdough 1kg\n\u00a36.75\nCiabatta\n\u00a30.90\nMultiseed bread\nbread loaf with pumpkin seed, chia seed, oats, sesame seed, sunflower seed, flax seed.\n\u00a34.70\nWholemeal Sourdough\nOut of stock\nRye Bread\n80% Rye flour bread\nOut of stock\nMulti-Seeds Campagne\n\u00a33.50\nCoffee & Tea\nEspresso\nSmall Size\n\u00a32.40\nDouble Espresso\nMedium Size\n\u00a32.85\nCortado\n\u00a33.10\nAmericano\n\u00a32.60\nFlat White\n\u00a33.40\nCappuccino\n\u00a32.90\nHot Chocolate\n\u00a33.90\nWhite Coffee\n\u00a32.90\nLatte\n\u00a32.90\nCaf\u00e9 Mocha\n\u00a33.40\nCoffee syrup\nAdd your fav syrup in your coffee!\n\u00a30.90\nLunch Sandwiches\nThe Norwegian\nSmoked salmon, dill cream cheese, pickles, capers, red onion, rocket, baguette\n\u00a37.50\nTuna salad\nTuna, boile",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nCoca Cola Pet 50\n\u00a32.65\n1\nSubtotal\n\u00a32.65\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a35.94\nAdd special instructions\nCheckout\n3-4-2 Offer! Buy 2 Get 1 Free on Popdots. Stock up your favourites for \u00a32.90!\nTop Selling Items\nOffers\nFestive Drinks\nCoffee\nIced Coffee\nMatcha\nRefreshers & Fruit Coolers\nHot Chocolate\nTea & Chai Latte\nFrappe\nCold Brew\nPastries\nSweets\nCakes & Muffins\nSandwiches\nSnacks\nSoft Drinks\nMerch\nAllergens Document\nTop Selling Items\nA quick look at our top sellers chosen by you!\nLatte\nOur signature blend espresso with steamed milk for a smooth and creamy coffee.\n\u00a33.80\nFlat White\nA short but intense espresso, expertly combined with sweet textured milk for a rich and velvety coffee.\n\u00a34.05\nIced Latte\nCold milk poured over ice, finished with a shot of rich espresso on topsimple and delicious!\n\u00a33.80\nCinnamon Snail\nA soft, spiral-shaped pastry swirled with cinnamon and sugar warm, sweet, and perfect for a cozy snack anytime!\nOut of stock\nBBQ Chicken & Bacon Panini\nA warm panini packed with tender BBQ chicken and crispy bacon, grilled to perfection for a smoky, flavorful bite thats sure to satisfy.\nOut of stock\nOffers\n3x2 in Popdots\nBuy 2, Get 1 Free on Popdots! Stock up on your favorite Popdots with our 3-for-2 offer! When you buy any two units, youll get a third one completely FREE. No code needed just add three to your cart and the discount will be automatically applied at checkout.\n\u00a33.30\nFestive Drinks\nFestive Drinks\nCaramel Nutcracker Latte\nA latte with our Caramel Nut flavour syrup topped off with Light Whip, a Salted Caramel Sauce drizzle and finished with our festive red and green sprinkle ATTENTION: This drink cannot be made dairy free, even when made with a dairy alte",
             "notices": []
           }
         ],
-        "item": "Coke",
+        "item": "Coca Cola Pet 50",
         "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
       }
     }
@@ -798,9 +873,9 @@
   ],
   "recovery_streak": 0,
   "last_result": "open",
-  "last_confirmed_at": "2026-12-30T16:57:15.719644+01:00",
+  "last_confirmed_at": "2026-12-30T16:59:15.723623+01:00",
   "last_sample_check": {
-    "at": "2026-12-30T16:57:15.719644+01:00",
+    "at": "2026-12-30T16:59:15.723623+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
