@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-31T10:34:28.424380+01:00",
+  "last_observed_at": "2026-12-31T10:36:28.424631+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -43,75 +43,6 @@
       "closure_notice_only": false,
       "stale_closure_notice": false,
       "basket_probe": {}
-    },
-    {
-      "name": "Laguna Bar",
-      "status": "open",
-      "notice": "",
-      "notice_transcript": [
-        {
-          "step": 0,
-          "notices": [
-            {
-              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
-              "buttons": [
-                "Accept all",
-                "Reject non-essential",
-                "Manage cookies",
-                ""
-              ],
-              "has_inputs": false
-            }
-          ],
-          "action": "Reject non-essential"
-        },
-        {
-          "step": 1,
-          "notices": []
-        },
-        {
-          "step": 0,
-          "notices": [],
-          "phase": "after_add"
-        }
-      ],
-      "unresolved_notice": false,
-      "order_button_after_notices": true,
-      "closure_notice_only": false,
-      "stale_closure_notice": false,
-      "basket_probe": {
-        "passed": true,
-        "steps": [
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nEvery bite is a crispy delight - enjoy Rueda de Curro for only \u00a32.50!\nWake up to flavour! Enjoy a hot, freshly made Bacon & Egg Roll for just \u00a33.00!\nTop Selling Items\nChurros\nBreakfast Rolls\nCoffee\nTop Selling Items\nA quick look at our top sellers chosen by you!\nRueda de Churro\n\u00a33.00\nPapitas X6\n\u00a32.50\nBacon & Egg Roll\n\u00a34.00\nBacon Roll\n\u00a33.50\nFresh Hot Chocolate Cup\nFreshly Made Hot Chocolate\n\u00a32.50\nChurros\nAvailable on Weekdays until 12pm on Weekends until 12:30pm\nRueda de Churro\n\u00a33.00\nPapitas X6\n\u00a32.50\nChocolate Dip\n\u00a32.00\nKinder Bueno Dip\n\u00a32.00\nWhite Chocolate Dip\n\u00a32.00\nDulce de leche dip (caramel)\n\u00a32.00\nBreakfast Rolls\nBacon Roll\n\u00a33.50\nBacon & Egg Roll\n\u00a34.00\nCoffee\nWhite Coffee\n\u00a32.50\nBlack Coffee\n\u00a32.50\nFresh Hot Chocolate Cup\nFreshly Made Hot Chocolate\n\u00a32.50\nView allergy information\n\ue8cb",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nEvery bite is a crispy delight - enjoy Rueda de Curro for only \u00a32.50!\nWake up to flavour! Enjoy a hot, freshly made Bacon & Egg Roll for just \u00a33.00!\nTop Selling Items\nChurros\nBreakfast Rolls\nCoffee\nTop Selling Items\nA quick look at our top sellers chosen by you!\nRueda de Churro\n\u00a33.00\nPapitas X6\n\u00a32.50\nBacon & Egg Roll\n\u00a34.00\nBacon Roll\n\u00a33.50\nFresh Hot Chocolate Cup\nFreshly Made Hot Chocolate\n\u00a32.50\nChurros\nAvailable on Weekdays until 12pm on Weekends until 12:30pm\nRueda de Churro\n\u00a33.00\nPapitas X6\n\u00a32.50\nChocolate Dip\n\u00a32.00\nKinder Bueno Dip\n\u00a32.00\nWhite Chocolate Dip\n\u00a32.00\nDulce de leche dip (caramel)\n\u00a32.00\nBreakfast Rolls\nBacon Roll\n\u00a33.50\nBacon & Egg Roll\n\u00a34.00\nCoffee\nWhite Coffee\n\u00a32.50\nBlack Coffee\n\u00a32.50\nFresh Hot Chocolate Cup\nFreshly Made Hot Chocolate\n\u00a32.50\nView allergy information\n\ue8cb\nRueda de Churro\n1\nAdd to order\n\u00a33.00",
-            "notices": [
-              {
-                "text": "Rueda de Churro\n1\nAdd to order\n\u00a33.00",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a33.00"
-                ],
-                "has_inputs": false
-              }
-            ]
-          },
-          {
-            "phase": "basket_added",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nRueda de Churro\n\u00a33.00\n1\nSubtotal\n\u00a33.00\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a36.29\nAdd special instructions\nCheckout\nEvery bite is a crispy delight - enjoy Rueda de Curro for only \u00a32.50!\nWake up to flavour! Enjoy a hot, freshly made Bacon & Egg Roll for just \u00a33.00!\nTop Selling Items\nChurros\nBreakfast Rolls\nCoffee\nTop Selling Items\nA quick look at our top sellers chosen by you!\n1\nRueda de Churro\n\u00a33.00\nPapitas X6\n\u00a32.50\nBacon & Egg Roll\n\u00a34.00\nBacon Roll\n\u00a33.50\nFresh Hot Chocolate Cup\nFreshly Made Hot Chocolate\n\u00a32.50\nChurros\nAvailable on Weekdays until 12pm on Weekends until 12:30pm\n1\nRueda de Churro\n\u00a33.00\nPapitas X6\n\u00a32.50\nChocolate Dip\n\u00a32.00\nKinder Bueno Dip\n\u00a32.00\nWhite Chocolate Dip\n\u00a32.00\nDulce de leche dip (caramel)\n\u00a32.00\nBreakfast Rolls\nBacon Roll\n\u00a33.50\nBacon & Egg Roll\n\u00a34.00\nCoffee\nWhite Coffee\n\u00a32.50\nBlack Coffee\n\u00a32.50\nFresh Hot Chocolate Cup\nFreshly Made Hot Chocolate\n\u00a32.50\nView allergy information\n\ue8cb",
-            "notices": []
-          }
-        ],
-        "item": "Rueda de Churro",
-        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
-      }
     },
     {
       "name": "Papichurro",
@@ -248,6 +179,75 @@
           }
         ],
         "item": "Coke - classic",
+        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
+      }
+    },
+    {
+      "name": "Trafalgar",
+      "status": "open",
+      "notice": "",
+      "notice_transcript": [
+        {
+          "step": 0,
+          "notices": [
+            {
+              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
+              "buttons": [
+                "Accept all",
+                "Reject non-essential",
+                "Manage cookies",
+                ""
+              ],
+              "has_inputs": false
+            }
+          ],
+          "action": "Reject non-essential"
+        },
+        {
+          "step": 1,
+          "notices": []
+        },
+        {
+          "step": 0,
+          "notices": [],
+          "phase": "after_add"
+        }
+      ],
+      "unresolved_notice": false,
+      "order_button_after_notices": true,
+      "closure_notice_only": false,
+      "stale_closure_notice": false,
+      "basket_probe": {
+        "passed": true,
+        "steps": [
+          {
+            "phase": "before_item",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our Mediterranean Toast! Served with fresh tomato, good olive oil & salt and pepper for \u00a34.50!\nSavour our Avocado Toast! Served on bread, with tomato, red onion, poached eggs & sunflower seeds.\nTop of The Morning- Breakfast Menu\nSoft Drinks\nHot Beverages\nBeers & Ciders\nTop of The Morning- Breakfast Menu\nOur Full English, Vegetarian and American Breakfasts include your choice of Tea, Coffee or Orange\nThe Full English Breakfast\nBacon, fried egg, sausage, mushrooms, black pudding, baked beans, hash brown, toast and grilled tomatoes\n\u00a312.00\nThe Vegetarian Breakfast\n2 eggs, 2 hash browns, 2 grilled tomatoes, mushrooms, vegetarian sausage, baked beans and toast.\n\u00a310.00\nAmerican Breakfast\nFluffy pancakes, fried eggs, crispy bacon and a slice of toasted bread.\n\u00a39.50\nEarly Starter Breakfast\nHalf size of our Full English Breakfast\n\u00a38.00\nGranola Bowl\nCreamy Greek Yoghurt, layered with crunchy granola, fresh blueberries and raspberries, a touch of mint, a drizzle of honey and topped with bee pollen.\n\u00a39.00\nAvocado Toast\nSmashed avocado on granary bread, topped with tomato, red onion, poached eggs and sunflower seeds.\n\u00a37.50\nEggs on Toast\nScrambled, poached or fried eggs on buttered toast. Add crispy bacon for an extra \u00a32\n\u00a34.50\nRoll, Toast or Sandwich with 3 fillings\nSelect from ham, bacon, sausage, mushroom, onion, pepper, tomato, cheese, black pudding, fried egg or hash brown.\n\u00a35.50\nRoll, Toast or Sandwich with 2 fillings\nSelect from ham, bacon, sausage, mushroom, onion, pepper, tomato, cheese, black pudding, fried egg or hash brown.\n\u00a34.50\nRoll, Toast or Sandwich with 1 filling\nSelect from ham, bacon, sausage, mushroom, onion, pepper, tomato, cheese, black pudding, fried egg ",
+            "notices": []
+          },
+          {
+            "phase": "item_dialog",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our Mediterranean Toast! Served with fresh tomato, good olive oil & salt and pepper for \u00a34.50!\nSavour our Avocado Toast! Served on bread, with tomato, red onion, poached eggs & sunflower seeds.\nTop of The Morning- Breakfast Menu\nSoft Drinks\nHot Beverages\nBeers & Ciders\nTop of The Morning- Breakfast Menu\nOur Full English, Vegetarian and American Breakfasts include your choice of Tea, Coffee or Orange\nThe Full English Breakfast\nBacon, fried egg, sausage, mushrooms, black pudding, baked beans, hash brown, toast and grilled tomatoes\n\u00a312.00\nThe Vegetarian Breakfast\n2 eggs, 2 hash browns, 2 grilled tomatoes, mushrooms, vegetarian sausage, baked beans and toast.\n\u00a310.00\nAmerican Breakfast\nFluffy pancakes, fried eggs, crispy bacon and a slice of toasted bread.\n\u00a39.50\nEarly Starter Breakfast\nHalf size of our Full English Breakfast\n\u00a38.00\nGranola Bowl\nCreamy Greek Yoghurt, layered with crunchy granola, fresh blueberries and raspberries, a touch of mint, a drizzle of honey and topped with bee pollen.\n\u00a39.00\nAvocado Toast\nSmashed avocado on granary bread, topped with tomato, red onion, poached eggs and sunflower seeds.\n\u00a37.50\nEggs on Toast\nScrambled, poached or fried eggs on buttered toast. Add crispy bacon for an extra \u00a32\n\u00a34.50\nRoll, Toast or Sandwich with 3 fillings\nSelect from ham, bacon, sausage, mushroom, onion, pepper, tomato, cheese, black pudding, fried egg or hash brown.\n\u00a35.50\nRoll, Toast or Sandwich with 2 fillings\nSelect from ham, bacon, sausage, mushroom, onion, pepper, tomato, cheese, black pudding, fried egg or hash brown.\n\u00a34.50\nRoll, Toast or Sandwich with 1 filling\nSelect from ham, bacon, sausage, mushroom, onion, pepper, tomato, cheese, black pudding, fried egg ",
+            "notices": [
+              {
+                "text": "Pepsi\n1\nAdd to order\n\u00a32.50",
+                "buttons": [
+                  "",
+                  "",
+                  "",
+                  "Add to order\n\u00a32.50"
+                ],
+                "has_inputs": false
+              }
+            ]
+          },
+          {
+            "phase": "basket_added",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nPepsi\n\u00a32.50\n1\nSubtotal\n\u00a32.50\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a35.79\nAdd special instructions\nCheckout\nTry our Mediterranean Toast! Served with fresh tomato, good olive oil & salt and pepper for \u00a34.50!\nSavour our Avocado Toast! Served on bread, with tomato, red onion, poached eggs & sunflower seeds.\nTop of The Morning- Breakfast Menu\nSoft Drinks\nHot Beverages\nBeers & Ciders\nTop of The Morning- Breakfast Menu\nOur Full English, Vegetarian and American Breakfasts include your choice of Tea, Coffee or Orange\nThe Full English Breakfast\nBacon, fried egg, sausage, mushrooms, black pudding, baked beans, hash brown, toast and grilled tomatoes\n\u00a312.00\nThe Vegetarian Breakfast\n2 eggs, 2 hash browns, 2 grilled tomatoes, mushrooms, vegetarian sausage, baked beans and toast.\n\u00a310.00\nAmerican Breakfast\nFluffy pancakes, fried eggs, crispy bacon and a slice of toasted bread.\n\u00a39.50\nEarly Starter Breakfast\nHalf size of our Full English Breakfast\n\u00a38.00\nGranola Bowl\nCreamy Greek Yoghurt, layered with crunchy granola, fresh blueberries and raspberries, a touch of mint, a drizzle of honey and topped with bee pollen.\n\u00a39.00\nAvocado Toast\nSmashed avocado on granary bread, topped with tomato, red onion, poached eggs and sunflower seeds.\n\u00a37.50\nEggs on Toast\nScrambled, poached or fried eggs on buttered toast. Add crispy bacon for an extra \u00a32\n\u00a34.50\nRoll, Toast or Sandwich with 3 fillings\nSelect from ham, bacon, sausage, mushroom, onion, pepper, tomato, cheese, black pudding, fried egg or hash brown.\n\u00a35.50\nRoll, Toast or Sandwich with 2 fillings\nSelect from ham, bacon, sausage, mushroom, onion, pepper, tomato, cheese, black pudding, fried egg or hash brown.\n\u00a34.50\nRoll, Toast or Sandwich with 1 filling\nSe",
+            "notices": []
+          }
+        ],
+        "item": "Pepsi",
         "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
       }
     }
@@ -756,9 +756,9 @@
   ],
   "recovery_streak": 0,
   "last_result": "open",
-  "last_confirmed_at": "2026-12-31T10:34:28.424380+01:00",
+  "last_confirmed_at": "2026-12-31T10:36:28.424631+01:00",
   "last_sample_check": {
-    "at": "2026-12-31T10:34:28.424380+01:00",
+    "at": "2026-12-31T10:36:28.424631+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
