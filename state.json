@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-31T20:46:01.885597+01:00",
+  "last_observed_at": "2026-12-31T20:48:01.886786+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -87,7 +87,7 @@
       "basket_probe": {}
     },
     {
-      "name": "OReilly's",
+      "name": "Curry & Nigiri",
       "status": "closed",
       "notice": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.",
       "notice_transcript": [
@@ -125,11 +125,6 @@
     }
   ],
   "notification_receipts": [
-    {
-      "id": "2026-12-25T23:22:08.598452+01:00:closed",
-      "subject": "Hungry Monkey is STILL not taking orders (23:22)",
-      "delivered_at": "2026-12-25T23:22:42.495070+01:00"
-    },
     {
       "id": "2026-12-25T23:24:08.595794+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (23:24)",
@@ -624,13 +619,18 @@
       "id": "2026-12-31T20:46:01.885597+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (20:46)",
       "delivered_at": "2026-12-31T20:46:34.804857+01:00"
+    },
+    {
+      "id": "2026-12-31T20:48:01.886786+01:00:closed",
+      "subject": "Hungry Monkey is STILL not taking orders (20:48)",
+      "delivered_at": "2026-12-31T20:48:33.948371+01:00"
     }
   ],
   "recovery_streak": 0,
   "last_result": "closed",
-  "last_confirmed_at": "2026-12-31T20:46:01.885597+01:00",
+  "last_confirmed_at": "2026-12-31T20:48:01.886786+01:00",
   "last_sample_check": {
-    "at": "2026-12-31T20:46:01.885597+01:00",
+    "at": "2026-12-31T20:48:01.886786+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
