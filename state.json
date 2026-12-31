@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-31T22:54:01.893206+01:00",
+  "last_observed_at": "2026-12-31T22:56:01.889603+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -50,7 +50,7 @@
       "basket_probe": {}
     },
     {
-      "name": "Chinese Kitchen",
+      "name": "Birdie Cafe",
       "status": "closed",
       "notice": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.",
       "notice_transcript": [
@@ -87,17 +87,22 @@
       "basket_probe": {}
     },
     {
-      "name": "Gills Indian & Italian Restaurant",
+      "name": "Gift Vouchers and Bags!",
       "status": "closed",
-      "notice": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.",
+      "notice": "Sorry, we're not taking orders right now\nYou can still browse our menu or access your account settings.",
       "notice_transcript": [
         {
           "step": 0,
           "notices": [
             {
-              "text": "Sorry, we\u2019re not taking orders right now\nYou can still browse our menu or access your account settings.\nGOT IT",
+              "text": "",
+              "buttons": [],
+              "has_inputs": false
+            },
+            {
+              "text": "Last Orders New Years Eve 8.30pm! Have a great night everyone! Normal service resumes 08.30am New Year's Day!\nOK",
               "buttons": [
-                "GOT IT"
+                "OK"
               ],
               "has_inputs": false
             },
@@ -110,10 +115,14 @@
                 ""
               ],
               "has_inputs": false
+            },
+            {
+              "text": "Sorry, we're not taking orders right now\nYou can still browse our menu or access your account settings.\nGot it",
+              "buttons": [
+                "Got it"
+              ],
+              "has_inputs": false
             }
-          ],
-          "covered_buttons": [
-            "Reject non-essential"
           ]
         }
       ],
@@ -125,11 +134,6 @@
     }
   ],
   "notification_receipts": [
-    {
-      "id": "monitor:2026-12-30T19:47:15.671908+01:00:restored",
-      "subject": "Competitor Watch: monitoring restored",
-      "delivered_at": "2026-12-30T19:47:51.184090+01:00"
-    },
     {
       "id": "2026-12-30T19:49:15.731330+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (19:49)",
@@ -624,13 +628,18 @@
       "id": "2026-12-31T22:54:01.893206+01:00:closed",
       "subject": "Hungry Monkey is STILL not taking orders (22:54)",
       "delivered_at": "2026-12-31T22:54:33.312048+01:00"
+    },
+    {
+      "id": "2026-12-31T22:56:01.889603+01:00:closed",
+      "subject": "Hungry Monkey is STILL not taking orders (22:56)",
+      "delivered_at": "2026-12-31T22:56:32.565546+01:00"
     }
   ],
   "recovery_streak": 0,
   "last_result": "closed",
-  "last_confirmed_at": "2026-12-31T22:54:01.893206+01:00",
+  "last_confirmed_at": "2026-12-31T22:56:01.889603+01:00",
   "last_sample_check": {
-    "at": "2026-12-31T22:54:01.893206+01:00",
+    "at": "2026-12-31T22:56:01.889603+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
