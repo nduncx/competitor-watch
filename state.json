@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-31T14:57:17.325219+01:00",
+  "last_observed_at": "2026-12-31T14:59:17.328546+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -356,6 +356,70 @@
     },
     {
       "name": "Southside Rotisserie",
+      "status": "venue_closed",
+      "notice": "We are currently closed but you can still pre-order.",
+      "notice_transcript": [
+        {
+          "step": 0,
+          "notices": [
+            {
+              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
+              "buttons": [
+                "Accept all",
+                "Reject non-essential",
+                "Manage cookies",
+                ""
+              ],
+              "has_inputs": false
+            }
+          ],
+          "action": "Reject non-essential"
+        },
+        {
+          "step": 1,
+          "notices": []
+        }
+      ],
+      "unresolved_notice": false,
+      "order_button_after_notices": true,
+      "closure_notice_only": false,
+      "stale_closure_notice": false,
+      "basket_probe": {}
+    },
+    {
+      "name": "Trafalgar",
+      "status": "venue_closed",
+      "notice": "We are currently closed but you can still pre-order.",
+      "notice_transcript": [
+        {
+          "step": 0,
+          "notices": [
+            {
+              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
+              "buttons": [
+                "Accept all",
+                "Reject non-essential",
+                "Manage cookies",
+                ""
+              ],
+              "has_inputs": false
+            }
+          ],
+          "action": "Reject non-essential"
+        },
+        {
+          "step": 1,
+          "notices": []
+        }
+      ],
+      "unresolved_notice": false,
+      "order_button_after_notices": true,
+      "closure_notice_only": false,
+      "stale_closure_notice": false,
+      "basket_probe": {}
+    },
+    {
+      "name": "Firefly",
       "status": "open",
       "notice": "",
       "notice_transcript": [
@@ -394,25 +458,20 @@
         "steps": [
           {
             "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry out our Whole Chicken & Big Chips + Alioli offer only for \u00a311.49!\nIndulge in our Roast Chicken and Tortilla Roll only for \u00a34.00!\nTop Selling Items\nSpecial Offer! Whole Chicken & Big Chips + Alioli only for \u00a311.49!\nChicken\nSides\nSalads\nSnacks\nAppetizers\nRolls\nSoft Drinks\nBeers, Cider and Wine\nIce\nTop Selling Items\nA quick look at our top sellers chosen by you!\nWhole Chicken & Big Chips + Alioli only for \u00a311.49!\n\u00a311.49\nWhole Chicken (New Recipe!)\nFull Rotisserie Chicken with stock juices.\n\u00a311.00\n1/4 Chicken & Chips (New Recipe!)\n\u00a33.50\n9x Chicken Strips and Chips (Bandidos)\n\u00a34.99\nTuna Salad\n\u00a32.00\nSpecial Offer! Whole Chicken & Big Chips + Alioli only for \u00a311.49!\nWhole Chicken & Big Chips + Alioli only for \u00a311.49!\n\u00a311.49\nChicken\nWhole Chicken (New Recipe!)\nFull Rotisserie Chicken with stock juices.\n\u00a311.00\nHalf Chicken (New Recipe!)\n\u00a35.99\n1/4 Chicken & Chips (New Recipe!)\n\u00a33.50\n9x Chicken Strips and Chips (Bandidos)\n\u00a34.99\n6x Chicken Wings & Chips\n\u00a34.99\n6x Southern Fried Chicken & Chilli with Chips\nSpicy Southern Frid Chicken Pieces coated with Chilli\n\u00a36.50\nSides\nChips\n1 Portion\n\u00a32.50\n1/2 Portion Chips\n\u00a31.99\n1/4 Portion Chips\n\u00a31.28\nSalads\nChicken Salad\n\u00a32.00\nTuna Salad\n\u00a32.00\nSnacks\nDoritos Tex Mex 140 g\n\u00a32.75\nRufflex Jamon 150 g\n\u00a32.95\nLays Campesinas 150 g\n\u00a32.95\nTraditional Chips Sancho Melero 160 g\n\u00a32.50\nAppetizers\nQueso Garcia Baquero Mezcla Semi Ya cortado 225 g\n\u00a36.30\nSalmorejo Alvalle 1 L\n\u00a36.80\nGazpacho Alvalle 1 L\n\u00a36.80\nAceituna Manzanilla S/Hueso Jolca 75 g\n\u00a31.45\nPicos Monti 250 g\n\u00a31.30\nTortilla de Patatas c/cebolla 600 g\n\u00a36.00\nTortilla de patatas s/cebolla 600 g\n\u00a36.00\nRolls\nRoast Chicken Roll\n\u00a34.00\nTortilla Roll\n\u00a34.00\nSoft Drinks\nCoca Cola 1.75L\n\u00a32.50\nCoca Cola",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nEnjoy a feast for the family with our Family Comfort Pack: 4 mains, 2 rice, 2 naans & 2 sauces \u00a349!\nSatisfy your midweek cravings with a starter, main, and choice of naan or rice for only \u00a310.95!\nSavor the Veggie Lover's Deal vegetarian starters, mains, biryani rice & chapati for just \u00a314.95!\nTop Selling Items\nSpecial Offer! Firefly Feast for Two only for \u00a327!\nSpecial Offer! Family Comfort Pack for only \u00a349!\nSpecial Offer! Midweek Curry Cravings only for \u00a310.95!\nSpecial Offer! Veggie Lover's Deal only for \u00a314.95!\nLUNCH Meal Deal of the Day Non Vegetarian\nLUNCH Meal Deal of the Day Vegetarian\nSunday Lunch Specials\nStarters\nBiryani Dishes\nNaan\nRice\nChips\nChicken\nLamb\nFish\nVegetarian\nSouth Indian\nIndo-Chinese\nSauces\nDrinks\nTop Selling Items\nA quick look at our top sellers chosen by you!\nChicken Korma\n\u00a38.25\nChicken Tikka Masala\n\u00a38.25\nCreamy Butter Chicken\n\u00a38.25\nKing Prawn Haka Noodles\n\u00a310.95\nFirefly Feast for Two only for \u00a327!\nIncludes 2 starters, 2 mains: chicken, lamb, veg, south Indian and fish dishes, 1 naan and 1 rice\n\u00a327.00\nSpecial Offer! Firefly Feast for Two only for \u00a327!\nFirefly Feast for Two only for \u00a327!\nIncludes 2 starters, 2 mains: chicken, lamb, veg, south Indian and fish dishes, 1 naan and 1 rice\n\u00a327.00\nSpecial Offer! Family Comfort Pack for only \u00a349!\nFeeds 4-5 people\nFamily Comfort Pack (feeds 4/5) for only \u00a349!\nIncludes 4 mains: chicken, lamb, veg, south Indian and fish dishes, 2 naans, 2 rice and 2small sauces\n\u00a349.00\nSpecial Offer! Midweek Curry Cravings only for \u00a310.95!\nAvailable only from Monday to Thursday\nMidweek Curry Cravings only for \u00a310.95!\nIncludes 1 starter, 1 main: chicken, lamb, veg, south Indian and fish dishes and 1 naan or 1 rice\n\u00a310.95\n",
             "notices": []
           },
           {
             "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry out our Whole Chicken & Big Chips + Alioli offer only for \u00a311.49!\nIndulge in our Roast Chicken and Tortilla Roll only for \u00a34.00!\nTop Selling Items\nSpecial Offer! Whole Chicken & Big Chips + Alioli only for \u00a311.49!\nChicken\nSides\nSalads\nSnacks\nAppetizers\nRolls\nSoft Drinks\nBeers, Cider and Wine\nIce\nTop Selling Items\nA quick look at our top sellers chosen by you!\nWhole Chicken & Big Chips + Alioli only for \u00a311.49!\n\u00a311.49\nWhole Chicken (New Recipe!)\nFull Rotisserie Chicken with stock juices.\n\u00a311.00\n1/4 Chicken & Chips (New Recipe!)\n\u00a33.50\n9x Chicken Strips and Chips (Bandidos)\n\u00a34.99\nTuna Salad\n\u00a32.00\nSpecial Offer! Whole Chicken & Big Chips + Alioli only for \u00a311.49!\nWhole Chicken & Big Chips + Alioli only for \u00a311.49!\n\u00a311.49\nChicken\nWhole Chicken (New Recipe!)\nFull Rotisserie Chicken with stock juices.\n\u00a311.00\nHalf Chicken (New Recipe!)\n\u00a35.99\n1/4 Chicken & Chips (New Recipe!)\n\u00a33.50\n9x Chicken Strips and Chips (Bandidos)\n\u00a34.99\n6x Chicken Wings & Chips\n\u00a34.99\n6x Southern Fried Chicken & Chilli with Chips\nSpicy Southern Frid Chicken Pieces coated with Chilli\n\u00a36.50\nSides\nChips\n1 Portion\n\u00a32.50\n1/2 Portion Chips\n\u00a31.99\n1/4 Portion Chips\n\u00a31.28\nSalads\nChicken Salad\n\u00a32.00\nTuna Salad\n\u00a32.00\nSnacks\nDoritos Tex Mex 140 g\n\u00a32.75\nRufflex Jamon 150 g\n\u00a32.95\nLays Campesinas 150 g\n\u00a32.95\nTraditional Chips Sancho Melero 160 g\n\u00a32.50\nAppetizers\nQueso Garcia Baquero Mezcla Semi Ya cortado 225 g\n\u00a36.30\nSalmorejo Alvalle 1 L\n\u00a36.80\nGazpacho Alvalle 1 L\n\u00a36.80\nAceituna Manzanilla S/Hueso Jolca 75 g\n\u00a31.45\nPicos Monti 250 g\n\u00a31.30\nTortilla de Patatas c/cebolla 600 g\n\u00a36.00\nTortilla de patatas s/cebolla 600 g\n\u00a36.00\nRolls\nRoast Chicken Roll\n\u00a34.00\nTortilla Roll\n\u00a34.00\nSoft Drinks\nCoca Cola 1.75L\n\u00a32.50\nCoca Cola",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nEnjoy a feast for the family with our Family Comfort Pack: 4 mains, 2 rice, 2 naans & 2 sauces \u00a349!\nSatisfy your midweek cravings with a starter, main, and choice of naan or rice for only \u00a310.95!\nSavor the Veggie Lover's Deal vegetarian starters, mains, biryani rice & chapati for just \u00a314.95!\nTop Selling Items\nSpecial Offer! Firefly Feast for Two only for \u00a327!\nSpecial Offer! Family Comfort Pack for only \u00a349!\nSpecial Offer! Midweek Curry Cravings only for \u00a310.95!\nSpecial Offer! Veggie Lover's Deal only for \u00a314.95!\nLUNCH Meal Deal of the Day Non Vegetarian\nLUNCH Meal Deal of the Day Vegetarian\nSunday Lunch Specials\nStarters\nBiryani Dishes\nNaan\nRice\nChips\nChicken\nLamb\nFish\nVegetarian\nSouth Indian\nIndo-Chinese\nSauces\nDrinks\nTop Selling Items\nA quick look at our top sellers chosen by you!\nChicken Korma\n\u00a38.25\nChicken Tikka Masala\n\u00a38.25\nCreamy Butter Chicken\n\u00a38.25\nKing Prawn Haka Noodles\n\u00a310.95\nFirefly Feast for Two only for \u00a327!\nIncludes 2 starters, 2 mains: chicken, lamb, veg, south Indian and fish dishes, 1 naan and 1 rice\n\u00a327.00\nSpecial Offer! Firefly Feast for Two only for \u00a327!\nFirefly Feast for Two only for \u00a327!\nIncludes 2 starters, 2 mains: chicken, lamb, veg, south Indian and fish dishes, 1 naan and 1 rice\n\u00a327.00\nSpecial Offer! Family Comfort Pack for only \u00a349!\nFeeds 4-5 people\nFamily Comfort Pack (feeds 4/5) for only \u00a349!\nIncludes 4 mains: chicken, lamb, veg, south Indian and fish dishes, 2 naans, 2 rice and 2small sauces\n\u00a349.00\nSpecial Offer! Midweek Curry Cravings only for \u00a310.95!\nAvailable only from Monday to Thursday\nMidweek Curry Cravings only for \u00a310.95!\nIncludes 1 starter, 1 main: chicken, lamb, veg, south Indian and fish dishes and 1 naan or 1 rice\n\u00a310.95\n",
             "notices": [
               {
-                "text": "9x Chicken Strips and Chips (Bandidos)\nWould you like any sauce?\nSelect up to 10 options\n0/10\nHeinz Tomato Sauce Sachet\n\u00a30.15\nHeinz Barbeque Sauce Sachet\n\u00a30.15\nHeinz Mayo Sachet\n\u00a30.15\nHeinz Mustard Sauce Sachet\n\u00a30.15\nHomemade Alioli\n\u00a31.00\n1\nAdd to order\n\u00a34.99",
+                "text": "Coke\n1\nAdd to order\n\u00a31.25",
                 "buttons": [
                   "",
                   "",
                   "",
-                  "",
-                  "",
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a34.99"
+                  "Add to order\n\u00a31.25"
                 ],
                 "has_inputs": false
               }
@@ -420,11 +479,11 @@
           },
           {
             "phase": "basket_added",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\n9x Chicken Strips and Chips (Bandidos)\n\u00a34.99\n1\nSubtotal\n\u00a34.99\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a38.28\nAdd special instructions\nCheckout\nTry out our Whole Chicken & Big Chips + Alioli offer only for \u00a311.49!\nIndulge in our Roast Chicken and Tortilla Roll only for \u00a34.00!\nTop Selling Items\nSpecial Offer! Whole Chicken & Big Chips + Alioli only for \u00a311.49!\nChicken\nSides\nSalads\nSnacks\nAppetizers\nRolls\nSoft Drinks\nBeers, Cider and Wine\nIce\nTop Selling Items\nA quick look at our top sellers chosen by you!\nWhole Chicken & Big Chips + Alioli only for \u00a311.49!\n\u00a311.49\nWhole Chicken (New Recipe!)\nFull Rotisserie Chicken with stock juices.\n\u00a311.00\n1/4 Chicken & Chips (New Recipe!)\n\u00a33.50\n1\n9x Chicken Strips and Chips (Bandidos)\n\u00a34.99\nTuna Salad\n\u00a32.00\nSpecial Offer! Whole Chicken & Big Chips + Alioli only for \u00a311.49!\nWhole Chicken & Big Chips + Alioli only for \u00a311.49!\n\u00a311.49\nChicken\nWhole Chicken (New Recipe!)\nFull Rotisserie Chicken with stock juices.\n\u00a311.00\nHalf Chicken (New Recipe!)\n\u00a35.99\n1/4 Chicken & Chips (New Recipe!)\n\u00a33.50\n1\n9x Chicken Strips and Chips (Bandidos)\n\u00a34.99\n6x Chicken Wings & Chips\n\u00a34.99\n6x Southern Fried Chicken & Chilli with Chips\nSpicy Southern Frid Chicken Pieces coated with Chilli\n\u00a36.50\nSides\nChips\n1 Portion\n\u00a32.50\n1/2 Portion Chips\n\u00a31.99\n1/4 Portion Chips\n\u00a31.28\nSalads\nChicken Salad\n\u00a32.00\nTuna Salad\n\u00a32.00\nSnacks\nDoritos Tex Mex 140 g\n\u00a32.75\nRufflex Jamon 150 g\n\u00a32.95\nLays Campesinas 150 g\n\u00a32.95\nTraditional Chips Sancho Melero 160 g\n\u00a32.50\nAppetizers\nQueso Garcia Baquero Mezcla Semi Ya cortado 225 g\n\u00a36.30\nSalmorejo Alvalle 1 L\n\u00a36.80\nGazpacho Alvalle 1 L\n\u00a36.80\nAceituna Manzanilla S/Hueso Jolca 75 g\n\u00a31.45\nPicos Monti 250 g\n\u00a31.30\nTortilla de Patatas c/cebolla 600 g\n\u00a36.00\nTo",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nCoke\n\u00a31.25\n1\nSubtotal\n\u00a31.25\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a34.54\nAdd special instructions\nCheckout\nEnjoy a feast for the family with our Family Comfort Pack: 4 mains, 2 rice, 2 naans & 2 sauces \u00a349!\nSatisfy your midweek cravings with a starter, main, and choice of naan or rice for only \u00a310.95!\nSavor the Veggie Lover's Deal vegetarian starters, mains, biryani rice & chapati for just \u00a314.95!\nTop Selling Items\nSpecial Offer! Firefly Feast for Two only for \u00a327!\nSpecial Offer! Family Comfort Pack for only \u00a349!\nSpecial Offer! Midweek Curry Cravings only for \u00a310.95!\nSpecial Offer! Veggie Lover's Deal only for \u00a314.95!\nLUNCH Meal Deal of the Day Non Vegetarian\nLUNCH Meal Deal of the Day Vegetarian\nSunday Lunch Specials\nStarters\nBiryani Dishes\nNaan\nRice\nChips\nChicken\nLamb\nFish\nVegetarian\nSouth Indian\nIndo-Chinese\nSauces\nDrinks\nTop Selling Items\nA quick look at our top sellers chosen by you!\nChicken Korma\n\u00a38.25\nChicken Tikka Masala\n\u00a38.25\nCreamy Butter Chicken\n\u00a38.25\nKing Prawn Haka Noodles\n\u00a310.95\nFirefly Feast for Two only for \u00a327!\nIncludes 2 starters, 2 mains: chicken, lamb, veg, south Indian and fish dishes, 1 naan and 1 rice\n\u00a327.00\nSpecial Offer! Firefly Feast for Two only for \u00a327!\nFirefly Feast for Two only for \u00a327!\nIncludes 2 starters, 2 mains: chicken, lamb, veg, south Indian and fish dishes, 1 naan and 1 rice\n\u00a327.00\nSpecial Offer! Family Comfort Pack for only \u00a349!\nFeeds 4-5 people\nFamily Comfort Pack (feeds 4/5) for only \u00a349!\nIncludes 4 mains: chicken, lamb, veg, south Indian and fish dishes, 2 naans, 2 rice and 2small sauces\n\u00a349.00\nSpecial Offer! Midweek Curry Cravings only for \u00a310.95!\nAvailable only from Monday to Thursday\nMidweek Curry Cravings only for \u00a310.95!\nIncludes ",
             "notices": []
           }
         ],
-        "item": "9x Chicken Strips and Chips (Bandidos)",
+        "item": "Coke",
         "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
       }
     }
@@ -933,9 +992,9 @@
   ],
   "recovery_streak": 0,
   "last_result": "open",
-  "last_confirmed_at": "2026-12-31T14:57:17.325219+01:00",
+  "last_confirmed_at": "2026-12-31T14:59:17.328546+01:00",
   "last_sample_check": {
-    "at": "2026-12-31T14:57:17.325219+01:00",
+    "at": "2026-12-31T14:59:17.328546+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
