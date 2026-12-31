@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2026-12-31T18:29:17.337860+01:00",
+  "last_observed_at": "2026-12-31T18:31:17.340802+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -189,7 +189,7 @@
     },
     {
       "name": "Starbucks",
-      "status": "unknown",
+      "status": "open",
       "notice": "",
       "notice_transcript": [
         {
@@ -206,16 +206,133 @@
               "has_inputs": false
             }
           ],
-          "covered_buttons": [
-            "Reject non-essential"
-          ]
+          "action": "Reject non-essential"
+        },
+        {
+          "step": 1,
+          "notices": []
+        },
+        {
+          "step": 0,
+          "notices": [],
+          "phase": "after_add"
         }
       ],
-      "unresolved_notice": true,
-      "order_button_after_notices": false,
+      "unresolved_notice": false,
+      "order_button_after_notices": true,
       "closure_notice_only": false,
       "stale_closure_notice": false,
-      "basket_probe": {}
+      "basket_probe": {
+        "passed": true,
+        "steps": [
+          {
+            "phase": "before_item",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\nCelebrate the holiday season with limited-edition Toffee Nut Coffee Capsules\nSip into Our new Christmas Flavours! Gringerbread Matcha Latte - Smooth, sweet & spiced!\nTop Selling Items\nChristmas Beverages\nThere's Joy in the Making\nHot Coffee\nIced Coffee\nHot/Iced Tea\nHot/Iced Chocolate\nCoffee Frappuccinos\nCream Frappuccinos\nProtein Beverages\nRefreshers\nBakery Breakfast\nBakery Cookies\nBakery Muffins\nCakes\nDonuts & Slices\nSandwiches & Bagels\nChilled Sandwiches & Wraps\nChilled Fruits & Yogurt\nReady to Drink\nWholebean Coffee Core\nCapsules\nDo you have a food allergy?\nTop Selling Items\nA quick look at our top sellers chosen by you!\nWhite Mocha Latte\nEspresso with white chocolate flavoured sauce and steamed milk & topped with Whipped Cream. Please check the label for allergens. We cannot guarantee any of our delivered products are free of a particular allergen. For full allergen and nutritional info, please visit https://www.starbucks.co.uk/nutrition\n\u00a35.90\nCaramel Macchiato\n\u00a35.90\nCaramel Protein Latte\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\u00a35.40\nJamon Iberico & Manchego Cheese Sandwich\nBocadillo jam\u00f3n ib\u00e9rico y queso manchego\n\u00a37.40\nMortadela Focaccia\nMortadela Focaccia with pesto and grano padano\n\u00a38.90\nRED VELVET MUFFIN\nA soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\n\u00a34.20\nBANANA BREAD\nSoft and moist banana bread with rich banana flavour and natural sweetness.\n\u00a33.90\nChristmas Beverages\n.\nGINGERBREAD LATTE\nEspresso with Gingerbread syrup and steamed milk, topped with Gingerbread whipped cream. Sweet, spiced and comforting.\n\u00a35.90\nICE",
+            "notices": []
+          },
+          {
+            "phase": "item_dialog",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\nCelebrate the holiday season with limited-edition Toffee Nut Coffee Capsules\nSip into Our new Christmas Flavours! Gringerbread Matcha Latte - Smooth, sweet & spiced!\nTop Selling Items\nChristmas Beverages\nThere's Joy in the Making\nHot Coffee\nIced Coffee\nHot/Iced Tea\nHot/Iced Chocolate\nCoffee Frappuccinos\nCream Frappuccinos\nProtein Beverages\nRefreshers\nBakery Breakfast\nBakery Cookies\nBakery Muffins\nCakes\nDonuts & Slices\nSandwiches & Bagels\nChilled Sandwiches & Wraps\nChilled Fruits & Yogurt\nReady to Drink\nWholebean Coffee Core\nCapsules\nDo you have a food allergy?\nTop Selling Items\nA quick look at our top sellers chosen by you!\nWhite Mocha Latte\nEspresso with white chocolate flavoured sauce and steamed milk & topped with Whipped Cream. Please check the label for allergens. We cannot guarantee any of our delivered products are free of a particular allergen. For full allergen and nutritional info, please visit https://www.starbucks.co.uk/nutrition\n\u00a35.90\nCaramel Macchiato\n\u00a35.90\nCaramel Protein Latte\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\u00a35.40\nJamon Iberico & Manchego Cheese Sandwich\nBocadillo jam\u00f3n ib\u00e9rico y queso manchego\n\u00a37.40\nMortadela Focaccia\nMortadela Focaccia with pesto and grano padano\n\u00a38.90\nRED VELVET MUFFIN\nA soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\n\u00a34.20\nBANANA BREAD\nSoft and moist banana bread with rich banana flavour and natural sweetness.\n\u00a33.90\nChristmas Beverages\n.\nGINGERBREAD LATTE\nEspresso with Gingerbread syrup and steamed milk, topped with Gingerbread whipped cream. Sweet, spiced and comforting.\n\u00a35.90\nICE",
+            "notices": [
+              {
+                "text": "White Mocha Latte\n\nEspresso with white chocolate flavoured sauce and steamed milk & topped with Whipped Cream. Please check the label for allergens. We cannot guarantee any of our delivered products are free of a particular allergen. For full allergen and nutritional info, please visit https://www.starbucks.co.uk/nutrition\n\nChoose a size\nSelect 1 option\nTall\n\u00a35.90\nGrande\n\u00a36.70\nVenti\n\u00a37.40\nWould you like to customise this drink?\nYes, customize\n1\nAdd to order\n\u00a36.70",
+                "buttons": [
+                  "",
+                  "",
+                  "",
+                  "Add to order\n\u00a36.70"
+                ],
+                "has_inputs": false
+              }
+            ]
+          },
+          {
+            "phase": "skip_item",
+            "item": "White Mocha Latte",
+            "reason": "pre-order or required choices or disabled add"
+          },
+          {
+            "phase": "before_item",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\nCelebrate the holiday season with limited-edition Toffee Nut Coffee Capsules\nSip into Our new Christmas Flavours! Gringerbread Matcha Latte - Smooth, sweet & spiced!\nTop Selling Items\nChristmas Beverages\nThere's Joy in the Making\nHot Coffee\nIced Coffee\nHot/Iced Tea\nHot/Iced Chocolate\nCoffee Frappuccinos\nCream Frappuccinos\nProtein Beverages\nRefreshers\nBakery Breakfast\nBakery Cookies\nBakery Muffins\nCakes\nDonuts & Slices\nSandwiches & Bagels\nChilled Sandwiches & Wraps\nChilled Fruits & Yogurt\nReady to Drink\nWholebean Coffee Core\nCapsules\nDo you have a food allergy?\nTop Selling Items\nA quick look at our top sellers chosen by you!\nWhite Mocha Latte\nEspresso with white chocolate flavoured sauce and steamed milk & topped with Whipped Cream. Please check the label for allergens. We cannot guarantee any of our delivered products are free of a particular allergen. For full allergen and nutritional info, please visit https://www.starbucks.co.uk/nutrition\n\u00a35.90\nCaramel Macchiato\n\u00a35.90\nCaramel Protein Latte\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\u00a35.40\nJamon Iberico & Manchego Cheese Sandwich\nBocadillo jam\u00f3n ib\u00e9rico y queso manchego\n\u00a37.40\nMortadela Focaccia\nMortadela Focaccia with pesto and grano padano\n\u00a38.90\nRED VELVET MUFFIN\nA soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\n\u00a34.20\nBANANA BREAD\nSoft and moist banana bread with rich banana flavour and natural sweetness.\n\u00a33.90\nChristmas Beverages\n.\nGINGERBREAD LATTE\nEspresso with Gingerbread syrup and steamed milk, topped with Gingerbread whipped cream. Sweet, spiced and comforting.\n\u00a35.90\nICE",
+            "notices": []
+          },
+          {
+            "phase": "item_dialog",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\nCelebrate the holiday season with limited-edition Toffee Nut Coffee Capsules\nSip into Our new Christmas Flavours! Gringerbread Matcha Latte - Smooth, sweet & spiced!\nTop Selling Items\nChristmas Beverages\nThere's Joy in the Making\nHot Coffee\nIced Coffee\nHot/Iced Tea\nHot/Iced Chocolate\nCoffee Frappuccinos\nCream Frappuccinos\nProtein Beverages\nRefreshers\nBakery Breakfast\nBakery Cookies\nBakery Muffins\nCakes\nDonuts & Slices\nSandwiches & Bagels\nChilled Sandwiches & Wraps\nChilled Fruits & Yogurt\nReady to Drink\nWholebean Coffee Core\nCapsules\nDo you have a food allergy?\nTop Selling Items\nA quick look at our top sellers chosen by you!\nWhite Mocha Latte\nEspresso with white chocolate flavoured sauce and steamed milk & topped with Whipped Cream. Please check the label for allergens. We cannot guarantee any of our delivered products are free of a particular allergen. For full allergen and nutritional info, please visit https://www.starbucks.co.uk/nutrition\n\u00a35.90\nCaramel Macchiato\n\u00a35.90\nCaramel Protein Latte\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\u00a35.40\nJamon Iberico & Manchego Cheese Sandwich\nBocadillo jam\u00f3n ib\u00e9rico y queso manchego\n\u00a37.40\nMortadela Focaccia\nMortadela Focaccia with pesto and grano padano\n\u00a38.90\nRED VELVET MUFFIN\nA soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\n\u00a34.20\nBANANA BREAD\nSoft and moist banana bread with rich banana flavour and natural sweetness.\n\u00a33.90\nChristmas Beverages\n.\nGINGERBREAD LATTE\nEspresso with Gingerbread syrup and steamed milk, topped with Gingerbread whipped cream. Sweet, spiced and comforting.\n\u00a35.90\nICE",
+            "notices": [
+              {
+                "text": "Caramel Macchiato\nChoose a size\nSelect 1 option\nTall\n\u00a35.90\nGrande\n\u00a36.70\nVenti\n\u00a37.40\nWould you like to customise this drink?\nYes, customize\n1\nAdd to order\n\u00a36.70",
+                "buttons": [
+                  "",
+                  "",
+                  "",
+                  "Add to order\n\u00a36.70"
+                ],
+                "has_inputs": false
+              }
+            ]
+          },
+          {
+            "phase": "skip_item",
+            "item": "Caramel Macchiato",
+            "reason": "pre-order or required choices or disabled add"
+          },
+          {
+            "phase": "before_item",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\nCelebrate the holiday season with limited-edition Toffee Nut Coffee Capsules\nSip into Our new Christmas Flavours! Gringerbread Matcha Latte - Smooth, sweet & spiced!\nTop Selling Items\nChristmas Beverages\nThere's Joy in the Making\nHot Coffee\nIced Coffee\nHot/Iced Tea\nHot/Iced Chocolate\nCoffee Frappuccinos\nCream Frappuccinos\nProtein Beverages\nRefreshers\nBakery Breakfast\nBakery Cookies\nBakery Muffins\nCakes\nDonuts & Slices\nSandwiches & Bagels\nChilled Sandwiches & Wraps\nChilled Fruits & Yogurt\nReady to Drink\nWholebean Coffee Core\nCapsules\nDo you have a food allergy?\nTop Selling Items\nA quick look at our top sellers chosen by you!\nWhite Mocha Latte\nEspresso with white chocolate flavoured sauce and steamed milk & topped with Whipped Cream. Please check the label for allergens. We cannot guarantee any of our delivered products are free of a particular allergen. For full allergen and nutritional info, please visit https://www.starbucks.co.uk/nutrition\n\u00a35.90\nCaramel Macchiato\n\u00a35.90\nCaramel Protein Latte\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\u00a35.40\nJamon Iberico & Manchego Cheese Sandwich\nBocadillo jam\u00f3n ib\u00e9rico y queso manchego\n\u00a37.40\nMortadela Focaccia\nMortadela Focaccia with pesto and grano padano\n\u00a38.90\nRED VELVET MUFFIN\nA soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\n\u00a34.20\nBANANA BREAD\nSoft and moist banana bread with rich banana flavour and natural sweetness.\n\u00a33.90\nChristmas Beverages\n.\nGINGERBREAD LATTE\nEspresso with Gingerbread syrup and steamed milk, topped with Gingerbread whipped cream. Sweet, spiced and comforting.\n\u00a35.90\nICE",
+            "notices": []
+          },
+          {
+            "phase": "item_dialog",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\nCelebrate the holiday season with limited-edition Toffee Nut Coffee Capsules\nSip into Our new Christmas Flavours! Gringerbread Matcha Latte - Smooth, sweet & spiced!\nTop Selling Items\nChristmas Beverages\nThere's Joy in the Making\nHot Coffee\nIced Coffee\nHot/Iced Tea\nHot/Iced Chocolate\nCoffee Frappuccinos\nCream Frappuccinos\nProtein Beverages\nRefreshers\nBakery Breakfast\nBakery Cookies\nBakery Muffins\nCakes\nDonuts & Slices\nSandwiches & Bagels\nChilled Sandwiches & Wraps\nChilled Fruits & Yogurt\nReady to Drink\nWholebean Coffee Core\nCapsules\nDo you have a food allergy?\nTop Selling Items\nA quick look at our top sellers chosen by you!\nWhite Mocha Latte\nEspresso with white chocolate flavoured sauce and steamed milk & topped with Whipped Cream. Please check the label for allergens. We cannot guarantee any of our delivered products are free of a particular allergen. For full allergen and nutritional info, please visit https://www.starbucks.co.uk/nutrition\n\u00a35.90\nCaramel Macchiato\n\u00a35.90\nCaramel Protein Latte\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\u00a35.40\nJamon Iberico & Manchego Cheese Sandwich\nBocadillo jam\u00f3n ib\u00e9rico y queso manchego\n\u00a37.40\nMortadela Focaccia\nMortadela Focaccia with pesto and grano padano\n\u00a38.90\nRED VELVET MUFFIN\nA soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\n\u00a34.20\nBANANA BREAD\nSoft and moist banana bread with rich banana flavour and natural sweetness.\n\u00a33.90\nChristmas Beverages\n.\nGINGERBREAD LATTE\nEspresso with Gingerbread syrup and steamed milk, topped with Gingerbread whipped cream. Sweet, spiced and comforting.\n\u00a35.90\nICE",
+            "notices": [
+              {
+                "text": "Caramel Protein Latte\n\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\nChoose a size\nSelect 1 option\nTall\n\u00a35.40\nGrande\n\u00a36.40\nVenti\n\u00a36.90\nWould you like to customise this drink?\nYes, customize\n1\nAdd to order\n\u00a36.40",
+                "buttons": [
+                  "",
+                  "",
+                  "",
+                  "Add to order\n\u00a36.40"
+                ],
+                "has_inputs": false
+              }
+            ]
+          },
+          {
+            "phase": "skip_item",
+            "item": "Caramel Protein Latte",
+            "reason": "pre-order or required choices or disabled add"
+          },
+          {
+            "phase": "before_item",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\nCelebrate the holiday season with limited-edition Toffee Nut Coffee Capsules\nSip into Our new Christmas Flavours! Gringerbread Matcha Latte - Smooth, sweet & spiced!\nTop Selling Items\nChristmas Beverages\nThere's Joy in the Making\nHot Coffee\nIced Coffee\nHot/Iced Tea\nHot/Iced Chocolate\nCoffee Frappuccinos\nCream Frappuccinos\nProtein Beverages\nRefreshers\nBakery Breakfast\nBakery Cookies\nBakery Muffins\nCakes\nDonuts & Slices\nSandwiches & Bagels\nChilled Sandwiches & Wraps\nChilled Fruits & Yogurt\nReady to Drink\nWholebean Coffee Core\nCapsules\nDo you have a food allergy?\nTop Selling Items\nA quick look at our top sellers chosen by you!\nWhite Mocha Latte\nEspresso with white chocolate flavoured sauce and steamed milk & topped with Whipped Cream. Please check the label for allergens. We cannot guarantee any of our delivered products are free of a particular allergen. For full allergen and nutritional info, please visit https://www.starbucks.co.uk/nutrition\n\u00a35.90\nCaramel Macchiato\n\u00a35.90\nCaramel Protein Latte\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\u00a35.40\nJamon Iberico & Manchego Cheese Sandwich\nBocadillo jam\u00f3n ib\u00e9rico y queso manchego\n\u00a37.40\nMortadela Focaccia\nMortadela Focaccia with pesto and grano padano\n\u00a38.90\nRED VELVET MUFFIN\nA soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\n\u00a34.20\nBANANA BREAD\nSoft and moist banana bread with rich banana flavour and natural sweetness.\n\u00a33.90\nChristmas Beverages\n.\nGINGERBREAD LATTE\nEspresso with Gingerbread syrup and steamed milk, topped with Gingerbread whipped cream. Sweet, spiced and comforting.\n\u00a35.90\nICE",
+            "notices": []
+          },
+          {
+            "phase": "item_dialog",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\nCelebrate the holiday season with limited-edition Toffee Nut Coffee Capsules\nSip into Our new Christmas Flavours! Gringerbread Matcha Latte - Smooth, sweet & spiced!\nTop Selling Items\nChristmas Beverages\nThere's Joy in the Making\nHot Coffee\nIced Coffee\nHot/Iced Tea\nHot/Iced Chocolate\nCoffee Frappuccinos\nCream Frappuccinos\nProtein Beverages\nRefreshers\nBakery Breakfast\nBakery Cookies\nBakery Muffins\nCakes\nDonuts & Slices\nSandwiches & Bagels\nChilled Sandwiches & Wraps\nChilled Fruits & Yogurt\nReady to Drink\nWholebean Coffee Core\nCapsules\nDo you have a food allergy?\nTop Selling Items\nA quick look at our top sellers chosen by you!\nWhite Mocha Latte\nEspresso with white chocolate flavoured sauce and steamed milk & topped with Whipped Cream. Please check the label for allergens. We cannot guarantee any of our delivered products are free of a particular allergen. For full allergen and nutritional info, please visit https://www.starbucks.co.uk/nutrition\n\u00a35.90\nCaramel Macchiato\n\u00a35.90\nCaramel Protein Latte\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\u00a35.40\nJamon Iberico & Manchego Cheese Sandwich\nBocadillo jam\u00f3n ib\u00e9rico y queso manchego\n\u00a37.40\nMortadela Focaccia\nMortadela Focaccia with pesto and grano padano\n\u00a38.90\nRED VELVET MUFFIN\nA soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\n\u00a34.20\nBANANA BREAD\nSoft and moist banana bread with rich banana flavour and natural sweetness.\n\u00a33.90\nChristmas Beverages\n.\nGINGERBREAD LATTE\nEspresso with Gingerbread syrup and steamed milk, topped with Gingerbread whipped cream. Sweet, spiced and comforting.\n\u00a35.90\nICE",
+            "notices": [
+              {
+                "text": "Jamon Iberico & Manchego Cheese Sandwich\n\nBocadillo jam\u00f3n ib\u00e9rico y queso manchego\n\n1\nAdd to order\n\u00a37.40",
+                "buttons": [
+                  "",
+                  "",
+                  "",
+                  "Add to order\n\u00a37.40"
+                ],
+                "has_inputs": false
+              }
+            ]
+          },
+          {
+            "phase": "basket_added",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nJamon Iberico & Manchego Cheese Sandwich\n\u00a37.40\n1\nSubtotal\n\u00a37.40\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a310.69\nAdd special instructions\nCheckout\nTry our soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\nCelebrate the holiday season with limited-edition Toffee Nut Coffee Capsules\nSip into Our new Christmas Flavours! Gringerbread Matcha Latte - Smooth, sweet & spiced!\nTop Selling Items\nChristmas Beverages\nThere's Joy in the Making\nHot Coffee\nIced Coffee\nHot/Iced Tea\nHot/Iced Chocolate\nCoffee Frappuccinos\nCream Frappuccinos\nProtein Beverages\nRefreshers\nBakery Breakfast\nBakery Cookies\nBakery Muffins\nCakes\nDonuts & Slices\nSandwiches & Bagels\nChilled Sandwiches & Wraps\nChilled Fruits & Yogurt\nReady to Drink\nWholebean Coffee Core\nCapsules\nDo you have a food allergy?\nTop Selling Items\nA quick look at our top sellers chosen by you!\nWhite Mocha Latte\nEspresso with white chocolate flavoured sauce and steamed milk & topped with Whipped Cream. Please check the label for allergens. We cannot guarantee any of our delivered products are free of a particular allergen. For full allergen and nutritional info, please visit https://www.starbucks.co.uk/nutrition\n\u00a35.90\nCaramel Macchiato\n\u00a35.90\nCaramel Protein Latte\nLatte finished with Protein Cold Foam. Adds 15g of protein per 100 kcal.\n\u00a35.40\n1\nJamon Iberico & Manchego Cheese Sandwich\nBocadillo jam\u00f3n ib\u00e9rico y queso manchego\n\u00a37.40\nMortadela Focaccia\nMortadela Focaccia with pesto and grano padano\n\u00a38.90\nRED VELVET MUFFIN\nA soft and moist Red Velvet muffin with a rich flavour. A festive favourite.\n\u00a34.20\nBANANA BREAD\nSoft and moist banana bread with rich banana flavour and natural sweetness.\n\u00a33.90\nChristmas Beverages\n.\nGINGERBREAD",
+            "notices": []
+          }
+        ],
+        "item": "Jamon Iberico & Manchego Cheese Sandwich",
+        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
+      }
     },
     {
       "name": "The Star Bar",
@@ -285,232 +402,6 @@
         "item": "Coke 33cl",
         "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
       }
-    },
-    {
-      "name": "Mac & Wings by PizzaExpress",
-      "status": "unknown",
-      "notice": "",
-      "notice_transcript": [
-        {
-          "step": 0,
-          "notices": [
-            {
-              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
-              "buttons": [
-                "Accept all",
-                "Reject non-essential",
-                "Manage cookies",
-                ""
-              ],
-              "has_inputs": false
-            }
-          ],
-          "action": "Reject non-essential"
-        },
-        {
-          "step": 1,
-          "notices": []
-        }
-      ],
-      "unresolved_notice": false,
-      "order_button_after_notices": true,
-      "closure_notice_only": false,
-      "stale_closure_notice": false,
-      "basket_probe": {
-        "passed": false,
-        "steps": [
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nCraving some crunch? Choose 5 or 10 Breadcrumb-coated Chicken Tenders with dip from \u00a37.50!\nIrresistible oven-baked Wings, topped with fresh parsley only from \u00a38.50!\nTop Selling Items\nMac & Wings\nLoaded Mac & Cheese\nChicken Wings\nButtermilk Chicken Tenders\nPotato Bites\nSides\nDips\nSoft Drinks\nDesserts\nBeer & Cider\nRed Wines\nWhite Wines\nRose Wines\nProsecco & Champagne\nTop Selling Items\nA quick look at our top sellers chosen by you!\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\n5 Chicken Tenders\n\u00a37.50\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\n6 Hot Honey Wings\nThe Hot & Sweet Ones - Drizzled with Hot Honey\n\u00a38.50\nGluten Free\nMac & Wings\nThe clue is in the name\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\nLoaded Mac & Cheese\nMac oozing with mozzarella, Cheddar & Gran Milano cheese sauce, garlic oil & crispy breadcrumbs\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\nNduja Mac\nThe Spicy Sausage One - Our Classic Mac with plenty of hot Nduja\n\u00a312.20\nMushroom Mac\nThe Shroomy & Gooey One - Chock-full of chestnut mushrooms\n\u00a312.20\nVegetarian\nChicken Wings\nIrresistible oven-baked wings, topped with fresh parsley\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\n12 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a313.75\nGluten Free",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nCraving some crunch? Choose 5 or 10 Breadcrumb-coated Chicken Tenders with dip from \u00a37.50!\nIrresistible oven-baked Wings, topped with fresh parsley only from \u00a38.50!\nTop Selling Items\nMac & Wings\nLoaded Mac & Cheese\nChicken Wings\nButtermilk Chicken Tenders\nPotato Bites\nSides\nDips\nSoft Drinks\nDesserts\nBeer & Cider\nRed Wines\nWhite Wines\nRose Wines\nProsecco & Champagne\nTop Selling Items\nA quick look at our top sellers chosen by you!\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\n5 Chicken Tenders\n\u00a37.50\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\n6 Hot Honey Wings\nThe Hot & Sweet Ones - Drizzled with Hot Honey\n\u00a38.50\nGluten Free\nMac & Wings\nThe clue is in the name\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\nLoaded Mac & Cheese\nMac oozing with mozzarella, Cheddar & Gran Milano cheese sauce, garlic oil & crispy breadcrumbs\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\nNduja Mac\nThe Spicy Sausage One - Our Classic Mac with plenty of hot Nduja\n\u00a312.20\nMushroom Mac\nThe Shroomy & Gooey One - Chock-full of chestnut mushrooms\n\u00a312.20\nVegetarian\nChicken Wings\nIrresistible oven-baked wings, topped with fresh parsley\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\n12 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a313.75\nGluten Free",
-            "notices": [
-              {
-                "text": "Classic Mac\n\nThe Cheesy & Crispy One - All. The. Cheese.\n\nVegetarian\nChoose your Pasta\nSelect 1 option\nClassic Mac\n1118 kcal\nClassic Mac - Gluten-Free Fusilli\n1076 kcal\n1\nAdd to order\n\u00a311.65",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a311.65"
-                ],
-                "has_inputs": false
-              }
-            ]
-          },
-          {
-            "phase": "skip_item",
-            "item": "Classic Mac",
-            "reason": "pre-order or required choices or disabled add"
-          },
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nCraving some crunch? Choose 5 or 10 Breadcrumb-coated Chicken Tenders with dip from \u00a37.50!\nIrresistible oven-baked Wings, topped with fresh parsley only from \u00a38.50!\nTop Selling Items\nMac & Wings\nLoaded Mac & Cheese\nChicken Wings\nButtermilk Chicken Tenders\nPotato Bites\nSides\nDips\nSoft Drinks\nDesserts\nBeer & Cider\nRed Wines\nWhite Wines\nRose Wines\nProsecco & Champagne\nTop Selling Items\nA quick look at our top sellers chosen by you!\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\n5 Chicken Tenders\n\u00a37.50\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\n6 Hot Honey Wings\nThe Hot & Sweet Ones - Drizzled with Hot Honey\n\u00a38.50\nGluten Free\nMac & Wings\nThe clue is in the name\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\nLoaded Mac & Cheese\nMac oozing with mozzarella, Cheddar & Gran Milano cheese sauce, garlic oil & crispy breadcrumbs\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\nNduja Mac\nThe Spicy Sausage One - Our Classic Mac with plenty of hot Nduja\n\u00a312.20\nMushroom Mac\nThe Shroomy & Gooey One - Chock-full of chestnut mushrooms\n\u00a312.20\nVegetarian\nChicken Wings\nIrresistible oven-baked wings, topped with fresh parsley\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\n12 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a313.75\nGluten Free",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nCraving some crunch? Choose 5 or 10 Breadcrumb-coated Chicken Tenders with dip from \u00a37.50!\nIrresistible oven-baked Wings, topped with fresh parsley only from \u00a38.50!\nTop Selling Items\nMac & Wings\nLoaded Mac & Cheese\nChicken Wings\nButtermilk Chicken Tenders\nPotato Bites\nSides\nDips\nSoft Drinks\nDesserts\nBeer & Cider\nRed Wines\nWhite Wines\nRose Wines\nProsecco & Champagne\nTop Selling Items\nA quick look at our top sellers chosen by you!\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\n5 Chicken Tenders\n\u00a37.50\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\n6 Hot Honey Wings\nThe Hot & Sweet Ones - Drizzled with Hot Honey\n\u00a38.50\nGluten Free\nMac & Wings\nThe clue is in the name\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\nLoaded Mac & Cheese\nMac oozing with mozzarella, Cheddar & Gran Milano cheese sauce, garlic oil & crispy breadcrumbs\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\nNduja Mac\nThe Spicy Sausage One - Our Classic Mac with plenty of hot Nduja\n\u00a312.20\nMushroom Mac\nThe Shroomy & Gooey One - Chock-full of chestnut mushrooms\n\u00a312.20\nVegetarian\nChicken Wings\nIrresistible oven-baked wings, topped with fresh parsley\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\n12 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a313.75\nGluten Free",
-            "notices": [
-              {
-                "text": "Pepperoni & Jalape\u00f1o Mac\n\nThe Fiery & Smoky One - Packing heat\u200b\n\nChoose your Pasta\nSelect 1 option\nPepperoni & Jalape\u00f1o \u200bMac\n1220 kcal\nPepperoni & Jalape\u00f1o Mac - Gluten-Free Fusilli\n1178 kcal\n1\nAdd to order\n\u00a312.20",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a312.20"
-                ],
-                "has_inputs": false
-              }
-            ]
-          },
-          {
-            "phase": "skip_item",
-            "item": "Pepperoni & Jalape\u00f1o Mac",
-            "reason": "pre-order or required choices or disabled add"
-          },
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nCraving some crunch? Choose 5 or 10 Breadcrumb-coated Chicken Tenders with dip from \u00a37.50!\nIrresistible oven-baked Wings, topped with fresh parsley only from \u00a38.50!\nTop Selling Items\nMac & Wings\nLoaded Mac & Cheese\nChicken Wings\nButtermilk Chicken Tenders\nPotato Bites\nSides\nDips\nSoft Drinks\nDesserts\nBeer & Cider\nRed Wines\nWhite Wines\nRose Wines\nProsecco & Champagne\nTop Selling Items\nA quick look at our top sellers chosen by you!\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\n5 Chicken Tenders\n\u00a37.50\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\n6 Hot Honey Wings\nThe Hot & Sweet Ones - Drizzled with Hot Honey\n\u00a38.50\nGluten Free\nMac & Wings\nThe clue is in the name\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\nLoaded Mac & Cheese\nMac oozing with mozzarella, Cheddar & Gran Milano cheese sauce, garlic oil & crispy breadcrumbs\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\nNduja Mac\nThe Spicy Sausage One - Our Classic Mac with plenty of hot Nduja\n\u00a312.20\nMushroom Mac\nThe Shroomy & Gooey One - Chock-full of chestnut mushrooms\n\u00a312.20\nVegetarian\nChicken Wings\nIrresistible oven-baked wings, topped with fresh parsley\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\n12 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a313.75\nGluten Free",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nCraving some crunch? Choose 5 or 10 Breadcrumb-coated Chicken Tenders with dip from \u00a37.50!\nIrresistible oven-baked Wings, topped with fresh parsley only from \u00a38.50!\nTop Selling Items\nMac & Wings\nLoaded Mac & Cheese\nChicken Wings\nButtermilk Chicken Tenders\nPotato Bites\nSides\nDips\nSoft Drinks\nDesserts\nBeer & Cider\nRed Wines\nWhite Wines\nRose Wines\nProsecco & Champagne\nTop Selling Items\nA quick look at our top sellers chosen by you!\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\n5 Chicken Tenders\n\u00a37.50\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\n6 Hot Honey Wings\nThe Hot & Sweet Ones - Drizzled with Hot Honey\n\u00a38.50\nGluten Free\nMac & Wings\nThe clue is in the name\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\nLoaded Mac & Cheese\nMac oozing with mozzarella, Cheddar & Gran Milano cheese sauce, garlic oil & crispy breadcrumbs\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\nNduja Mac\nThe Spicy Sausage One - Our Classic Mac with plenty of hot Nduja\n\u00a312.20\nMushroom Mac\nThe Shroomy & Gooey One - Chock-full of chestnut mushrooms\n\u00a312.20\nVegetarian\nChicken Wings\nIrresistible oven-baked wings, topped with fresh parsley\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\n12 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a313.75\nGluten Free",
-            "notices": [
-              {
-                "text": "5 Chicken Tenders\n\n363 kcal\n\nChoose your Dip\nSelect 1 option\nAdd Sweet & Smokey BBQ Dip\n44 kcal\nAdd Spicy Tomato & Chilli Dip\n36 kcal\nAdd Garlic & Herb Dip\n197 kcal\nAdd Pesto Dip\nNo Dip\n1\nAdd to order\n\u00a37.50",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a37.50"
-                ],
-                "has_inputs": false
-              }
-            ]
-          },
-          {
-            "phase": "skip_item",
-            "item": "5 Chicken Tenders",
-            "reason": "pre-order or required choices or disabled add"
-          },
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nCraving some crunch? Choose 5 or 10 Breadcrumb-coated Chicken Tenders with dip from \u00a37.50!\nIrresistible oven-baked Wings, topped with fresh parsley only from \u00a38.50!\nTop Selling Items\nMac & Wings\nLoaded Mac & Cheese\nChicken Wings\nButtermilk Chicken Tenders\nPotato Bites\nSides\nDips\nSoft Drinks\nDesserts\nBeer & Cider\nRed Wines\nWhite Wines\nRose Wines\nProsecco & Champagne\nTop Selling Items\nA quick look at our top sellers chosen by you!\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\n5 Chicken Tenders\n\u00a37.50\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\n6 Hot Honey Wings\nThe Hot & Sweet Ones - Drizzled with Hot Honey\n\u00a38.50\nGluten Free\nMac & Wings\nThe clue is in the name\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\nLoaded Mac & Cheese\nMac oozing with mozzarella, Cheddar & Gran Milano cheese sauce, garlic oil & crispy breadcrumbs\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\nNduja Mac\nThe Spicy Sausage One - Our Classic Mac with plenty of hot Nduja\n\u00a312.20\nMushroom Mac\nThe Shroomy & Gooey One - Chock-full of chestnut mushrooms\n\u00a312.20\nVegetarian\nChicken Wings\nIrresistible oven-baked wings, topped with fresh parsley\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\n12 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a313.75\nGluten Free",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nCraving some crunch? Choose 5 or 10 Breadcrumb-coated Chicken Tenders with dip from \u00a37.50!\nIrresistible oven-baked Wings, topped with fresh parsley only from \u00a38.50!\nTop Selling Items\nMac & Wings\nLoaded Mac & Cheese\nChicken Wings\nButtermilk Chicken Tenders\nPotato Bites\nSides\nDips\nSoft Drinks\nDesserts\nBeer & Cider\nRed Wines\nWhite Wines\nRose Wines\nProsecco & Champagne\nTop Selling Items\nA quick look at our top sellers chosen by you!\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\n5 Chicken Tenders\n\u00a37.50\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\n6 Hot Honey Wings\nThe Hot & Sweet Ones - Drizzled with Hot Honey\n\u00a38.50\nGluten Free\nMac & Wings\nThe clue is in the name\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\nLoaded Mac & Cheese\nMac oozing with mozzarella, Cheddar & Gran Milano cheese sauce, garlic oil & crispy breadcrumbs\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\nNduja Mac\nThe Spicy Sausage One - Our Classic Mac with plenty of hot Nduja\n\u00a312.20\nMushroom Mac\nThe Shroomy & Gooey One - Chock-full of chestnut mushrooms\n\u00a312.20\nVegetarian\nChicken Wings\nIrresistible oven-baked wings, topped with fresh parsley\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\n12 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a313.75\nGluten Free",
-            "notices": [
-              {
-                "text": "Truffle Mac\n\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\nChoose your Pasta\nSelect 1 option\nTruffle \u200bMac\nTruffle Mac - Gluten-Free Fusilli\n1\nAdd to order\n\u00a312.20",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a312.20"
-                ],
-                "has_inputs": false
-              }
-            ]
-          },
-          {
-            "phase": "skip_item",
-            "item": "Truffle Mac",
-            "reason": "pre-order or required choices or disabled add"
-          },
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nCraving some crunch? Choose 5 or 10 Breadcrumb-coated Chicken Tenders with dip from \u00a37.50!\nIrresistible oven-baked Wings, topped with fresh parsley only from \u00a38.50!\nTop Selling Items\nMac & Wings\nLoaded Mac & Cheese\nChicken Wings\nButtermilk Chicken Tenders\nPotato Bites\nSides\nDips\nSoft Drinks\nDesserts\nBeer & Cider\nRed Wines\nWhite Wines\nRose Wines\nProsecco & Champagne\nTop Selling Items\nA quick look at our top sellers chosen by you!\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\n5 Chicken Tenders\n\u00a37.50\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\n6 Hot Honey Wings\nThe Hot & Sweet Ones - Drizzled with Hot Honey\n\u00a38.50\nGluten Free\nMac & Wings\nThe clue is in the name\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\nLoaded Mac & Cheese\nMac oozing with mozzarella, Cheddar & Gran Milano cheese sauce, garlic oil & crispy breadcrumbs\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\nNduja Mac\nThe Spicy Sausage One - Our Classic Mac with plenty of hot Nduja\n\u00a312.20\nMushroom Mac\nThe Shroomy & Gooey One - Chock-full of chestnut mushrooms\n\u00a312.20\nVegetarian\nChicken Wings\nIrresistible oven-baked wings, topped with fresh parsley\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\n12 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a313.75\nGluten Free",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nCraving some crunch? Choose 5 or 10 Breadcrumb-coated Chicken Tenders with dip from \u00a37.50!\nIrresistible oven-baked Wings, topped with fresh parsley only from \u00a38.50!\nTop Selling Items\nMac & Wings\nLoaded Mac & Cheese\nChicken Wings\nButtermilk Chicken Tenders\nPotato Bites\nSides\nDips\nSoft Drinks\nDesserts\nBeer & Cider\nRed Wines\nWhite Wines\nRose Wines\nProsecco & Champagne\nTop Selling Items\nA quick look at our top sellers chosen by you!\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\n5 Chicken Tenders\n\u00a37.50\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\n6 Hot Honey Wings\nThe Hot & Sweet Ones - Drizzled with Hot Honey\n\u00a38.50\nGluten Free\nMac & Wings\nThe clue is in the name\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\nLoaded Mac & Cheese\nMac oozing with mozzarella, Cheddar & Gran Milano cheese sauce, garlic oil & crispy breadcrumbs\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\nNduja Mac\nThe Spicy Sausage One - Our Classic Mac with plenty of hot Nduja\n\u00a312.20\nMushroom Mac\nThe Shroomy & Gooey One - Chock-full of chestnut mushrooms\n\u00a312.20\nVegetarian\nChicken Wings\nIrresistible oven-baked wings, topped with fresh parsley\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\n12 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a313.75\nGluten Free",
-            "notices": [
-              {
-                "text": "6 Hot Honey Wings\n\nThe Hot & Sweet Ones - Drizzled with Hot Honey586 kcal\n\nGluten Free\nChoose your Dip\nSelect 1 option\nAdd Sweet & Smokey BBQ Dip\n44 kcal\nAdd Spicy Tomato & Chilli Dip\n36 kcal\nAdd Garlic & Herb Dip\n197 kcal\nAdd Pesto Dip\nNo Dip\n1\nAdd to order\n\u00a38.50",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a38.50"
-                ],
-                "has_inputs": false
-              }
-            ]
-          },
-          {
-            "phase": "skip_item",
-            "item": "6 Hot Honey Wings",
-            "reason": "pre-order or required choices or disabled add"
-          },
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nCraving some crunch? Choose 5 or 10 Breadcrumb-coated Chicken Tenders with dip from \u00a37.50!\nIrresistible oven-baked Wings, topped with fresh parsley only from \u00a38.50!\nTop Selling Items\nMac & Wings\nLoaded Mac & Cheese\nChicken Wings\nButtermilk Chicken Tenders\nPotato Bites\nSides\nDips\nSoft Drinks\nDesserts\nBeer & Cider\nRed Wines\nWhite Wines\nRose Wines\nProsecco & Champagne\nTop Selling Items\nA quick look at our top sellers chosen by you!\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\n5 Chicken Tenders\n\u00a37.50\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\n6 Hot Honey Wings\nThe Hot & Sweet Ones - Drizzled with Hot Honey\n\u00a38.50\nGluten Free\nMac & Wings\nThe clue is in the name\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\nLoaded Mac & Cheese\nMac oozing with mozzarella, Cheddar & Gran Milano cheese sauce, garlic oil & crispy breadcrumbs\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\nNduja Mac\nThe Spicy Sausage One - Our Classic Mac with plenty of hot Nduja\n\u00a312.20\nMushroom Mac\nThe Shroomy & Gooey One - Chock-full of chestnut mushrooms\n\u00a312.20\nVegetarian\nChicken Wings\nIrresistible oven-baked wings, topped with fresh parsley\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\n12 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a313.75\nGluten Free",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nCraving some crunch? Choose 5 or 10 Breadcrumb-coated Chicken Tenders with dip from \u00a37.50!\nIrresistible oven-baked Wings, topped with fresh parsley only from \u00a38.50!\nTop Selling Items\nMac & Wings\nLoaded Mac & Cheese\nChicken Wings\nButtermilk Chicken Tenders\nPotato Bites\nSides\nDips\nSoft Drinks\nDesserts\nBeer & Cider\nRed Wines\nWhite Wines\nRose Wines\nProsecco & Champagne\nTop Selling Items\nA quick look at our top sellers chosen by you!\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\n5 Chicken Tenders\n\u00a37.50\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\n6 Hot Honey Wings\nThe Hot & Sweet Ones - Drizzled with Hot Honey\n\u00a38.50\nGluten Free\nMac & Wings\nThe clue is in the name\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\nLoaded Mac & Cheese\nMac oozing with mozzarella, Cheddar & Gran Milano cheese sauce, garlic oil & crispy breadcrumbs\nClassic Mac\nThe Cheesy & Crispy One - All. The. Cheese.\n\u00a311.65\nVegetarian\nTruffle Mac\nThe Cultured One - Plenty of Cheese & Lashings of Truffle oil\n\u00a312.20\nPepperoni & Jalape\u00f1o Mac\nThe Fiery & Smoky One - Packing heat\u200b\n\u00a312.20\nNduja Mac\nThe Spicy Sausage One - Our Classic Mac with plenty of hot Nduja\n\u00a312.20\nMushroom Mac\nThe Shroomy & Gooey One - Chock-full of chestnut mushrooms\n\u00a312.20\nVegetarian\nChicken Wings\nIrresistible oven-baked wings, topped with fresh parsley\n6 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a38.50\nGluten Free\n12 BBQ Wings\nThe Saucy & Sticky Ones - Drenched in BBQ sauce\n\u00a313.75\nGluten Free",
-            "notices": [
-              {
-                "text": "6 BBQ Wings\n\nThe Saucy & Sticky Ones - Drenched in BBQ sauce532 kcal\n\nGluten Free\nChoose your Dip\nSelect 1 option\nAdd Sweet & Smokey BBQ Dip\n44 kcal\nAdd Spicy Tomato & Chilli Dip\n36 kcal\nAdd Garlic & Herb Dip\n197 kcal\nAdd Pesto Dip\nNo Dip\n1\nAdd to order\n\u00a38.50",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a38.50"
-                ],
-                "has_inputs": false
-              }
-            ]
-          },
-          {
-            "phase": "skip_item",
-            "item": "6 BBQ Wings",
-            "reason": "pre-order or required choices or disabled add"
-          }
-        ],
-        "item": null,
-        "reason": "no eligible simple item or addition to basket could not be verified"
-      }
-    },
-    {
-      "name": "Freska E1 - Devils Tower",
-      "status": "unknown",
-      "notice": "",
-      "notice_transcript": [
-        {
-          "step": 0,
-          "notices": [
-            {
-              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
-              "buttons": [
-                "Accept all",
-                "Reject non-essential",
-                "Manage cookies",
-                ""
-              ],
-              "has_inputs": false
-            }
-          ],
-          "action": "Reject non-essential"
-        },
-        {
-          "step": 1,
-          "notices": []
-        }
-      ],
-      "unresolved_notice": false,
-      "order_button_after_notices": true,
-      "closure_notice_only": false,
-      "stale_closure_notice": false,
-      "basket_probe": {}
     }
   ],
   "notification_receipts": [
@@ -1017,9 +908,9 @@
   ],
   "recovery_streak": 0,
   "last_result": "open",
-  "last_confirmed_at": "2026-12-31T18:29:17.337860+01:00",
+  "last_confirmed_at": "2026-12-31T18:31:17.340802+01:00",
   "last_sample_check": {
-    "at": "2026-12-31T18:29:17.337860+01:00",
+    "at": "2026-12-31T18:31:17.340802+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
