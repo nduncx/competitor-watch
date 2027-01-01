@@ -10,7 +10,7 @@
     "2026-09-28-slack-layout-preview-v1"
   ],
   "pending_notifications": [],
-  "last_observed_at": "2027-01-01T12:36:34.900905+01:00",
+  "last_observed_at": "2027-01-01T12:38:34.903074+01:00",
   "last_venues": [
     {
       "name": "Essaouira",
@@ -156,75 +156,6 @@
       }
     },
     {
-      "name": "Trafalgar",
-      "status": "open",
-      "notice": "",
-      "notice_transcript": [
-        {
-          "step": 0,
-          "notices": [
-            {
-              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
-              "buttons": [
-                "Accept all",
-                "Reject non-essential",
-                "Manage cookies",
-                ""
-              ],
-              "has_inputs": false
-            }
-          ],
-          "action": "Reject non-essential"
-        },
-        {
-          "step": 1,
-          "notices": []
-        },
-        {
-          "step": 0,
-          "notices": [],
-          "phase": "after_add"
-        }
-      ],
-      "unresolved_notice": false,
-      "order_button_after_notices": true,
-      "closure_notice_only": false,
-      "stale_closure_notice": false,
-      "basket_probe": {
-        "passed": true,
-        "steps": [
-          {
-            "phase": "before_item",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our Mediterranean Toast! Served with fresh tomato, good olive oil & salt and pepper for \u00a34.50!\nSavour our Avocado Toast! Served on bread, with tomato, red onion, poached eggs & sunflower seeds.\nTop of The Morning- Breakfast Menu\nSoft Drinks\nHot Beverages\nBeers & Ciders\nTop of The Morning- Breakfast Menu\nOur Full English, Vegetarian and American Breakfasts include your choice of Tea, Coffee or Orange\nThe Full English Breakfast\nBacon, fried egg, sausage, mushrooms, black pudding, baked beans, hash brown, toast and grilled tomatoes\n\u00a312.00\nThe Vegetarian Breakfast\n2 eggs, 2 hash browns, 2 grilled tomatoes, mushrooms, vegetarian sausage, baked beans and toast.\n\u00a310.00\nAmerican Breakfast\nFluffy pancakes, fried eggs, crispy bacon and a slice of toasted bread.\n\u00a39.50\nEarly Starter Breakfast\nHalf size of our Full English Breakfast\n\u00a38.00\nGranola Bowl\nCreamy Greek Yoghurt, layered with crunchy granola, fresh blueberries and raspberries, a touch of mint, a drizzle of honey and topped with bee pollen.\n\u00a39.00\nAvocado Toast\nSmashed avocado on granary bread, topped with tomato, red onion, poached eggs and sunflower seeds.\n\u00a37.50\nEggs on Toast\nScrambled, poached or fried eggs on buttered toast. Add crispy bacon for an extra \u00a32\n\u00a34.50\nRoll, Toast or Sandwich with 3 fillings\nSelect from ham, bacon, sausage, mushroom, onion, pepper, tomato, cheese, black pudding, fried egg or hash brown.\n\u00a35.50\nRoll, Toast or Sandwich with 2 fillings\nSelect from ham, bacon, sausage, mushroom, onion, pepper, tomato, cheese, black pudding, fried egg or hash brown.\n\u00a34.50\nRoll, Toast or Sandwich with 1 filling\nSelect from ham, bacon, sausage, mushroom, onion, pepper, tomato, cheese, black pudding, fried egg ",
-            "notices": []
-          },
-          {
-            "phase": "item_dialog",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\nTry our Mediterranean Toast! Served with fresh tomato, good olive oil & salt and pepper for \u00a34.50!\nSavour our Avocado Toast! Served on bread, with tomato, red onion, poached eggs & sunflower seeds.\nTop of The Morning- Breakfast Menu\nSoft Drinks\nHot Beverages\nBeers & Ciders\nTop of The Morning- Breakfast Menu\nOur Full English, Vegetarian and American Breakfasts include your choice of Tea, Coffee or Orange\nThe Full English Breakfast\nBacon, fried egg, sausage, mushrooms, black pudding, baked beans, hash brown, toast and grilled tomatoes\n\u00a312.00\nThe Vegetarian Breakfast\n2 eggs, 2 hash browns, 2 grilled tomatoes, mushrooms, vegetarian sausage, baked beans and toast.\n\u00a310.00\nAmerican Breakfast\nFluffy pancakes, fried eggs, crispy bacon and a slice of toasted bread.\n\u00a39.50\nEarly Starter Breakfast\nHalf size of our Full English Breakfast\n\u00a38.00\nGranola Bowl\nCreamy Greek Yoghurt, layered with crunchy granola, fresh blueberries and raspberries, a touch of mint, a drizzle of honey and topped with bee pollen.\n\u00a39.00\nAvocado Toast\nSmashed avocado on granary bread, topped with tomato, red onion, poached eggs and sunflower seeds.\n\u00a37.50\nEggs on Toast\nScrambled, poached or fried eggs on buttered toast. Add crispy bacon for an extra \u00a32\n\u00a34.50\nRoll, Toast or Sandwich with 3 fillings\nSelect from ham, bacon, sausage, mushroom, onion, pepper, tomato, cheese, black pudding, fried egg or hash brown.\n\u00a35.50\nRoll, Toast or Sandwich with 2 fillings\nSelect from ham, bacon, sausage, mushroom, onion, pepper, tomato, cheese, black pudding, fried egg or hash brown.\n\u00a34.50\nRoll, Toast or Sandwich with 1 filling\nSelect from ham, bacon, sausage, mushroom, onion, pepper, tomato, cheese, black pudding, fried egg ",
-            "notices": [
-              {
-                "text": "Pepsi\n1\nAdd to order\n\u00a32.50",
-                "buttons": [
-                  "",
-                  "",
-                  "",
-                  "Add to order\n\u00a32.50"
-                ],
-                "has_inputs": false
-              }
-            ]
-          },
-          {
-            "phase": "basket_added",
-            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nPepsi\n\u00a32.50\n1\nSubtotal\n\u00a32.50\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a35.79\nAdd special instructions\nCheckout\nTry our Mediterranean Toast! Served with fresh tomato, good olive oil & salt and pepper for \u00a34.50!\nSavour our Avocado Toast! Served on bread, with tomato, red onion, poached eggs & sunflower seeds.\nTop of The Morning- Breakfast Menu\nSoft Drinks\nHot Beverages\nBeers & Ciders\nTop of The Morning- Breakfast Menu\nOur Full English, Vegetarian and American Breakfasts include your choice of Tea, Coffee or Orange\nThe Full English Breakfast\nBacon, fried egg, sausage, mushrooms, black pudding, baked beans, hash brown, toast and grilled tomatoes\n\u00a312.00\nThe Vegetarian Breakfast\n2 eggs, 2 hash browns, 2 grilled tomatoes, mushrooms, vegetarian sausage, baked beans and toast.\n\u00a310.00\nAmerican Breakfast\nFluffy pancakes, fried eggs, crispy bacon and a slice of toasted bread.\n\u00a39.50\nEarly Starter Breakfast\nHalf size of our Full English Breakfast\n\u00a38.00\nGranola Bowl\nCreamy Greek Yoghurt, layered with crunchy granola, fresh blueberries and raspberries, a touch of mint, a drizzle of honey and topped with bee pollen.\n\u00a39.00\nAvocado Toast\nSmashed avocado on granary bread, topped with tomato, red onion, poached eggs and sunflower seeds.\n\u00a37.50\nEggs on Toast\nScrambled, poached or fried eggs on buttered toast. Add crispy bacon for an extra \u00a32\n\u00a34.50\nRoll, Toast or Sandwich with 3 fillings\nSelect from ham, bacon, sausage, mushroom, onion, pepper, tomato, cheese, black pudding, fried egg or hash brown.\n\u00a35.50\nRoll, Toast or Sandwich with 2 fillings\nSelect from ham, bacon, sausage, mushroom, onion, pepper, tomato, cheese, black pudding, fried egg or hash brown.\n\u00a34.50\nRoll, Toast or Sandwich with 1 filling\nSe",
-            "notices": []
-          }
-        ],
-        "item": "Pepsi",
-        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
-      }
-    },
-    {
       "name": "Flame Grill & Indian Tex Mex",
       "status": "open",
       "notice": "",
@@ -290,6 +221,75 @@
           }
         ],
         "item": "Pepsi Cola (33cl.)",
+        "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
+      }
+    },
+    {
+      "name": "Costa Coffee",
+      "status": "open",
+      "notice": "",
+      "notice_transcript": [
+        {
+          "step": 0,
+          "notices": [
+            {
+              "text": "We use cookies to improve your online experience. See our cookie policy.\n\nAccept all\nReject non-essential\nManage cookies",
+              "buttons": [
+                "Accept all",
+                "Reject non-essential",
+                "Manage cookies",
+                ""
+              ],
+              "has_inputs": false
+            }
+          ],
+          "action": "Reject non-essential"
+        },
+        {
+          "step": 1,
+          "notices": []
+        },
+        {
+          "step": 0,
+          "notices": [],
+          "phase": "after_add"
+        }
+      ],
+      "unresolved_notice": false,
+      "order_button_after_notices": true,
+      "closure_notice_only": false,
+      "stale_closure_notice": false,
+      "basket_probe": {
+        "passed": true,
+        "steps": [
+          {
+            "phase": "before_item",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\n3-4-2 Offer! Buy 2 Get 1 Free on Popdots. Stock up your favourites for \u00a32.90!\nTop Selling Items\nOffers\nFestive Drinks\nCoffee\nIced Coffee\nMatcha\nRefreshers & Fruit Coolers\nHot Chocolate\nTea & Chai Latte\nFrappe\nCold Brew\nPastries\nSweets\nCakes & Muffins\nSandwiches\nSnacks\nSoft Drinks\nMerch\nAllergens Document\nTop Selling Items\nA quick look at our top sellers chosen by you!\nLatte\nOur signature blend espresso with steamed milk for a smooth and creamy coffee.\n\u00a33.80\nFlat White\nA short but intense espresso, expertly combined with sweet textured milk for a rich and velvety coffee.\n\u00a34.05\nIced Latte\nCold milk poured over ice, finished with a shot of rich espresso on topsimple and delicious!\n\u00a33.80\nCinnamon Snail\nA soft, spiral-shaped pastry swirled with cinnamon and sugar warm, sweet, and perfect for a cozy snack anytime!\nOut of stock\nBBQ Chicken & Bacon Panini\nA warm panini packed with tender BBQ chicken and crispy bacon, grilled to perfection for a smoky, flavorful bite thats sure to satisfy.\nOut of stock\nOffers\n3x2 in Popdots\nBuy 2, Get 1 Free on Popdots! Stock up on your favorite Popdots with our 3-for-2 offer! When you buy any two units, youll get a third one completely FREE. No code needed just add three to your cart and the discount will be automatically applied at checkout.\n\u00a33.30\nFestive Drinks\nFestive Drinks\nCaramel Nutcracker Latte\nA latte with our Caramel Nut flavour syrup topped off with Light Whip, a Salted Caramel Sauce drizzle and finished with our festive red and green sprinkle ATTENTION: This drink cannot be made dairy free, even when made with a dairy alternative, due to other ingredients containing milk\n\u00a34.90\nCaramel Nutcracker Iced Latte\nAn Iced Latte with our",
+            "notices": []
+          },
+          {
+            "phase": "item_dialog",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\n\nThere are no items in your basket\n\n3-4-2 Offer! Buy 2 Get 1 Free on Popdots. Stock up your favourites for \u00a32.90!\nTop Selling Items\nOffers\nFestive Drinks\nCoffee\nIced Coffee\nMatcha\nRefreshers & Fruit Coolers\nHot Chocolate\nTea & Chai Latte\nFrappe\nCold Brew\nPastries\nSweets\nCakes & Muffins\nSandwiches\nSnacks\nSoft Drinks\nMerch\nAllergens Document\nTop Selling Items\nA quick look at our top sellers chosen by you!\nLatte\nOur signature blend espresso with steamed milk for a smooth and creamy coffee.\n\u00a33.80\nFlat White\nA short but intense espresso, expertly combined with sweet textured milk for a rich and velvety coffee.\n\u00a34.05\nIced Latte\nCold milk poured over ice, finished with a shot of rich espresso on topsimple and delicious!\n\u00a33.80\nCinnamon Snail\nA soft, spiral-shaped pastry swirled with cinnamon and sugar warm, sweet, and perfect for a cozy snack anytime!\nOut of stock\nBBQ Chicken & Bacon Panini\nA warm panini packed with tender BBQ chicken and crispy bacon, grilled to perfection for a smoky, flavorful bite thats sure to satisfy.\nOut of stock\nOffers\n3x2 in Popdots\nBuy 2, Get 1 Free on Popdots! Stock up on your favorite Popdots with our 3-for-2 offer! When you buy any two units, youll get a third one completely FREE. No code needed just add three to your cart and the discount will be automatically applied at checkout.\n\u00a33.30\nFestive Drinks\nFestive Drinks\nCaramel Nutcracker Latte\nA latte with our Caramel Nut flavour syrup topped off with Light Whip, a Salted Caramel Sauce drizzle and finished with our festive red and green sprinkle ATTENTION: This drink cannot be made dairy free, even when made with a dairy alternative, due to other ingredients containing milk\n\u00a34.90\nCaramel Nutcracker Iced Latte\nAn Iced Latte with our",
+            "notices": [
+              {
+                "text": "Coca Cola Pet 50\n1\nAdd to order\n\u00a32.65",
+                "buttons": [
+                  "",
+                  "",
+                  "",
+                  "Add to order\n\u00a32.65"
+                ],
+                "has_inputs": false
+              }
+            ]
+          },
+          {
+            "phase": "basket_added",
+            "text": "MENU\nSIGN IN\nMANAGE PRIVACY PREFERENCES\nBasket\nCollection or Delivery\nYour order\nCoca Cola Pet 50\n\u00a32.65\n1\nSubtotal\n\u00a32.65\nDelivery\n\u00a33.29\n\nTIP\n\nNo tip\n5%\n10%\n15%\nOther\n\u00a3\nTotal\n\u00a35.94\nAdd special instructions\nCheckout\n3-4-2 Offer! Buy 2 Get 1 Free on Popdots. Stock up your favourites for \u00a32.90!\nTop Selling Items\nOffers\nFestive Drinks\nCoffee\nIced Coffee\nMatcha\nRefreshers & Fruit Coolers\nHot Chocolate\nTea & Chai Latte\nFrappe\nCold Brew\nPastries\nSweets\nCakes & Muffins\nSandwiches\nSnacks\nSoft Drinks\nMerch\nAllergens Document\nTop Selling Items\nA quick look at our top sellers chosen by you!\nLatte\nOur signature blend espresso with steamed milk for a smooth and creamy coffee.\n\u00a33.80\nFlat White\nA short but intense espresso, expertly combined with sweet textured milk for a rich and velvety coffee.\n\u00a34.05\nIced Latte\nCold milk poured over ice, finished with a shot of rich espresso on topsimple and delicious!\n\u00a33.80\nCinnamon Snail\nA soft, spiral-shaped pastry swirled with cinnamon and sugar warm, sweet, and perfect for a cozy snack anytime!\nOut of stock\nBBQ Chicken & Bacon Panini\nA warm panini packed with tender BBQ chicken and crispy bacon, grilled to perfection for a smoky, flavorful bite thats sure to satisfy.\nOut of stock\nOffers\n3x2 in Popdots\nBuy 2, Get 1 Free on Popdots! Stock up on your favorite Popdots with our 3-for-2 offer! When you buy any two units, youll get a third one completely FREE. No code needed just add three to your cart and the discount will be automatically applied at checkout.\n\u00a33.30\nFestive Drinks\nFestive Drinks\nCaramel Nutcracker Latte\nA latte with our Caramel Nut flavour syrup topped off with Light Whip, a Salted Caramel Sauce drizzle and finished with our festive red and green sprinkle ATTENTION: This drink cannot be made dairy free, even when made with a dairy alte",
+            "notices": []
+          }
+        ],
+        "item": "Coca Cola Pet 50",
         "reason": "simple item appeared in basket after notices were dismissed; no pre-order/refusal notice"
       }
     }
@@ -798,9 +798,9 @@
   ],
   "recovery_streak": 0,
   "last_result": "open",
-  "last_confirmed_at": "2027-01-01T12:36:34.900905+01:00",
+  "last_confirmed_at": "2027-01-01T12:38:34.903074+01:00",
   "last_sample_check": {
-    "at": "2027-01-01T12:36:34.900905+01:00",
+    "at": "2027-01-01T12:38:34.903074+01:00",
     "eligible": true
   },
   "pending_ops_notifications": [],
